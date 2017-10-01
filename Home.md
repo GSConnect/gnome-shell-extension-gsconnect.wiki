@@ -25,5 +25,5 @@ In order to communicate with an Android device, you must first install the KDE C
 * [Keyboard Shortcuts](Preferences#keyboard-shortcuts)
 
 [kde-connect]: https://community.kde.org/KDEConnect
-[google=play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
+[google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
 [f-droid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
