@@ -1,6 +1,6 @@
 **Welcome to the Extension Wiki!**
 
-**PLEASE NOTE THIS EXTENSION IS STILL IN ALPHA**
+**PLEASE NOTE THIS EXTENSION IS STILL IN BETA**
 
 This extension implements the [KDE Connect][kde-connect] protocol and integrates it into Gnome Shell and (optionally) Nautilus.
 
