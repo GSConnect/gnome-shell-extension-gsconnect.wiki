@@ -9,7 +9,7 @@ The master branch of this repository is usually fairly stable, but may contain s
 
 ## Dependencies
 
-The extension is tested with Gnome Shell 3.24.x and should work on 3.26.x. Other recent versions may also work, but [are not supported](Frequently-Asked-Questions). This extension does not depend on an external program such as KDE Connect, MConnect or GConnect and may in fact conflict with running instances of those services.
+The extension is tested with Gnome Shell 3.24.x and should work on 3.26.x. Other recent versions may also work, but [are not supported](Frequently-Asked-Questions#can-you-support-gnome-shell-version-x). This extension does not depend on an external program such as KDE Connect, MConnect or GConnect and may in fact conflict with running instances of those services.
 
 For dependencies required for ***optional*** features, please see the [Nautilus Integration](Nautilus-Integration) and [SMS](SMS) pages in the Wiki.
 
