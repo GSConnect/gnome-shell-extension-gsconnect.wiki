@@ -1,3 +1,5 @@
+***THIS PAGE IS INCOMPLETE***
+
 ![SMS Application Window][sms-window]
 
 Sending SMS messages straight from your desktop is a desirable feature for most people. Unfortunately, the SMS features of the KDE Connect protocol are still rather limited, but the SMS Application does its best to smooth the rough edges and integrate into Gnome Shell. See the [Known Issues](#known-issues) section for information on current state of SMS support and some of the limitations.
