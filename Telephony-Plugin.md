@@ -1,5 +1,3 @@
-***THIS PAGE IS INCOMPLETE***
-
 ### Functionality
 The Telephony Plugin allows you to be notified of incoming calls, in progress calls and missed calls. If you have the [Media Player Control](Media-Player-Control-Plugin) plugin enabled, it can also be configured pause (and later resume) MPRIS2 media players when an incoming or in progress call is detected.
 
