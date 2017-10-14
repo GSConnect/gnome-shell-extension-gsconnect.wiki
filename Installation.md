@@ -7,17 +7,25 @@ The master branch of this repository is usually fairly stable, but may contain s
     cd build
     ninja install-zip
 
-## Dependencies
+## Dependancies
 
-The extension is tested with Gnome Shell 3.24.x and should work on 3.26.x. Other recent versions may also work, but are [not supported](Frequently-Asked-Questions#can-you-support-gnome-shell-version-x). This extension does not depend on an external program such as KDE Connect, MConnect or GConnect and may in fact conflict with running instances of those services.
+* Gnome Shell 3.24+
+
+  While this extension may work on some older versions of Gnome Shell, they are [not supported](Frequently-Asked-Question#can-you-support-gnome-shell-version-x).
+
+* OpenSSL
+
+  It's very likely you have this installed, but it's worth mentioning because of how central it is to the KDE Connect protocol.
+
+* SSHFS
+
+  Like KDE Connect, GSConnect uses SSHFS to mount remote device filesystems. Users of Arch-based distributions in particular, have reported that `sshfs` is not generally installed by default and must be installed manually.
+
+
+This extension does not depend on an external program such as KDE Connect, MConnect or GConnect.
+
+
 
 For dependencies required for ***optional*** features, please see the [Nautilus Integration](Nautilus-Integration) and [SMS](SMS) pages in the Wiki.
 
-### Device Mounting
-
-In order to mount device filesystems, you must have `sshfs` installed on your system. Arch-based distributions in particular, have reported that `sshfs` is not generally installed by default and must be installed manually.
-
-Mounting devices in KDE Connect is known to contain [bugs][sftp-bugs].
-
 [releases]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases
-[sftp-bugs]: https://bugs.kde.org/buglist.cgi?quicksearch=kdeconnect%20sftp
