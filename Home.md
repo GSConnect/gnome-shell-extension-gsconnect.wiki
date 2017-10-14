@@ -10,7 +10,7 @@ app, either from the [Google Play Store][google-play] or [F-Droid][f-droid].
 
 This extension has not yet been reviewed on the official extensions website, but is considered generally stable. There is still much work to be done, however, it is quite possible to use this as replacement for KDE Connect.
 
-Stable releases are available on the [releases page][releases] and instructions for building from Git can be found in the [Installation page](Installation). Please read the [FAQ](Frequently-Asked-Questions) before opening an issue.
+Stable releases are available on the [releases page][releases] and instructions for building from Git can be found in the [Installation](Installation) page. Please read the [FAQ](Frequently-Asked-Questions) before opening an issue.
 
 [gjs]: https://wiki.gnome.org/Projects/Gjs
 [kde-connect]: https://community.kde.org/KDEConnect
