@@ -1,5 +1,8 @@
 * [Home](Home)
 * [Features](Features)
+* [Extension Features](Extension-Features)
+* Desktop Integration
+  * [Nautilus Extension](Nautilus-Integration)
 * Plugins:
   * [Battery](Battery-Plugin)
   * [Clipboard](Clipboard-Plugin)
