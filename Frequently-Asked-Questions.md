@@ -1,6 +1,6 @@
 These are some frequently asked questions, and a few pre-emptive answers to help new-comers out. Feel free to direct people here, but try to be polite - we've all been new somewhere!
 
-* [Features](#features)
+* [Requests](#requests)
   * [Can you implement X?](#can-you-implement-x)
   * [Can you support Gnome Shell version X?](#can-you-support-gnome-shell-version-x)
 * [SMS](#sms)
@@ -8,7 +8,7 @@ These are some frequently asked questions, and a few pre-emptive answers to help
   * [Can I send MMS messages or attach images and files?](#can-i-send-mms-messages-or-attach-images-and-files)
   * [Can I reply to incoming SMS messages like in KDE?](#can-i-reply-to-incoming-sms-messages-like-in-kde)
 
-## Features
+## Requests
 ### Can you implement X?
 
 There are two things to keep in mind when making feature requests:
