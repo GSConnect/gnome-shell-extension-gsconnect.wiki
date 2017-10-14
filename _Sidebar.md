@@ -14,6 +14,7 @@
   * [Ping](Ping-Plugin)
   * [Run Commands](Run-Commands-Plugin)
   * [Browse Files](Browse-Files-Plugin)
+  * [Share](Share-Plugin)
   * [Telephony](Telephony-Plugin)
     * [SMS](SMS)
 * [Settings](Settings)
