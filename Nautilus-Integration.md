@@ -1,3 +1,5 @@
+Nautilus integration allows you send files (but not directories) to devices directly from the file browser context menu.
+
 ![Nautilus showing Context Menu Integration][nautilus-integration]
 
 Nautilus integration is an ***optional*** feature and requires:
