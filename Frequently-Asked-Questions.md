@@ -9,7 +9,7 @@ These are some frequently asked questions, and a few pre-emptive answers to help
   * [Can I reply to incoming SMS messages like in KDE?](#can-i-reply-to-incoming-sms-messages-like-in-kde)
 
 ## Features
-A full list of available features with links to information on specific topics is available on the [Features](Features) page of the Wiki.
+A full list of available features with links to information on specific topics is available on the [Home](Home) page of the Wiki.
 ### Can you implement X?
 
 There are two things to keep in mind when making feature requests:
