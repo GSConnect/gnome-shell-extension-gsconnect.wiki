@@ -5,7 +5,7 @@ The Run Commands Plugin allows you define local commands that can be executed by
 It should be obvious how this can cause [egregious][egregious] damage to your system. Exercise your own better judgement when defining commands and using this plugin. If you need to do something complicated, put it in a shell script.
 
 ### Settings
-![Notifications Plugin Settings][plugin-settings-run-commands]
+![Run Commands Plugin Settings][plugin-settings-run-commands]
 
 #### Commands
 Add or Remove commands to the list which will be sent to remote devices.
