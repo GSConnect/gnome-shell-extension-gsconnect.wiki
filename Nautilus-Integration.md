@@ -1,4 +1,6 @@
-Nautilus integration allows you send files (but not directories) to devices directly from the file browser context menu.
+Nautilus Integration is an extension that allows you to send files (but not directories) to devices directly from the file browser context menu.
+
+Below is a screenshot of the Nautilus extension in action.
 
 ![Nautilus showing Context Menu Integration][nautilus-integration]
 
