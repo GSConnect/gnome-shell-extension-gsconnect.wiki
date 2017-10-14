@@ -1,6 +1,8 @@
 * [Home](Home)
 * [Features](Features)
-* [Extension Features](Extension-Features)
+* Extension Features
+  * [Actions](Extension-Actions)
+  * [Keyboard Shortcuts](Keyboard-Shortcuts)
 * Desktop Integration
   * [Nautilus Extension](Nautilus-Integration)
 * Plugins:
@@ -18,3 +20,5 @@
 * [Settings](Settings)
 * [Installation](Installation)
 * [FAQ](Frequently-Asked-Questions)
+* [Contributing](Contributing)
+* [Translating](Translating)
