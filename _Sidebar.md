@@ -2,7 +2,7 @@
 * [Features](Features)
 * Plugins:
   * [Battery](Battery-Plugin)
-  * [Clipboard](Clipboard-Plugin
+  * [Clipboard](Clipboard-Plugin)
   * [Locate Device](Locate-Device-Plugin)
   * [Remote Input](Remote-Input-Plugin)
   * [Media Player Control](Media-Player-Control-Plugin)
