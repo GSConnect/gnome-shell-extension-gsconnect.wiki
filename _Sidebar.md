@@ -1,6 +1,17 @@
 * [Home](Home)
 * [Features](Features)
-* [Plugins](Plugins)
+* Plugins:
+  * [Battery](Battery-Plugin)
+  * [Clipboard](Clipboard-Plugin
+  * [Locate Device](Locate-Device-Plugin)
+  * [Remote Input](Remote-Input-Plugin)
+  * [Media Player Control](Media-Player-Control-Plugin)
+  * [Notifications](Notifications-Plugin)
+  * [Ping](Ping-Plugin)
+  * [Run Commands](Run-Commands-Plugin)
+  * [Browse Files](Browse-Files-Plugin)
+  * [Telephony](Telephony-Plugin)
+    * [SMS](SMS)
 * [Settings](Settings)
 * [Installation](Installation)
 * [FAQ](Frequently-Asked-Questions)
