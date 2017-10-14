@@ -1,0 +1,6 @@
+* [Home](Home)
+* [Features](Features)
+* [Plugins](Plugins)
+* [Settings](Settings)
+* [Installation](Installation)
+* [FAQ](Frequently-Asked-Questions)
