@@ -1,5 +1,6 @@
 * [Home](Home)
 * [FAQ](Frequently-Asked-Questions)
+* [Preferences](Preferences)
 * Extension Features
   * [Actions](Extension-Actions)
   * [Keyboard Shortcuts](Keyboard-Shortcuts)
@@ -17,7 +18,6 @@
   * [Share](Share-Plugin)
   * [Telephony](Telephony-Plugin)
     * [SMS](SMS)
-* [Settings](Settings)
 * [Installation](Installation)
 * [Contributing](Contributing)
 * [Translating](Translating)
