@@ -1,4 +1,5 @@
 * [Home](Home)
+* [FAQ](Frequently-Asked-Questions)
 * Extension Features
   * [Actions](Extension-Actions)
   * [Keyboard Shortcuts](Keyboard-Shortcuts)
@@ -19,6 +20,5 @@
     * [SMS](SMS)
 * [Settings](Settings)
 * [Installation](Installation)
-* [FAQ](Frequently-Asked-Questions)
 * [Contributing](Contributing)
 * [Translating](Translating)
