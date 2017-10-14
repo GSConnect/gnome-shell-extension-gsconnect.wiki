@@ -3,8 +3,7 @@
 * Extension Features
   * [Actions](Extension-Actions)
   * [Keyboard Shortcuts](Keyboard-Shortcuts)
-* Desktop Integration
-  * [Nautilus Extension](Nautilus-Integration)
+* [Nautilus Integration](Nautilus-Integration)
 * Plugins:
   * [Battery](Battery-Plugin)
   * [Clipboard](Clipboard-Plugin)
