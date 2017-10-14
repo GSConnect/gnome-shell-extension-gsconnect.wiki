@@ -10,5 +10,8 @@ It should be obvious how this can cause [egregious][egregious] damage to your sy
 #### Commands
 Add or Remove commands to the list which will be sent to remote devices.
 
+### Planned Features
+* An application chooser feature
+
 [egregious]: https://www.google.com/search?q=egregious
 [plugin-settings-run-commands]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/plugin-settings-run-commands.png
