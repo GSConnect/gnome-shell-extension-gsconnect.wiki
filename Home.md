@@ -12,6 +12,7 @@ This extension has not yet been reviewed on the official extensions website, but
 
 Stable releases are available on the [releases page][releases] and instructions for building from Git can be found in the [Installation page](Installation). Please read the [FAQ](Frequently-Asked-Questions) before opening an issue.
 
+[gjs]: https://wiki.gnome.org/Projects/Gjs
 [kde-connect]: https://community.kde.org/KDEConnect
 [google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
 [f-droid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
