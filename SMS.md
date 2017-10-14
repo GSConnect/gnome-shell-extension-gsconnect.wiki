@@ -1,44 +1,39 @@
-***THIS PAGE IS INCOMPLETE***
+If the [Telephony](Telephony-Plugin) plugin is enabled, you can use the built-in SMS Application to send and reply to SMS messages. It offers multi-recipient, [two-way conversations](#two-way-conversations) and optional [contact auto-completion](#contact-auto-completion).
+
+Unfortunately, the KDE Connect protocol only supports sending and receiving text messages, so you can't send MMS messages or sync your contacts directly with your phone.
 
 ![SMS Application Window][sms-window]
 
-Sending SMS messages straight from your desktop is a desirable feature for most people. Unfortunately, the SMS features of the KDE Connect protocol are still rather limited, but the SMS Application does its best to smooth the rough edges and integrate into Gnome Shell. See the [Known Issues](#known-issues) section for information on current state of SMS support and some of the limitations.
-
-### Contacts Auto-Complete
+### Contact Auto-Completion
+Contact Auto-Completion allows you to search and select recipients for SMS messaging from the entry in the header bar of the SMS Application. Below is a screenshot of auto-completion in action.
 
 ![SMS Application Window showing Contacts Auto-Completion][sms-contact-auto-complete]
 
-Contacts integration and auto-completion is offered as an ***optional*** feature that supports either [Folks][folks] and/or [Gnome Online Accounts][goa] and requires:
+#### Dependancies
+Below are the two ways to integrate your contacts into the SMS Application, with their requirements:
 
-* Any account in a service supported by Folks (eg. Gnome Online Accounts, Evolution)
-* Folks GIR
-  * Fedora: `folks`
-  * Ubuntu: `gir1.2-folks-0.6`
-* GLib Development files
-  * Fedora: `glib2-devel`
-  * Ubuntu: `glib2.0-dev`
+1. [Folks][folks] which supports Evolution and [Gnome Online Accounts][goa] (eg. Google Contacts, NextCloud):
+    * Folks GIR (Fedora: `folks`, Ubuntu: `gir1.2-folks-0.6`)
+    * GLib Development files (Fedora: `glib2-devel`, Ubuntu: `glib2.0-dev`)
+2. Google Contacts via [Gnome Online Accounts][goa]
+    * Gnome Online Accounts GIR (Fedora: `gnome-online-accounts`, Ubuntu: `gir1.2-goa-1.0`)
+    * GData GIR (Fedora: `libgdata`, Ubuntu: `gir1.2-gdata-0.0`)
 
-***OR***
-
-* A Google account authenticated in Gnome Online Accounts
-* Gnome Online Accounts GIR
-  * Fedora: `gnome-online-accounts`
-  * Ubuntu: `gir1.2-goa-1.0`
-* GData GIR
-  * Fedora: `libgdata`
-  * Ubuntu: `gir1.2-gdata-0.0`
-
-Please note, this feature is difficult to test for all possible account types. If you encounter problems or accounts that seem unsupported, please follow the instructions in the [Debugging](Debugging) page of the Wiki and [open a new issue][new-issue].
+If you encounter problems or accounts that seem unsupported, please [open a new issue][new-issue].
 
 ### Two-Way Conversations
 
 ![SMS Application Window showing Two-Way Conversation][sms-two-way-conversation]
 
-Two-Way conversations are considered a supported feature of GSConnect, but is still a work in progress and may contain some bugs. You must have both the *Telephony* plugin enabled for this feature to work.
+Two-Way conversations are considered a supported feature, but still a work in progress and may contain some bugs. If you encounter problems, please [open a new issue][new-issue].
 
 ### Known Issues
+* Incoming SMS messages currently display two notifications; one for the event of receiving a message and one for notification that there is an unread message on your phone (since you aren't holding it).
+* Sometimes incoming contact names/phone numbers aren't matched correctly to open windows.
 
-Incoming SMS messages currently display two notifications; one for the event of receiving a message and one for notification that there is an unread message on your phone (since you aren't holding it).
+### Planned Features
+* Automatically selected, coloured message bubbles (currently only orange is used) that work well with dark/light themes
+* Multi-line message input
 
 [sms-window]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/sms-window.png
 [sms-contact-auto-complete]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/sms-contact-auto-complete.png
