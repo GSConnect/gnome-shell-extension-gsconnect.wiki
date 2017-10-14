@@ -1,8 +1,8 @@
 If the [Telephony](Telephony-Plugin) plugin is enabled, you can use the built-in SMS Application to send and reply to SMS messages. It offers multi-recipient, [two-way conversations](#two-way-conversations) and optional [contact auto-completion](#contact-auto-completion).
 
-Unfortunately, the KDE Connect protocol only supports sending and receiving text messages, so you can't send MMS messages or sync your contacts directly with your phone.
-
 ![SMS Application Window][sms-window]
+
+Unfortunately, the KDE Connect protocol only supports sending and receiving text messages, so you can't send MMS messages or sync your contacts directly with your phone.
 
 ### Contact Auto-Completion
 Contact Auto-Completion allows you to search and select recipients for SMS messaging from the entry in the header bar of the SMS Application. Below is a screenshot of auto-completion in action.
