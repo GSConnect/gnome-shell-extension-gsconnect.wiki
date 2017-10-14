@@ -1,5 +1,4 @@
 * [Home](Home)
-* [Features](Features)
 * Extension Features
   * [Actions](Extension-Actions)
   * [Keyboard Shortcuts](Keyboard-Shortcuts)
