@@ -1,3 +1,5 @@
+***THIS PAGE IS NOT COMPLETE***
+
 Keyboard shortcuts can be assigned to extension capabilities (such as *Discover Devices*) as well as device capabilities (such as *Send SMS*) on a device-by-device basis.
 
 In an attempt to avoid shortcut conflicts:
