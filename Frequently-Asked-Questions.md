@@ -18,9 +18,9 @@ There are two things to keep in mind when making feature requests:
   
     In order for a protocol-based feature to implemented, it must be implemented on both devices which are communicating with each other. For example, you can not request a list of contacts directly from an Android device because the KDE Connect Android app does not support this, therefore the extension can not implement this feature.
 
-2. This extension (generally) conforms to the [Gnome Shell Design Principles][design] and [Gnome Human Interface Guidelines][hig]
+2. This extension follows the [Gnome Shell Design Principles][design] and [Gnome Human Interface Guidelines][hig]
 
-     In short, the goal here is to have a simple interface that integrates Gnome Shell with your devices as transparently as possible. Requests for UI elements or settings that few will use and clutter the user experience will not be implemented.
+     In short, the goal of this extension is to integrate you devices into Gnome Shell as transparently as possible, rather than being a program you use. When possible, the extension will try to draw from Gnome settings and re-use established interface patterns, rather than re-implement them. Additionally, requests for UI elements or settings that few will use will probably be refused.
 
 ### Can you support Gnome Shell version X?
 
