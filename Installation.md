@@ -1,5 +1,6 @@
 The extension is not yet available on the official extension website. The ***latest stable release*** can be found in the [releases page][releases].
 
+## Building from Git
 The master branch of this repository is usually fairly stable, but may contain some features still in development or unpolished user interface elements. If that's okay, you can build and install from git with [Meson](http://mesonbuild.com):
 
     git clone https://github.com/andyholmes/gnome-shell-extension-gsconnect.git
@@ -8,7 +9,6 @@ The master branch of this repository is usually fairly stable, but may contain s
     ninja install-zip
 
 ## Dependancies
-
 * Gnome Shell 3.24+
 
   While this extension may work on some older versions of Gnome Shell, they are [not supported](Frequently-Asked-Question#can-you-support-gnome-shell-version-x).
