@@ -24,9 +24,9 @@ There are two things to keep in mind when making feature requests:
 
 ### Can you support Gnome Shell version X?
 
-Currently, only Gnome Shell 3.24 and 3.26 are officially supported. If you find the extension works with an older version, please open an issue so it can be added to the list of supported versions, but will not be a priority.
+Currently, only Gnome Shell 3.24 and 3.26 are officially supported. If you find the extension works with an older version, you may open an issue to have it added to the list of compatible versions, but it will not be officially supported.
 
-Why? Generally, users running older versions of Gnome Shell are doing so because they are running distributions such as an Ubuntu Long-Term Service (LTS) release or something similar. This means not only supporting older versions of Gnome Shell, but also GJS and other libraries which makes debugging a difficult and long process.
+Why? Generally, users running older versions of Gnome Shell are doing so because they are running distributions such as an Ubuntu Long-Term Service (LTS) release or something similar. This means not only supporting older versions of Gnome Shell, but also Javascript and many other libraries which makes debugging a difficult and long process.
 
 ## Plugins
 There is more information for each plugin on their dedicated Wiki pages, including known issues.
