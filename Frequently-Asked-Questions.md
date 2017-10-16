@@ -3,6 +3,8 @@ These are some frequently asked questions, and a few pre-emptive answers to help
 * [Requests](#requests)
   * [Can you implement X?](#can-you-implement-x)
   * [Can you support Gnome Shell version X?](#can-you-support-gnome-shell-version-x)
+* [Plugins](#plugins)
+  * [Why can't I use Remote Input in Wayland?](#why-cant-i-use-remote-input-in-wayland)
 * [SMS](#sms)
   * [Can I send messages to multiple people?](#can-i-send-messages-multiple-people)
   * [Can I send MMS messages or attach images and files?](#can-i-send-mms-messages-or-attach-images-and-files)
