@@ -11,7 +11,7 @@ The master branch of this repository is usually fairly stable, but may contain s
 ## Dependancies
 * Gnome Shell 3.24+
 
-  While this extension may work on some older versions of Gnome Shell, they are [not supported](Frequently-Asked-Question#can-you-support-gnome-shell-version-x).
+  While this extension may work on some older versions of Gnome Shell, they are [not supported](Frequently-Asked-Questions#can-you-support-gnome-shell-version-x).
 
 * OpenSSL
 
