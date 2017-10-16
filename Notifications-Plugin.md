@@ -2,10 +2,10 @@
 The Notifications Plugin allows you to sync notifications between two devices.
 
 #### Receiving Notifications
-When a **remote** notification is shown locally, it can be cleared locally by clicking the **x** button in the top-right corner, or cleared on both sides by clicking the body of the notification.
+When a **remote** notification is shown, it can be cleared locally by clicking the **x** button in the top-right corner, or cleared on both sides by clicking the body of the notification.
 
 #### Sending Notifications
-When a **local** notification is shown locally, it will be forwarded to the remote device and added to the list of known notifying applications. You can choose to prevent specific application notifications from being sent by disabling them in the [Settings](#settings) dialog.
+When a **local** notification is shown, it will be sent to the remote device and added to the list of known notifying applications. You can choose to prevent specific application notifications from being sent by disabling them in the [Settings](#settings) dialog.
 
 ### Settings
 ![Notifications Plugin Settings][plugin-settings-notifications]
