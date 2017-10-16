@@ -27,6 +27,11 @@ Currently, only Gnome Shell 3.24 and 3.26 are officially supported. If you find 
 
 Why? Generally, users running older versions of Gnome Shell are doing so because they are running distributions such as an Ubuntu Long-Term Service (LTS) release or something similar. This means not only supporting older versions of Gnome Shell, but also GJS and other libraries which makes debugging a difficult and long process.
 
+## Plugins
+### Why can't I use **Remote Input** in Wayland?
+
+The Remote Input plugin uses AT-SPI to synthesize mouse and keyboard events, which not functional in Wayland. See the [Remote Input](Remote-Input-Plugin#known-issues) plugin page for more information.
+
 ## SMS Messaging
 There is more detailed information about SMS support in the [SMS Page](SMS) of the Wiki.
 ### Can I send messages to multiple people?
