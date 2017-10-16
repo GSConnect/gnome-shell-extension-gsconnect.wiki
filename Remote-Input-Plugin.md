@@ -1,5 +1,5 @@
 ### Functionality
-The Remote Input Plugin allows the remote device to control the mouse and send keyboard events to your desktop.
+The Remote Input Plugin allows a remote device to control the mouse and send keyboard events to your desktop.
 
 ### Known Issues
 * This plugin uses the Accessibility Bus which is known to stop or fail to start causing this plugin to fail to load or function. The only known fix is to restart your session.
