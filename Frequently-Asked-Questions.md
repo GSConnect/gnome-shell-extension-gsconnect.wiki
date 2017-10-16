@@ -20,7 +20,7 @@ There are two things to keep in mind when making feature requests:
 
 2. This extension follows the [Gnome Shell Design Principles][design] and [Gnome Human Interface Guidelines][hig]
 
-     In short, the goal of this extension is to integrate you devices into Gnome Shell as transparently as possible, rather than being a program you use. When possible, the extension will try to draw from Gnome settings and re-use established interface patterns, rather than re-implement them. Additionally, requests for UI elements or settings that few will use will probably be refused.
+     The goal of this extension is to integrate you devices into Gnome Shell as transparently as possible, rather than being a program you use. When possible, the extension will try to draw from Gnome settings and re-use established interface patterns, rather than re-implement or re-invent them. Additionally, requests for UI elements or settings that few will use will probably be refused.
 
 ### Can you support Gnome Shell version X?
 
