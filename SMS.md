@@ -22,10 +22,17 @@ Below are the two ways to integrate your contacts into the SMS Application, with
 If you encounter problems or accounts that seem unsupported, please [open a new issue][new-issue].
 
 ### Two-Way Conversations
+Two-way conversations support multiple recipients, contact avatars and message bubbles with randomly selected colors.
 
 ![SMS Application Window showing Two-Way Conversation][sms-two-way-conversation]
 
-Two-Way conversations are considered a supported feature, but still a work in progress and may contain some bugs. If you encounter problems, please [open a new issue][new-issue].
+Once you select a contact, the message view will be revealed and the people included in the conversation will be listed in the title bar of the window, with the phone number visible if there is only one. To remove people from the conversation or add more you can use the button on the left of the title bar.
+
+Full integration of contacts is still a work in progress, so an avatar will only be visible once a person sends you a message. If a person hasn't sent you a message yet or doesn't have an avatar a default avatar will be used.
+
+Each person in the conversation will be randomly assigned a unique color for their messages (and default avatar), which will appear on the left side of the message view.
+
+Two-Way conversations are a supported feature, but still a work in progress and may contain some quirks. If you encounter problems, please [open a new issue][new-issue].
 
 ### Known Issues
 * Incoming SMS messages currently display two notifications; one for the event of receiving a message and one for notification that there is an unread message on your phone (since you aren't holding it).
