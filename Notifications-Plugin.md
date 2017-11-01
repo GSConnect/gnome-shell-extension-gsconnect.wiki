@@ -10,17 +10,17 @@ When a **local** notification is shown, it will be sent to the remote device and
 ### Settings
 ![Notifications Plugin Settings][plugin-settings-notifications]
 
-#### Receiving
 * **Receive Notifications**
 
   Disable this to prevent remote notifications from being shown locally.
-
-#### Sending
 * **Send Notifications**
 
   Disable this to prevent any notifications from being sent to remote devices.
+* **Sync Icons**
 
-* **Application List**
+  Disable this to prevent uploading and downloading notification icons.
+
+* **Applications**
 
   Disable or Enable applications on a case-by-case basis to prevent their notifications from being sent to remote devices.
 
