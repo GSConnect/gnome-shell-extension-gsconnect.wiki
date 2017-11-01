@@ -12,7 +12,7 @@ Below is the **Browse Files** button with the browseable directories revealed, a
 ![Browse Files Plugin Settings][plugin-settings-browse-files]
 
 #### General
-* **Automount**
+* **Automatically Mount**
 
   If enabled GSConnect will attempt to mount the device filesystem as soon as it connects (or if the plugin is enabled while connected)
 
