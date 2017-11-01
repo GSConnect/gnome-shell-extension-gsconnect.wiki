@@ -13,12 +13,11 @@ Contact Auto-Completion allows you to search and select recipients for SMS messa
 Below are the two ways to integrate your contacts into the SMS Application, with their requirements:
 
 1. [Folks][folks] which supports Evolution and [Gnome Online Accounts][goa] (eg. Google Contacts, NextCloud):
-    * Folks GIR (Fedora: `folks`, Ubuntu: `gir1.2-folks-0.6`)
-    * Folks Library (Fedora: , Ubuntu: `libfolks25`)
-    * GLib Development files (Fedora: `glib2-devel`, Ubuntu: `glib2.0-dev`)
+    * Fedora: `folks`,
+    * Ubuntu: `libfolks-dev`, `libfolks-eds`
 2. Google Contacts via [Gnome Online Accounts][goa]
-    * Gnome Online Accounts GIR (Fedora: `gnome-online-accounts`, Ubuntu: `gir1.2-goa-1.0`)
-    * GData GIR (Fedora: `libgdata`, Ubuntu: `gir1.2-gdata-0.0`)
+    * Fedora: `gnome-online-accounts`, `libgdata`
+    * Ubuntu: `gir1.2-goa-1.0`, `gir1.2-gdata-0.0`
 
 If you encounter problems or accounts that seem unsupported, please [open a new issue][new-issue].
 
@@ -33,7 +32,7 @@ Full integration of contacts is still a work in progress, so an avatar will only
 
 Each person in the conversation will be randomly assigned a unique color for their messages (and default avatar), which will appear on the left side of the message view.
 
-Two-Way conversations are a supported feature, but still a work in progress and may contain some quirks. If you encounter problems, please [open a new issue][new-issue].
+Two-Way conversations are still a work in progress and may contain some quirks. If you encounter problems, please [open a new issue][new-issue].
 
 ### Known Issues
 * Sometimes incoming contact names/phone numbers aren't matched correctly to open windows.
