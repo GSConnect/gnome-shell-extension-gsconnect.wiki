@@ -14,6 +14,7 @@ Below are the two ways to integrate your contacts into the SMS Application, with
 
 1. [Folks][folks] which supports Evolution and [Gnome Online Accounts][goa] (eg. Google Contacts, NextCloud):
     * Folks GIR (Fedora: `folks`, Ubuntu: `gir1.2-folks-0.6`)
+    * Folks Library (Fedora: , Ubuntu: `libfolks25`)
     * GLib Development files (Fedora: `glib2-devel`, Ubuntu: `glib2.0-dev`)
 2. Google Contacts via [Gnome Online Accounts][goa]
     * Gnome Online Accounts GIR (Fedora: `gnome-online-accounts`, Ubuntu: `gir1.2-goa-1.0`)
@@ -35,11 +36,9 @@ Each person in the conversation will be randomly assigned a unique color for the
 Two-Way conversations are a supported feature, but still a work in progress and may contain some quirks. If you encounter problems, please [open a new issue][new-issue].
 
 ### Known Issues
-* Incoming SMS messages currently display two notifications; one for the event of receiving a message and one for notification that there is an unread message on your phone (since you aren't holding it).
 * Sometimes incoming contact names/phone numbers aren't matched correctly to open windows.
 
 ### Planned Features
-* Automatically selected, coloured message bubbles (currently only orange is used) that work well with dark/light themes
 * Multi-line message input
 
 [sms-window]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/sms-window.png
