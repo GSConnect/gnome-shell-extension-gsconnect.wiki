@@ -21,12 +21,12 @@ Below is the **Share File/URL** button as it appears in the Device Menu.
 ![Share Plugin Settings][plugin-settings-share]
 
 #### Receiving
-* **Download Location**
+* **Download Directory**
 
   This is the folder where received files will be saved.
-* **Subdirectories**
+* **Use a subdirectory named <Device Name>**
 
-  If enabled, received files will be saved in a subdirectory under the directory specified in **Download Location** (eg. `~/Downloads/Google Pixel/ebook.pdf`).
+  If enabled, received files will be saved in a subdirectory under the directory specified in **Download Directory** (eg. `~/Downloads/Google Pixel/ebook.pdf`).
 
 ### Known Issues
 * It's technically possible to get progress updates from the transfer, but the notification updates so fast you can never hit the "Cancel" button, so this feature is currently disabled.
