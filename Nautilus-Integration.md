@@ -7,12 +7,9 @@ Below is a screenshot of the Nautilus extension in action.
 ### Dependancies
 Nautilus integration is an ***optional*** feature and requires:
 
-* Nautilus Python Bindings
-  * Fedora: `nautilus-python`
-  * Ubuntu: `python-nautilus`
-* Nautilus GIR
-  * Fedora: `nautilus-extensions`
-  * Ubuntu: `gir1.2-nautilus-3.0`
+* Nautilus Python Bindings and GIR
+  * Fedora: `nautilus-python`, `nautilus-extensions`
+  * Ubuntu: `python-nautilus`, `gir1.2-nautilus-3.0`
 
 ### Technical Details
 
