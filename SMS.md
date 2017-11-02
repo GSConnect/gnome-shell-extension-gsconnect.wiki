@@ -9,15 +9,14 @@ Contact Auto-Completion allows you to search and select recipients for SMS messa
 
 ![SMS Application Window showing Contacts Auto-Completion][sms-contact-auto-complete]
 
-#### Dependancies
-Below are the two ways to integrate your contacts into the SMS Application, with their requirements:
+#### Dependencies
+Either [Folks][folks] which supports Evolution and Gnome Online Accounts (eg. Google Contacts, NextCloud):
+  * Fedora: `folks`,
+  * Ubuntu: `libfolks-dev`, `libfolks-eds`
 
-1. [Folks][folks] which supports Evolution and [Gnome Online Accounts][goa] (eg. Google Contacts, NextCloud):
-    * Fedora: `folks`,
-    * Ubuntu: `libfolks-dev`, `libfolks-eds`
-2. Google Contacts via [Gnome Online Accounts][goa]
-    * Fedora: `gnome-online-accounts`, `libgdata`
-    * Ubuntu: `gir1.2-goa-1.0`, `gir1.2-gdata-0.0`
+Or Google Contacts via [Gnome Online Accounts][goa]
+  * Fedora: `gnome-online-accounts`, `libgdata`
+  * Ubuntu: `gir1.2-goa-1.0`, `gir1.2-gdata-0.0`
 
 If you encounter problems or accounts that seem unsupported, please [open a new issue][new-issue].
 
