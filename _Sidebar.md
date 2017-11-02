@@ -1,7 +1,7 @@
 * [Home](Home)
 * [FAQ](Frequently-Asked-Questions)
 * [Devices](Devices)
-  * [Keyboard Shortcuts](Keyboard-Shortcuts)
+  * [Keyboard Shortcuts](Devices#keyboard-shortcuts)
 * [Preferences](Preferences)
 * [Nautilus Integration](Nautilus-Integration)
 * Plugins:
