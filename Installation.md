@@ -26,6 +26,6 @@ This extension does not depend on an external program such as KDE Connect, MConn
 
 
 
-For dependencies required for ***optional*** features, please see the [Nautilus Integration](Nautilus-Integration) and [SMS](SMS) pages in the Wiki.
+For dependencies required for ***optional*** features, please see the [Nautilus Integration](Nautilus-Integration#dependancies) and [SMS](SMS#dependancies) pages in the Wiki.
 
 [releases]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases
