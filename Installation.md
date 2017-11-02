@@ -9,9 +9,12 @@ The master branch of this repository is usually fairly stable, but may contain s
     ninja install-zip
 
 ## Dependencies
+
+This extension does not depend on an external program such as KDE Connect, MConnect or GConnect.
+
 * Gnome Shell 3.24+
 
-  While this extension may work on some older versions of Gnome Shell, they are [not supported](Frequently-Asked-Questions#can-you-support-gnome-shell-version-x). This extension does not depend on an external program such as KDE Connect, MConnect or GConnect.
+  While this extension may work on some older versions of Gnome Shell, they are [not supported](Frequently-Asked-Questions#can-you-support-gnome-shell-version-x).
 
 * OpenSSL
 
@@ -22,13 +25,19 @@ The master branch of this repository is usually fairly stable, but may contain s
   Like KDE Connect, this extension uses SSHFS to mount remote device filesystems. Users of Arch-based distributions in particular, have reported that `sshfs` is not generally installed by default and must be installed manually.
 
 * [Nautilus Integration](Preferences#nautilus-integration)
-    * Fedora: `nautilus-python`, `nautilus-extensions`
-    * Ubuntu: `python-nautilus`, `gir1.2-nautilus-3.0`
+  * Fedora: `nautilus-python`, `nautilus-extensions`
+  * Ubuntu: `python-nautilus`, `gir1.2-nautilus-3.0`
 
-* SMS Contact Completion
+* [SMS Contact Auto-Completion](SMS#contact-auto-completion)
 
-  GSConnect can use contact completion in the SMS application either with Folks or Gnome Online Accounts
+  Either [Folks][folks] which supports Evolution and Gnome Online Accounts (eg. Google Contacts, NextCloud):
+    * Fedora: `folks`,
+    * Ubuntu: `libfolks-dev`, `libfolks-eds`
 
-For dependencies required for ***optional*** features, please see the notes on [Nautilus Integration](Preferences#dependencies) and the [SMS](SMS#dependencies) page in the Wiki.
+  Or Google Contacts via [Gnome Online Accounts][goa]
+    * Fedora: `gnome-online-accounts`, `libgdata`
+    * Ubuntu: `gir1.2-goa-1.0`, `gir1.2-gdata-0.0`
 
 [releases]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases
+[folks]: https://wiki.gnome.org/Projects/Folks
+[goa]: https://help.gnome.org/users/gnome-help/stable/accounts.html
