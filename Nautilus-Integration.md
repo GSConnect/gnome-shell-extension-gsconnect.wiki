@@ -5,11 +5,9 @@ Below is a screenshot of the Nautilus extension in action.
 ![Nautilus showing Context Menu Integration][nautilus-integration]
 
 ### Dependancies
-Nautilus integration is an ***optional*** feature and requires:
-
-* Nautilus Python Bindings and GIR
-  * Fedora: `nautilus-python`, `nautilus-extensions`
-  * Ubuntu: `python-nautilus`, `gir1.2-nautilus-3.0`
+Nautilus integration is an ***optional*** feature and requires Nautilus Python Bindings and GIR
+* Fedora: `nautilus-python`, `nautilus-extensions`
+* Ubuntu: `python-nautilus`, `gir1.2-nautilus-3.0`
 
 ### Technical Details
 
