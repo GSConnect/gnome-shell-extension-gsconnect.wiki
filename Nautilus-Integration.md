@@ -4,6 +4,7 @@ Below is a screenshot of the Nautilus extension in action.
 
 ![Nautilus showing Context Menu Integration][nautilus-integration]
 
+### Dependancies
 Nautilus integration is an ***optional*** feature and requires:
 
 * Nautilus Python Bindings
