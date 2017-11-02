@@ -1,10 +1,8 @@
 * [Home](Home)
 * [FAQ](Frequently-Asked-Questions)
 * [Devices](Devices)
-* [Preferences](Preferences)
-* Extension Features
-  * [Actions](Extension-Actions)
   * [Keyboard Shortcuts](Keyboard-Shortcuts)
+* [Preferences](Preferences)
 * [Nautilus Integration](Nautilus-Integration)
 * Plugins:
   * [Battery](Battery-Plugin)
