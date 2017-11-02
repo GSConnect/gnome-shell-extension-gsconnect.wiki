@@ -26,9 +26,18 @@ If disabled, devices will be hidden in Gnome Shell when they are unpaired, but w
 ### Nautilus Integration
 **Send files from the file browser context menu**
     
-If enabled, a submenu will be added to the Nautilus context menu, listing the names of devices that are online, paired and have the "Share and receive" plugin enabled. Clicking on a device will send the currently selected files to that device. More information is available in the [Nautilus Integration](Nautilus-Integration) page.
+If enabled, a submenu will be added to the Nautilus context menu, listing the names of devices that are online, paired and have the "Share and receive" plugin enabled. Clicking on a device will send the currently selected files to that device.
 
 ![Nautilus Integration][nautilus-integration]
+
+#### Dependencies
+Nautilus integration is an ***optional*** feature and requires Nautilus Python Bindings and GIR
+* Fedora: `nautilus-python`, `nautilus-extensions`
+* Ubuntu: `python-nautilus`, `gir1.2-nautilus-3.0`
+
+#### Technical Details
+
+When enabled a symbolic link will be made from `nautilus-gsconnect.py` in the extension directory to `~/.local/share/nautilus-python/extensions/`, after which a notification will appear advising you to restart Nautilus with button titled *Restart* (alternatively you may  run `nautilus -q` in a terminal). **Be warned**, restarting Nautilus will close any currently open windows. The same notification will appear when disabled and the symbolic link will be removed.
 
 [preferences-preferences-page]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/preferences-preferences-page.png
 [device-indicator-menu]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/device-indicator-menu.png
