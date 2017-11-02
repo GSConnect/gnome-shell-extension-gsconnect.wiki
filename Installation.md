@@ -8,10 +8,10 @@ The master branch of this repository is usually fairly stable, but may contain s
     cd build
     ninja install-zip
 
-## Dependancies
+## Dependencies
 * Gnome Shell 3.24+
 
-  While this extension may work on some older versions of Gnome Shell, they are [not supported](Frequently-Asked-Questions#can-you-support-gnome-shell-version-x).
+  While this extension may work on some older versions of Gnome Shell, they are [not supported](Frequently-Asked-Questions#can-you-support-gnome-shell-version-x). This extension does not depend on an external program such as KDE Connect, MConnect or GConnect.
 
 * OpenSSL
 
@@ -19,13 +19,16 @@ The master branch of this repository is usually fairly stable, but may contain s
 
 * SSHFS
 
-  Like KDE Connect, GSConnect uses SSHFS to mount remote device filesystems. Users of Arch-based distributions in particular, have reported that `sshfs` is not generally installed by default and must be installed manually.
+  Like KDE Connect, this extension uses SSHFS to mount remote device filesystems. Users of Arch-based distributions in particular, have reported that `sshfs` is not generally installed by default and must be installed manually.
 
+* [Nautilus Integration](Preferences#nautilus-integration)
+    * Fedora: `nautilus-python`, `nautilus-extensions`
+    * Ubuntu: `python-nautilus`, `gir1.2-nautilus-3.0`
 
-This extension does not depend on an external program such as KDE Connect, MConnect or GConnect.
+* SMS Contact Completion
 
+  GSConnect can use contact completion in the SMS application either with Folks or Gnome Online Accounts
 
-
-For dependencies required for ***optional*** features, please see the [Nautilus Integration](Nautilus-Integration#dependancies) and [SMS](SMS#dependancies) pages in the Wiki.
+For dependencies required for ***optional*** features, please see the notes on [Nautilus Integration](Preferences#dependencies) and the [SMS](SMS#dependencies) page in the Wiki.
 
 [releases]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases
