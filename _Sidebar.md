@@ -3,7 +3,7 @@
 * [Devices](Devices)
   * [Keyboard Shortcuts](Devices#keyboard-shortcuts)
 * [Preferences](Preferences)
-* [Nautilus Integration](Nautilus-Integration)
+  * [Nautilus Integration](Nautilus-Integration)
 * Plugins:
   * [Battery](Battery-Plugin)
   * [Clipboard](Clipboard-Plugin)
