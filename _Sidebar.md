@@ -1,5 +1,6 @@
 * [Home](Home)
 * [FAQ](Frequently-Asked-Questions)
+* [Devices](Devices)
 * [Preferences](Preferences)
 * Extension Features
   * [Actions](Extension-Actions)
