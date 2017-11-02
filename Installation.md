@@ -16,13 +16,9 @@ This extension does not depend on an external program such as KDE Connect, MConn
 
   While this extension may work on some older versions of Gnome Shell, they are [not supported](Frequently-Asked-Questions#can-you-support-gnome-shell-version-x).
 
-* OpenSSL
+* [Browse Files](Browse-Files-Plugin)
 
-  It's very likely you have this installed, but it's worth mentioning because of how central it is to the KDE Connect protocol.
-
-* SSHFS
-
-  Like KDE Connect, this extension uses SSHFS to mount remote device filesystems. Users of Arch-based distributions in particular, have reported that `sshfs` is not generally installed by default and must be installed manually.
+  Like KDE Connect, this extension uses SSHFS to mount remote device filesystems. The extension will inform you if you try to enable the Browse Files plugin without `sshfs` installed.
 
 * [Nautilus Integration](Preferences#nautilus-integration)
   * Fedora: `nautilus-python`, `nautilus-extensions`
