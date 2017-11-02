@@ -1,4 +1,4 @@
-**Welcome to the Extension Wiki!**
+### Welcome to the Extension Wiki!
 
 This extension is a [KDE Connect][kde-connect] protocol implementation written
 in (almost) pure [GJS][gjs] that integrates with Gnome Shell and Nautilus.
