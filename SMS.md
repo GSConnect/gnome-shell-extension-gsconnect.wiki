@@ -35,6 +35,7 @@ Each person in the conversation will be randomly assigned a unique color for the
 Two-Way conversations are still a work in progress and may contain some quirks. If you encounter problems, please [open a new issue][new-issue].
 
 ### Known Issues
+* Sometimes avatars fail to load that other programs can load
 * Sometimes incoming contact names/phone numbers aren't matched correctly to open windows.
 
 ### Planned Features
