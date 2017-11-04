@@ -31,7 +31,6 @@ The extension allows you to assign keyboard shortcuts to the device menu and fun
 
 #### Shortcut Conflicts
 
-* All keyboard shortcuts are unset by default
 * Extension shortcuts will be rejected if already registered for another device function or by the Gnome Control Center
 * A keyboard shortcut set in Gnome Control Center will override an extension shortcut **without warning**
 * Extension shortcuts are bound to the *global* Gnome Shell area and will override *local* window shortcuts **without warning**
