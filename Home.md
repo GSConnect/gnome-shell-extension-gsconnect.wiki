@@ -8,12 +8,14 @@ app, either from the [Google Play Store][google-play] or [F-Droid][f-droid].
 
 ### Installation
 
-This extension has not yet been reviewed on the official extensions website, but is considered generally stable. There is still much work to be done, however, it is quite possible to use this as replacement for KDE Connect.
+This extension has not been reviewed on the official extensions website, but is considered a stable replacement for KDE Connect on Gnome Shell.
 
-Stable releases are available on the [releases page][releases] and instructions for building from Git can be found in the [Installation](Installation) page. Please read the [FAQ](Frequently-Asked-Questions) before opening an issue.
+Stable releases are available for download on the [releases page][releases]. The Wiki contains instructions for [building from Git][wiki-git] and full list of [dependencies][wiki-depends].
 
 [gjs]: https://wiki.gnome.org/Projects/Gjs
 [kde-connect]: https://community.kde.org/KDEConnect
 [google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
 [f-droid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
 [releases]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases
+[wiki-git]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/Installation#building-from-git
+[wiki-depends]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/Installation#dependencies
