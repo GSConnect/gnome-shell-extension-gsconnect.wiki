@@ -1,4 +1,4 @@
-The extension is not yet available on the official extension website. The ***latest stable release*** can be found in the [releases page][releases].
+This extension has not been reviewed on the official extensions website, but is considered a stable replacement for KDE Connect on Gnome Shell. Stable releases are available for download on the [releases page][releases].
 
 ## Building from Git
 The master branch of this repository is usually fairly stable, but may contain some features still in development or unpolished user interface elements. If that's okay, you can build and install from git with [Meson](http://mesonbuild.com):
