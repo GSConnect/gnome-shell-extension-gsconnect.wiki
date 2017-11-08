@@ -11,7 +11,7 @@ This extension has not been reviewed on the official extensions website, but is 
 Stable releases are available for download on the [releases page][releases]. The Wiki contains instructions for [building from Git][wiki-git] and full list of [dependencies][wiki-depends].
 
 [gjs]: https://wiki.gnome.org/Projects/Gjs
-[kde-connect]: https://community.kde.org/KDEConnect
+[kdeconnect]: https://community.kde.org/KDEConnect
 [google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
 [f-droid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
 [releases]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases
