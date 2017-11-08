@@ -19,7 +19,7 @@ Contact Auto-Completion allows you to search and select recipients for SMS messa
 
 #### Dependencies
 Either [Folks][folks] which supports Evolution and Gnome Online Accounts (eg. Google Contacts, NextCloud):
-  * Fedora: `folks`,
+  * Fedora: `folks`
   * Ubuntu: `libfolks-dev`, `libfolks-eds`
 
 Or Google Contacts via [Gnome Online Accounts][goa]
