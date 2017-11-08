@@ -5,7 +5,7 @@ These are some frequently asked questions and answers to help new-comers out.
   * [Can you support Gnome Shell version X?](#can-you-support-gnome-shell-version-x)
 * [Connecting Devices](#connecting-devices)
   * [What ports do I need to open?](#what-ports-do-i-need-to-open)
-  * [Can I connect to devices over the Internet?](#can-i-connect-to-devices-over-the-internet)
+  * [Can I connect to devices over the Internet?](#can-i-connect-devices-over-the-internet)
   * [Can I run this and KDE Connect?](#can-i-run-this-and-kde-connect)
 * [Plugins](#plugins)
   * [Why can't I use Remote Input in Wayland?](#why-cant-i-use-remote-input-in-wayland)
