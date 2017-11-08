@@ -1,8 +1,12 @@
-These are some frequently asked questions, and a few pre-emptive answers to help new-comers out. Feel free to direct people here, but try to be polite - we've all been new somewhere!
+These are some frequently asked questions and answers to help new-comers out.
 
 * [Requests](#requests)
   * [Can you implement X?](#can-you-implement-x)
   * [Can you support Gnome Shell version X?](#can-you-support-gnome-shell-version-x)
+* [Connecting Devices](#connecting-devices)
+  * [What ports do I need to open?](#what-ports-do-i-need-to-open)
+  * [Can I connect to devices over the Internet?](#can-i-connect-to-devices-over-the-internet)
+  * [Can I run this and KDE Connect?](#can-i-run-this-and-kde-connect)
 * [Plugins](#plugins)
   * [Why can't I use Remote Input in Wayland?](#why-cant-i-use-remote-input-in-wayland)
 * [SMS](#sms)
@@ -26,7 +30,24 @@ There are two things to keep in mind when making feature requests:
 
 Currently, only Gnome Shell 3.24 and 3.26 are officially supported. If you find the extension works with an older version, you may open an issue to have it added to the list of compatible versions, but it will not be officially supported.
 
-Why? Generally, users running older versions of Gnome Shell are doing so because they are running distributions such as an Ubuntu Long-Term Service (LTS) release or something similar. This means not only supporting older versions of Gnome Shell, but also Javascript and many other libraries which makes debugging a difficult and long process.
+Why? Most users running older versions of Gnome Shell are doing so because they are running distributions such as an Ubuntu Long-Term Service (LTS) release or something similar. This means not only supporting older versions of Gnome Shell, but also Javascript and many other libraries which makes debugging a difficult and long process.
+
+## Connecting Devices
+### What ports do I need to open?
+
+The KDE Connect protocol uses ports between 1716 and 1764 over both TCP and UDP to connect and communicate with devices.
+
+For discovering and connecting to devices, the server will attempt to bind to port 1716 with TCP/UDP and if unavailable will start counting up to 1764 until it finds an open port. In principle, it *may* only be necessary to open port 1716 with TCP/UDP for device connections.
+
+For file transfers, sftp, and syncing notification icons, the protocol uses ports between 1739 and 1764 over TCP, counting up from 1739 to 1764 until it finds an open port. In principle, it *may* only be necessary to open as many ports as concurrent transfers you expect to perform.
+
+### Can I connect devices over the Internet?
+
+Devices are usually discovered by broadcasting a UDP packet to the LAN then receiving incoming TCP connections in response, or receiving a UDP packet from the LAN and responding by opening a TCP connection. There is nothing preventing connecting to devices over the Internet (WAN), so long as the IP address and port are reachable, but there is no support in the extension for initiating such connections.
+
+### Can I run this and KDE Connect?  
+
+There is nothing preventing the extension from working alongside other KDE Connect services, but you may encounter difficulties connecting your devices if it is not bound to port 1716. In this case you will probably have to manually enter the IP address in the Android app.
 
 ## Plugins
 There is more information for each plugin on their dedicated Wiki pages, including known issues.
@@ -38,15 +59,15 @@ The Remote Input plugin uses AT-SPI to synthesize mouse and keyboard events, whi
 There is more detailed information about SMS support in the [SMS Page](SMS) of the Wiki.
 ### Can I send messages to multiple people?
 
-Yes, separate the contacts and/or phone numbers with a semi-colon (`;`).
+Yes, you can add people to a conversation using the button in the top-left of the SMS application. Any messages received from the people currently in a conversation will be logged in that window.
 
 ### Can I send MMS messages or attach images and files?
 
 No, this is not supported by the KDE Connect protocol. Your best option is to send links to any multimedia that you wish to share.
 
-### Can I reply to incoming SMS messages like in KDE?
+### Can I reply to incoming SMS messages?
 
-Yes, however this feature is still considered experimental.
+Yes, clicking the body of the notification will open a new window, log the message and add the sender as a recipient. If a conversation is in progress with the sender, the message will already be logged in that window and clicking the notification will present the window.
 
 
 [design]: https://wiki.gnome.org/Projects/GnomeShell/Design/Principles
