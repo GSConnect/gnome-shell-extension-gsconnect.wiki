@@ -1,12 +1,9 @@
 ### Functionality
 The Browse Files Plugin allows you to mount device filesystems and browse the files. Unless [Automount](#settings) is enabled in the plugin settings, the filesystem will be mounted when the **Browse Files** button is first clicked, which may take a moment. If successful, the Device Menu will expand revealing the available directories that can be browsed. If mounting fails a notification will be shown advising you of the failure.
 
-Since the mounted filesystem has little or no overhead when not being browsed, it won't be unmounted until the device disconnects.
-
-#### Extension Button
-Below is the **Browse Files** button with the browseable directories revealed, as it appears in the Device Menu.
-
 ![Browse Files as seen in the Device Menu][device-menu-browse]
+
+Since the mounted filesystem has little or no overhead when not being browsed, it won't be unmounted until the device disconnects.
 
 ### Settings
 ![Browse Files Plugin Settings][plugin-settings-browse-files]
