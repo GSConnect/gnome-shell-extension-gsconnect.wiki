@@ -16,6 +16,9 @@ Below is the **Browse Files** button with the browseable directories revealed, a
 
   If enabled GSConnect will attempt to mount the device filesystem as soon as it connects (or if the plugin is enabled while connected)
 
+### Dependencies
+In order to browse remote filesystems you must have `sshfs` installed.
+
 ### Known Issues
 * There are a number of known issues with SFTP/SSHFS on Android; See the [bugs posted on the KDE Connect bug tracker](https://bugs.kde.org/buglist.cgi?quicksearch=kdeconnect%20sftp) before opening an issue.
 * The directory names ("All files" and "Camera pictures") are returned directly from the Android app and might not be localised or localisable.
