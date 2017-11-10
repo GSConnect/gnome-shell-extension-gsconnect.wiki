@@ -20,11 +20,7 @@ This extension does not depend on an external program such as KDE Connect, MConn
 
   Like KDE Connect, this extension uses SSHFS to mount remote device filesystems. The extension will inform you if you try to enable the Browse Files plugin without `sshfs` installed.
 
-* [Nautilus Integration](Preferences#nautilus-integration)
-  * Fedora: `nautilus-python`, `nautilus-extensions`
-  * Ubuntu: `python-nautilus`, `gir1.2-nautilus-3.0`
-
-* [SMS Contact Auto-Completion](SMS#contact-auto-completion)
+* [Contacts Integration](SMS#contact-auto-completion)
 
   Either [Folks][folks] which supports Evolution and Gnome Online Accounts (eg. Google Contacts, NextCloud):
     * Fedora: `folks`,
@@ -34,6 +30,22 @@ This extension does not depend on an external program such as KDE Connect, MConn
     * Fedora: `gnome-online-accounts`, `libgdata`
     * Ubuntu: `gir1.2-goa-1.0`, `gir1.2-gdata-0.0`
 
+* [Nautilus Integration](Preferences#nautilus-integration)
+  * Fedora: `nautilus-python`, `nautilus-extensions`
+  * Ubuntu: `python-nautilus`, `gir1.2-nautilus-3.0`
+
+* Themed Sound Effects
+
+  Either [GSound][gsound]
+    * Fedora: `gsound`
+    * Ubuntu: `gir1.2-gsound-1.0`
+
+  Or the [libcanberra][libcanberra] tool `canberra-gtk-play`
+    * Fedora: `libcanberra-gtk3`
+    * Ubuntu: `gnome-session-canberra`
+
 [releases]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases
 [folks]: https://wiki.gnome.org/Projects/Folks
 [goa]: https://help.gnome.org/users/gnome-help/stable/accounts.html
+[libcanberra]: http://0pointer.de/lennart/projects/libcanberra/
+[gsound]: https://wiki.gnome.org/Projects/GSound
