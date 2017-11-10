@@ -5,7 +5,7 @@ The Locate Device plugin allows you to make a remote device ring to help quickly
 
 ### Dependencies
 
-In order for remote devices to make the local device audibly ring you must have either [GSound][gsound]
+For remote devices to make the local device audibly ring you must have either [GSound][gsound]
   * Fedora: `gsound`
   * Ubuntu: `gir1.2-gsound-1.0`
 
