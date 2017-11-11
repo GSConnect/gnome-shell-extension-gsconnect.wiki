@@ -1,9 +1,26 @@
 ### Functionality
-The Telephony Plugin allows you to be notified of incoming calls, in progress calls and missed calls. The plugin can be configured to adjust the system volume and microphone for incoming and answered calls. If you have the [Media Player Control](Media-Player-Control-Plugin) plugin enabled, it can also be configured pause (and later resume) MPRIS2 media players when an incoming or in progress call is detected.
+The Telephony Plugin notifies you of phone calls and messages and allows you to send and receive SMS messages.
 
-The Telephony plugin will also notify you of incoming SMS messages and allow you to reply to and send messages. The [SMS page](SMS) has more information about the SMS Application used send and receive messages.
+The plugin can be configured to adjust the system volume and microphone during incoming and answered calls and, if you have the [Media Player Control](Media-Player-Control-Plugin) plugin enabled, it can also be configured pause (and later resume) MPRIS2 media players.
+
+When an incoming call is detected, the notification shown will include a button allowing you to silence the device without rejecting the call, while a missed call notification will include a button allowing you to reply by SMS.
+
+When an SMS message is received, you can reply to it by clicking the body of the notification. A new SMS window can always be opened using the button in the device menu.
 
 ![Telephony Plugin as seen in the Device Menu][device-menu-sms]
+
+The [SMS page](SMS) has more information about messaging and the application used send and receive messages.
+
+#### Contacts Integration
+The extension will automatically cache contact information whenever possible, but better integration requires an external provider. [Folks][folks] can retrieve contacts from the local address book, Evolution, and any [Gnome Online Accounts][goa] (eg. Google Contacts, NextCloud) or [GData][gdata] can retrieve contacts for Google accounts authorized in [Gnome Online Accounts][goa].
+
+[Folks][folks] requires:
+  * Fedora: `folks`
+  * Ubuntu: `libfolks-dev`, `libfolks-eds25`
+
+[GData][gdata] requires:
+  * Fedora: `gnome-online-accounts`, `libgdata`
+  * Ubuntu: `gir1.2-goa-1.0`, `gir1.2-gdata-0.0`
 
 ### Settings
 ![Telephony Plugin Settings][plugin-settings-telephony]
@@ -33,3 +50,6 @@ The Telephony plugin will also notify you of incoming SMS messages and allow you
 
 [device-menu-sms]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/device-menu-sms.png
 [plugin-settings-telephony]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/plugin-settings-telephony.png
+[folks]: https://wiki.gnome.org/Projects/Folks
+[goa]: https://help.gnome.org/users/gnome-help/stable/accounts.html
+[gdata]: https://wiki.gnome.org/Projects/libgdata
