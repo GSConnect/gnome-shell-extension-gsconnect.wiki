@@ -4,6 +4,8 @@ The Notifications Plugin allows you to sync notifications between two devices.
 #### Receiving Notifications
 When a **remote** notification is shown, it can be cleared locally by clicking the **x** button in the top-right corner, or cleared on both sides by clicking the body of the notification.
 
+When a [Telephony](Telephony) based notification (not event) is received such as an, it may be automatically integrated with the Telephony plugin if contact integration is enabled or the sender has has been previously cached.
+
 #### Sending Notifications
 When a **local** notification is shown, it will be sent to the remote device and added to the list of known notifying applications. You can choose to prevent specific application notifications from being sent by disabling them in the [Settings](#settings) dialog.
 
@@ -27,8 +29,5 @@ When a **local** notification is shown, it will be sent to the remote device and
 ### Known Issues
 * It's not possible to clear local notifications from the remote device.
 * There is new functionality in the protocol allowing replies to even non-SMS messages that isn't yet supported
-
-### Planned Features
-Better integration and cooperation with the Telephony plugin.
 
 [plugin-settings-notifications]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/plugin-settings-notifications.png
