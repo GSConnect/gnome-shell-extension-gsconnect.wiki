@@ -26,9 +26,6 @@ If you haven't installed the dependencies to [integrate contacts](Telephony#cont
 
 Each person in the conversation will be randomly assigned a unique color for their messages (and default avatar), which will appear on the left side of the message view.
 
-### Known Issues
-* Sometimes incoming contact names/phone numbers aren't matched correctly to open windows.
-
 ### Planned Features
 * Multi-line message input
 
