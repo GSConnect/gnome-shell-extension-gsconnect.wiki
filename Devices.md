@@ -23,7 +23,7 @@ The plugins section will be populated with a list of plugins supported by the de
 ### Keyboard Shortcuts
 The extension allows you to assign keyboard shortcuts to the device menu and functions for quick access.
 
-* [**Open Menu**](Preferences#show-indicators) - Open the indicator menu if [Device Indicators](Settings#device-indicators) is enabled, otherwise open the *Mobile Devices* submenu
+* [**Open Menu**](Preferences#show-indicators) - Open the menu determined by the [Show Indicators](Preferences#show-indicators) preference
 * [**Send SMS**](SMS) - Open a new SMS window
 * [**Locate Device**](Locate-Device-Plugin) - Locate the device by causing it to ring
 * [**Browse Files**](Browse-Files-Plugin) - Open the device menu, mount the device and expand the directory list
