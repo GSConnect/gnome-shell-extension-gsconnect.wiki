@@ -3,7 +3,7 @@ The Telephony Plugin notifies you of phone calls and messages and allows you to 
 
 The plugin can be configured to adjust the system volume and microphone during incoming and answered calls and, if you have the [Media Player Control](Media-Player-Control-Plugin) plugin enabled, it can also be configured pause (and later resume) MPRIS2 media players.
 
-When an incoming call is detected, the notification shown will include a button allowing you to silence the device without rejecting the call, while a missed call notification will include a button allowing you to reply by SMS.
+When an incoming call is detected, the notification shown will include a button allowing you to silence the ringing (without rejecting the call), while a missed call notification will include a button allowing you to reply by SMS.
 
 When an SMS message is received, you can reply to it by clicking the body of the notification. A new SMS window can always be opened using the button in the device menu.
 
