@@ -20,13 +20,13 @@ This extension does not depend on an external program such as KDE Connect, MConn
 
   Like KDE Connect, this extension uses SSHFS to mount remote device filesystems. The extension will inform you if you try to enable the Browse Files plugin without `sshfs` installed.
 
-* [Contacts Integration](SMS#contact-auto-completion)
+* [Contacts Integration](Telephony#contacts-integration)
 
   Either [Folks][folks] which supports Evolution and Gnome Online Accounts (eg. Google Contacts, NextCloud):
     * Fedora: `folks`,
-    * Ubuntu: `libfolks-dev`, `libfolks-eds`
+    * Ubuntu: `libfolks-dev`, `libfolks-eds25`
 
-  Or Google Contacts via [Gnome Online Accounts][goa]
+  Or Google Contacts via [GData][gdata] and [Gnome Online Accounts][goa]
     * Fedora: `gnome-online-accounts`, `libgdata`
     * Ubuntu: `gir1.2-goa-1.0`, `gir1.2-gdata-0.0`
 
