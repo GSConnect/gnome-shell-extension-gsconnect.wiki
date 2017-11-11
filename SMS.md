@@ -22,7 +22,7 @@ Two-way conversations support multiple recipients, contact avatars and message b
 
 Once you select a contact, the message view will be revealed and the people included in the conversation will be listed in the title bar of the window, with the phone number visible if there is only one. To remove people from the conversation or add more you can use the button on the left of the title bar.
 
-If you haven't installed the dependencies to integrate contacts from Folks or Google an avatar will only be visible once a person sends you a message. If an avatar is not available a default avatar will be used.
+If you haven't installed the dependencies to [integrate contacts](Telephony#contacts-integration) an avatar will only be visible once a person sends you a message. If an avatar is not available a default avatar will be used.
 
 Each person in the conversation will be randomly assigned a unique color for their messages (and default avatar), which will appear on the left side of the message view.
 
