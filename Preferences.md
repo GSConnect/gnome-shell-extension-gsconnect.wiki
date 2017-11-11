@@ -15,12 +15,12 @@ If disabled, the same menu found in the indicator popup will instead appear in t
 ### Show Offline
 **Display devices even if offline**
 
-If disabled, devices will be hidden in Gnome Shell when they are disconnected, but will still be visible and available for configuration in the [Devices Page](Devices) of the extension preferences.
+If disabled, devices will be hidden in Gnome Shell when they are disconnected, but will still be visible and available for configuration in the [Devices](Devices) page of the extension preferences.
     
 ### Show Unpaired
 **Display devices even if unpaired**
 
-If disabled, devices will be hidden in Gnome Shell when they are unpaired, but will still be available for pairing in the [Devices Page](Devices) of the extension preferences as long as they are connected.
+If disabled, devices will be hidden in Gnome Shell when they are unpaired, but will still be available for pairing in the [Devices](Devices) page of the extension preferences as long as they are connected.
 
 ## Desktop
 ### Nautilus Integration
