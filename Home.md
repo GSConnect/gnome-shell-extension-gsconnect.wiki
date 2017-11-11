@@ -1,4 +1,4 @@
-### Welcome to the Extension Wiki!
+### Welcome to the GSConnect Wiki!
 
 ![Extension Screenshot][screenshot]
 
