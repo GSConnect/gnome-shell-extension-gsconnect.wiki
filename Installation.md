@@ -46,6 +46,7 @@ This extension does not depend on an external program such as KDE Connect, MConn
 
 [releases]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases
 [folks]: https://wiki.gnome.org/Projects/Folks
+[gdata]: https://wiki.gnome.org/Projects/libgdata
 [goa]: https://help.gnome.org/users/gnome-help/stable/accounts.html
 [libcanberra]: http://0pointer.de/lennart/projects/libcanberra/
 [gsound]: https://wiki.gnome.org/Projects/GSound
