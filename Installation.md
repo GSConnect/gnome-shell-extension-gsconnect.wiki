@@ -4,7 +4,7 @@ This extension has not been reviewed on the official extensions website, but is 
 As of 3.26, Gnome Tweaks can no longer install extensions from Zip files. You can install the zip using the following commands:
 
     mkdir -p ~/.local/share/gnome-shell/extensions
-    unzip gsconnect.andyholmes.github.io.zip -d ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io
+    unzip -o gsconnect.andyholmes.github.io.zip -d ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io
 
 ## Building from Git
 The master branch of this repository is usually fairly stable, but may contain some features still in development or unpolished user interface elements. If that's okay, you can build and install from git with [Meson](http://mesonbuild.com):
