@@ -1,8 +1,4 @@
-If the [Telephony](Telephony-Plugin) plugin is enabled, you can use the built-in SMS Application to send and reply to SMS messages.
-
-![SMS Application Window][sms-window]
-
-The SMS application offers a number of features including:
+If the [Telephony](Telephony-Plugin) plugin is enabled, you can use the built-in SMS Application to send and reply to SMS messages. The SMS application offers a number of features including:
 
 * multi-recipient, [two-way conversations](#two-way-conversations)
 * [contact auto-completion](#contact-auto-completion).
