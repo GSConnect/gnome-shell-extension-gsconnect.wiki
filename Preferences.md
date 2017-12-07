@@ -21,8 +21,15 @@ If disabled, devices will be hidden in Gnome Shell when they are disconnected, b
 **Display devices even if unpaired**
 
 If disabled, devices will be hidden in Gnome Shell when they are unpaired, but will still be available for pairing in the [Devices](Devices) page of the extension preferences as long as they are connected.
+    
+### Show Battery Icon
+**Display an icon with percentage in the Device Menu**
 
-## Desktop
+If enabled, a traditional battery icon with percentage will be shown in the Device Menu.
+
+![Device User Menu Entry][device-menu-battery-icon]
+
+## Extensions
 ### Nautilus Integration
 **Send files from the file browser context menu**
     
@@ -39,7 +46,19 @@ Nautilus integration is an ***optional*** feature and requires Nautilus Python B
 
 When enabled a symbolic link will be made from `nautilus-gsconnect.py` in the extension directory to `~/.local/share/nautilus-python/extensions/`, after which a notification will appear advising you to restart Nautilus with button titled *Restart* (alternatively you may  run `nautilus -q` in a terminal). **Be warned**, restarting Nautilus will close any currently open windows. The same notification will appear when disabled and the symbolic link will be removed.
 
+### Web Browser Integration
+**Requires [Chrome Extension][chrome-extension] or [Firefox Add-on][firefox-addon]**
+
+If enabled, the Chrome/Chromium extension and Firefox Add-on will be allowed to interact with GSConnect, using the [Share](Share-Plugin) plugin to open links in device browsers and the [Telephony](Telephony-Plugin) plugin to share links with contacts by SMS.
+
+![Web Browser Integration][webextension-screenshot]
+
+
 [preferences-preferences-page]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/preferences-preferences-page.png
 [device-indicator-menu]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/device-indicator-menu.png
 [device-user-menu-menu]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/device-user-menu-menu.png
+[device-menu-battery-icon]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/device-menu-battery-icon.png
 [nautilus-integration]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/nautilus-integration.png
+[chrome-extension]: https://chrome.google.com/webstore/detail/gsconnect/jfnifeihccihocjbfcfhicmmgpjicaec
+[firefox-addon]: https://addons.mozilla.org/en-US/firefox/addon/gsconnect/
+[webextension-screenshot]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/webextension-screenshot.png
