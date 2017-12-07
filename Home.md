@@ -1,5 +1,3 @@
-### Welcome to the GSConnect Wiki!
-
 ![Extension Screenshot][screenshot]
 
 This extension is a complete [KDE Connect][kdeconnect] protocol implementation written in [GJS][gjs] that integrates with Gnome Shell and Nautilus.
