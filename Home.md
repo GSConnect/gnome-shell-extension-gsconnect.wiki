@@ -1,6 +1,6 @@
 ![Extension Screenshot][screenshot]
 
-This extension is a complete [KDE Connect][kdeconnect] protocol implementation written in [GJS][gjs] that integrates with Gnome Shell and Nautilus.
+This extension is a complete [KDE Connect][kdeconnect] protocol implementation written in [GJS][gjs] that integrates with Gnome Shell, Nautilus and Chrome or Firefox.
 
 To connect an Android device, install the KDE Connect Android app from the [Google Play Store][google-play] or [F-Droid][f-droid].
 
