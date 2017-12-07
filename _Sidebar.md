@@ -4,6 +4,7 @@
   * [Keyboard Shortcuts](Devices#keyboard-shortcuts)
 * [Preferences](Preferences)
   * [Nautilus Integration](Preferences#nautilus-integration)
+  * [Web Browser Integration](Preferences#web-browser-integration)
 * Plugins:
   * [Battery](Battery-Plugin)
   * [Clipboard](Clipboard-Plugin)
