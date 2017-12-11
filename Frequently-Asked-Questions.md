@@ -81,7 +81,7 @@ Settings are stored in dconf using GSettings. You can access the settings using 
 
 Each device gets it's own settings folder under:
 
-    /org/gnome/shell/extensions/gsconnect/device/\<device-id\>/
+    /org/gnome/shell/extensions/gsconnect/device/<device-id>/
 
 And each plugin with settings under:
     /org/gnome/shell/extensions/gsconnect/device/<device-id>/plugin/<plugin-name>/
