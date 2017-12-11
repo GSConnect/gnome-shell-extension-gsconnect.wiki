@@ -13,6 +13,9 @@ These are some frequently asked questions and answers to help new-comers out.
   * [Can I send messages to multiple people?](#can-i-send-messages-multiple-people)
   * [Can I send MMS messages or attach images and files?](#can-i-send-mms-messages-or-attach-images-and-files)
   * [Can I reply to incoming SMS messages like in KDE?](#can-i-reply-to-incoming-sms-messages-like-in-kde)
+* [Preferences](#preferences)
+  * [Where are the settings stored?](#where-are-settings-stored)
+  * [How can I reset all settings?](#how-can-i-reset-settings)
 
 ## Requests
 ### Can you implement X?
@@ -69,6 +72,35 @@ No, this is not supported by the KDE Connect protocol. Your best option is to se
 
 Yes, clicking the body of the notification will open a new window, log the message and add the sender as a recipient. If a conversation is in progress with the sender, the message will already be logged in that window and clicking the notification will present the window.
 
+## Preferences
+### Where are the settings stored?
+
+Settings are stored in dconf using GSettings. You can access the settings using [dconf-editor][dconf-editor] at the path:
+
+    /org/gnome/shell/extensions/gsconnect/
+
+Each device gets it's own settings folder under:
+
+    /org/gnome/shell/extensions/gsconnect/device/\<device-id\>/
+
+And each plugin with settings under:
+    /org/gnome/shell/extensions/gsconnect/device/\<device-id\>/plugin/\<plugin-name\>/
+
+### How can I reset all settings?
+
+There is currently no GUI element for resetting preferences to their default. You can reset all settings for GSConnect from the command-line using:
+
+    dconf reset -f /org/gnome/shell/extensions/gsconnect/
+
+For all devices or just one device with the command:
+
+    dconf reset -f /org/gnome/shell/extensions/gsconnect/device/[<device-id>]
+
+And for all of a device's plugins or just one device plugin with the command:
+
+    dconf reset -f /org/gnome/shell/extensions/gsconnect/device/<device-id>/plugin/[<plugin-name>]
+
 
 [design]: https://wiki.gnome.org/Projects/GnomeShell/Design/Principles
 [hig]: https://developer.gnome.org/hig/stable/
+[dconf-editor]: https://wiki.gnome.org/Projects/dconf#GUI_editor
