@@ -81,11 +81,11 @@ Settings are stored in dconf using GSettings. You can access the settings using 
 
 ### How can I reset all settings?
 
-There is currently no GUI element for resetting preferences to their default. You can reset all settings for GSConnect from the command-line using:
+There is currently no GUI element for resetting preferences to their default. You can reset all settings (including pairing certificates) for GSConnect from the command-line using:
 
     dconf reset -f /org/gnome/shell/extensions/gsconnect/
 
-For all devices or just one device with the command:
+For all devices or just one device (including pairing certificates) with the command:
 
     dconf reset -f /org/gnome/shell/extensions/gsconnect/device/[<device-id>]
 
