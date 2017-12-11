@@ -79,14 +79,6 @@ Settings are stored in dconf using GSettings. You can access the settings using 
 
     /org/gnome/shell/extensions/gsconnect/
 
-Each device gets it's own settings folder under:
-
-    /org/gnome/shell/extensions/gsconnect/device/<device-id>/
-
-And each plugin with settings under:
-
-    /org/gnome/shell/extensions/gsconnect/device/<device-id>/plugin/<plugin-name>/
-
 ### How can I reset all settings?
 
 There is currently no GUI element for resetting preferences to their default. You can reset all settings for GSConnect from the command-line using:
