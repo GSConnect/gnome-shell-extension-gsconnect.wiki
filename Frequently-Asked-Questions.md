@@ -84,6 +84,7 @@ Each device gets it's own settings folder under:
     /org/gnome/shell/extensions/gsconnect/device/<device-id>/
 
 And each plugin with settings under:
+
     /org/gnome/shell/extensions/gsconnect/device/<device-id>/plugin/<plugin-name>/
 
 ### How can I reset all settings?
