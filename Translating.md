@@ -8,8 +8,15 @@ For contributors submitting a [Pull Request](../pulls), try to remember to run t
 
     ninja org.gnome.Shell.Extensions.GSConnect-pot
     ninja org.gnome.Shell.Extensions.GSConnect-update-po
+
+You should also remember to put the language code for your translation in the [LINGUAS file][linguas] on it's own line. For example, if your po file was named `fr_FR.po` (French - FRANCE):
+
+    en_GB
+    fr_FR
+    pl
     
 Please submit new translations as either a Pull Request or by posting it in [Issue #1](../issues/1).
 
 [new-issue]: ../issues/new
-[pot]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/tree/master/po/gnome-shell-extension-mconnect.pot
+[pot]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/tree/master/po/org.gnome.Shell.Extensions.GSConnect.pot
+[linguas]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/tree/master/po/LINGUAS
