@@ -8,7 +8,11 @@ The POT file for translations can be found in the [po][po] directory, or downloa
 
     ninja org.gnome.Shell.Extensions.GSConnect-pot
 
-After creating your `.po` file, copy it to `po/` in the source directory and include the language code for your translation in the `po/LINGUAS` file. For example, if your translation was named `fr_FR.po` (French - FRANCE):
+If you are modifying an existing translation, you can realign it to the POT file by running:
+
+    ninja org.gnome.Shell.Extensions.GSConnect-update-po
+
+After you are done creating or modifying your `.po` file, copy it to `po/` in the source directory and include the language code for your translation in the `po/LINGUAS` file. For example, if your translation was named `fr_FR.po` you would add `fr_FR` on its own line:
 
     es
     fr_FR
