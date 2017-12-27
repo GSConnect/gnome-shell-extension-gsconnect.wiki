@@ -24,7 +24,7 @@ This extension does not depend on an external program such as KDE Connect, MConn
 
 * [Browse Files](Browse-Files-Plugin)
 
-  Like KDE Connect, this extension uses SSHFS to mount remote device filesystems. The extension will inform you if you try to enable the Browse Files plugin without `sshfs` installed.
+  `sshfs` is required to mount remote device filesystems and the plugin can not be enabled without it.
 
 * [Contacts Integration](Telephony#contacts-integration)
 
@@ -39,6 +39,10 @@ This extension does not depend on an external program such as KDE Connect, MConn
 * [Nautilus Integration](Preferences#nautilus-integration)
   * Fedora: `nautilus-python`, `nautilus-extensions`
   * Ubuntu: `python-nautilus`, `gir1.2-nautilus-3.0`
+
+* [Remote Input](Remote-Input-Plugin)
+
+  `xdotool` is required for scrolling and dragging/drag'n'drop due to Atspi limitations and lack of XInput introspection for GJS.
 
 * Themed Sound Effects
 
