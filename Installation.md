@@ -18,9 +18,9 @@ The master branch of this repository is usually fairly stable, but may contain s
 
 This extension does not depend on an external program such as KDE Connect, MConnect or GConnect.
 
-* Gnome Shell 3.24+
+* Gnome Shell >= 3.24 (GJS >= 1.48)
 
-  While this extension may work on some older versions of Gnome Shell, they are [not supported](Frequently-Asked-Questions#can-you-support-gnome-shell-version-x).
+  Versions of Gnome Shell older that 3.24 or GJS older than 1.48 are [not supported](Frequently-Asked-Questions#can-you-support-gnome-shell-version-x).
 
 * [Browse Files](Browse-Files-Plugin)
 
