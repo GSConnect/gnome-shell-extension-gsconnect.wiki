@@ -40,10 +40,6 @@ This extension does not depend on an external program such as KDE Connect, MConn
   * Fedora: `nautilus-python`, `nautilus-extensions`
   * Ubuntu: `python-nautilus`, `gir1.2-nautilus-3.0`
 
-* [Remote Input](Remote-Input-Plugin)
-
-  `xdotool` is required for scrolling and dragging/drag'n'drop due to Atspi limitations and lack of XInput introspection for GJS.
-
 * Themed Sound Effects
 
   Either [GSound][gsound]
