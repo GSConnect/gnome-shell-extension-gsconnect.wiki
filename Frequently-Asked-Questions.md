@@ -7,6 +7,7 @@ These are some frequently asked questions and answers to help new-comers out.
   * [What ports do I need to open?](#what-ports-do-i-need-to-open)
   * [Can I connect devices over the Internet?](#can-i-connect-devices-over-the-internet)
   * [Can I run this and KDE Connect?](#can-i-run-this-and-kde-connect)
+  * [Why don't I see the "Mobile Devices" menu in the Gnome System menu?](#why-dont-i-see-the-mobile-devices-menu-in-the-gnome-system-menu)
 * [Plugins](#plugins)
   * [Why can't I use Remote Input in Wayland?](#why-cant-i-use-remote-input-in-wayland)
 * [SMS](#sms)
@@ -49,6 +50,11 @@ Devices are usually discovered by broadcasting a UDP packet to the LAN then rece
 ### Can I run this and KDE Connect?  
 
 There is nothing preventing the extension from working alongside other KDE Connect services, but you may encounter difficulties connecting your devices if it is not bound to port 1716. In this case you will probably have to manually enter the IP address in the Android app.
+
+### Why don't I see the "Mobile Devices" menu in the Gnome System menu?
+
+Make sure the Gnome extension has not been disabled using the "Gnome Tweak Tool" or at https://extensions.gnome.org/local/.
+
 
 ## Plugins
 There is more information for each plugin on their dedicated Wiki pages, including known issues.
