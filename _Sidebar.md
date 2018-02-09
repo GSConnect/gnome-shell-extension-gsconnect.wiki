@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Installation](Installation)
 * [FAQ](Frequently-Asked-Questions)
 * [Devices](Devices)
   * [Keyboard Shortcuts](Devices#keyboard-shortcuts)
@@ -18,6 +19,5 @@
   * [Share](Share-Plugin)
   * [Telephony](Telephony-Plugin)
     * [SMS](SMS)
-* [Installation](Installation)
 * [Contributing](Contributing)
 * [Translating](Translating)
