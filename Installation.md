@@ -81,4 +81,4 @@ This extension does not depend on an external program such as KDE Connect, MConn
 [playstore]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
 [fdroid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
 [configure]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/Preferences
-[FAQ]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/Frequently-Asked-Questions).
+[FAQ]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/Frequently-Asked-Questions
