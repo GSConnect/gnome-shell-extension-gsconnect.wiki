@@ -1,4 +1,4 @@
-These are some frequently asked questions and answers to help new-comers out.
+These are some frequently asked questions and answers to help newcomers out.
 
 * [Requests](#requests)
   * [Can you implement X?](#can-you-implement-x)
@@ -24,15 +24,15 @@ There are two things to keep in mind when making feature requests:
 
 1. The limitations of the KDE Connect protocol
   
-    In order for a protocol-based feature to implemented, it must be implemented on both devices which are communicating with each other. For example, you can not request a list of contacts directly from an Android device because the KDE Connect Android app does not support this, therefore the extension can not implement this feature.
+    In order for a protocol-based feature to implement, it must be implemented on both devices which are communicating with each other. For example, you can not request a list of contacts directly from an Android device because the KDE Connect Android app does not support this, therefore the extension cannot implement this feature.
 
 2. This extension follows the [Gnome Shell Design Principles][design] and [Gnome Human Interface Guidelines][hig]
 
-     The goal of this extension is to integrate you devices into Gnome Shell as transparently as possible, rather than being a program you use. When possible, the extension will try to draw from Gnome settings and re-use established interface patterns, rather than re-implement or re-invent them. Additionally, requests for UI elements or settings that few will use will probably be refused.
+     The goal of this extension is to integrate your devices into Gnome Shell as transparently as possible, rather than being a program you use. When possible, the extension will try to draw from Gnome settings and re-use established interface patterns, rather than re-implement or re-invent them. Additionally, requests for UI elements or settings that few will use will probably be refused.
 
 ### Can you support Gnome Shell version X?
 
-Only Gnome Shell 3.24 (GJS 1.48) and 3.26 (GJS 1.50) are supported. Most users running older versions of Gnome Shell are doing so because they are running distributions such as an Ubuntu Long-Term Service (LTS) release or something similar. This means not only supporting older versions of Gnome Shell, but also Javascript and many other libraries which makes debugging a difficult and long process.
+Only Gnome Shell 3.24 (GJS 1.48) and 3.26 (GJS 1.50) are supported. Most users running older versions of Gnome Shell are doing so because they are running distributions such as an Ubuntu Long-Term Service (LTS) release or something similar. This means not only supporting older versions of Gnome Shell but also Javascript and many other libraries which makes debugging a difficult and long process.
 
 ## Connecting Devices
 ### What ports do I need to open?
@@ -49,7 +49,7 @@ Devices are usually discovered by broadcasting a UDP packet to the LAN then rece
 
 ### Can I run this and KDE Connect?  
 
-There is nothing preventing the extension from working alongside other KDE Connect services, but you may encounter difficulties connecting your devices if it is not bound to port 1716. In this case you will probably have to manually enter the IP address in the Android app.
+There is nothing preventing the extension from working alongside other KDE Connect services, but you may encounter difficulties connecting your devices if it is not bound to port 1716. In this case, you will probably have to manually enter the IP address in the Android app.
 
 ### Why don't I see the "Mobile Devices" menu in the Gnome System menu?
 
