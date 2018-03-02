@@ -1,17 +1,17 @@
 ![Extension Screenshot][screenshot]
 
-This extension is a complete [KDE Connect][kdeconnect] protocol that integrates with Gnome Shell, Nautilus and Chrome or Firefox, the implementation is written in [GJS][gjs] 
+This extension is a complete [KDE Connect][kdeconnect] protocol that integrates with Gnome Shell, Nautilus, and Chrome or Firefox, the implementation is written in [GJS][gjs] 
 
 To connect an Android device, install the KDE Connect Android app from the [Google Play Store][google-play] or [F-Droid][f-droid].
 
 ### Installation
 
-This extension has not been reviewed on the official extensions website, but is considered a stable replacement for KDE Connect on Gnome Shell.
+This extension has not been reviewed on the official extensions website but is considered a stable replacement for KDE Connect on Gnome Shell.
 
 Stable releases are available for download on the [releases page][releases]. The Wiki contains instructions for [building from Git][wiki-git] and full list of [dependencies][wiki-depends].
 
 The [Chrome extension][chrome-extension] and [Firefox Add-on][firefox-addon] can be installed after [Web Browser Integration][web-browser-integration] has been enabled in the preferences.
-​
+
 
 [screenshot]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/screenshot.png
 [gjs]: https://wiki.gnome.org/Projects/Gjs
