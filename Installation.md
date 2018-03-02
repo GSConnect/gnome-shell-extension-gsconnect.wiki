@@ -1,4 +1,4 @@
-This extension has not been reviewed on the official extensions website, but is considered a stable replacement for KDE Connect on Gnome Shell. Stable releases are available for download on the [releases page][releases].
+This extension has not been reviewed on the official extensions website but is considered a stable replacement for KDE Connect on Gnome Shell. Stable releases are available for download on the [releases page][releases].
 
 ## Installation and Pairing Instructions
 The following steps will guide you on how to install GSConnect for Gnome.  This Gnome extension has not yet been published as an extension and requires manual installation.
@@ -6,7 +6,7 @@ The following steps will guide you on how to install GSConnect for Gnome.  This 
 2) Follow the [standard install instructions][install_from_zip]. Once installed:
 
    * Gnome may ask you to restart Nautilus; and
-   * In the Gnome system menu you will see a new "Mobile Devices" menu.  
+   * In the Gnome system menu, you will see a new "Mobile Devices" menu.  
 
 3) On your mobile device, install the KDE Connect app from [Google Play][playstore] or [F-Droid][fdroid].
 4) Open the KDE Connect app and you should see your "GSConnect" under "Available Devices".  Tap on this and the tap "Request Pairing".
@@ -28,7 +28,7 @@ unzip -o gsconnect.andyholmes.github.io.zip -d ~/.local/share/gnome-shell/extens
 * Wayland users must log out and log back in.
 
 ## Building from Git
-The master branch of this repository is usually fairly stable, but may contain some features still in development or unpolished user interface elements. If that's okay, you can build and install from git with [Meson](http://mesonbuild.com):
+The master branch of this repository is usually fairly stable but may contain some features still in development or unpolished user interface elements. If that's okay, you can build and install from git with [Meson](http://mesonbuild.com):
 
     git clone https://github.com/andyholmes/gnome-shell-extension-gsconnect.git
     meson gnome-shell-extension-gsconnect/ build
@@ -41,11 +41,11 @@ This extension does not depend on an external program such as KDE Connect, MConn
 
 * Gnome Shell >= 3.24 (GJS >= 1.48)
 
-  Versions of Gnome Shell older that 3.24 or GJS older than 1.48 are [not supported](Frequently-Asked-Questions#can-you-support-gnome-shell-version-x).
+  Versions of Gnome Shell older than 3.24 or GJS older than 1.48 are [not supported](Frequently-Asked-Questions#can-you-support-gnome-shell-version-x).
 
 * [Browse Files](Browse-Files-Plugin)
 
-  `sshfs` is required to mount remote device filesystems and the plugin can not be enabled without it.
+  `sshfs` is required to mount remote device filesystems and the plugin cannot be enabled without it.
 
 * [Contacts Integration](Telephony#contacts-integration)
 
