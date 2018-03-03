@@ -17,6 +17,7 @@ Since the mounted filesystem has little or no overhead when not being browsed, i
 In order to browse remote filesystems you must have `sshfs` installed.
 
 ### Known Issues
+* Sometimes the wrong application is registered as the handler for directories. There is a fix for this issue described in the [FAQ](Frequently-Asked-Questions#why-do-sftp-directories-open-in-the-wrong-application).
 * There are a number of known issues with SFTP/SSHFS on Android; See the [bugs posted on the KDE Connect bug tracker](https://bugs.kde.org/buglist.cgi?quicksearch=kdeconnect%20sftp) before opening an issue.
 
 ### Planned Features
