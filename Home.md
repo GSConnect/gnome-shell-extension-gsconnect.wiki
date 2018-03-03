@@ -12,6 +12,15 @@ Stable releases are available for download on the [releases page][releases]. The
 
 The [Chrome extension][chrome-extension] and [Firefox Add-on][firefox-addon] can be installed after [Web Browser Integration][web-browser-integration] has been enabled in the preferences.
 
+### Editing the Wiki
+
+Anyone is welcome to correct or add information to the Wiki that they think may be helpful to others. Below are a few recommendations:
+
+* Some readers may be using an online translator, so try to use simple and specific wording. Take care with common mistakes such as **their**/**there**, and try to avoid contractions such as **they're**.
+* Remember to remove any private information from screenshots.
+* Remember to update any links on other pages, if necessary.
+* If you would like to make a larger change, like adding or moving a page, consider opening an issue to discuss it with the community.
+
 
 [screenshot]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/screenshot.png
 [gjs]: https://wiki.gnome.org/Projects/Gjs
