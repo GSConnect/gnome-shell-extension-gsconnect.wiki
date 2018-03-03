@@ -10,6 +10,7 @@ These are some frequently asked questions and answers to help newcomers out.
   * [Why don't I see the "Mobile Devices" menu in the Gnome System menu?](#why-dont-i-see-the-mobile-devices-menu-in-the-gnome-system-menu)
 * [Plugins](#plugins)
   * [Why can't I use Remote Input in Wayland?](#why-cant-i-use-remote-input-in-wayland)
+  * [Why do SFTP directories open in the wrong application?](#why-do-sftp-directories-open-in-the-wrong-application)
 * [SMS](#sms)
   * [Can I send messages to multiple people?](#can-i-send-messages-multiple-people)
   * [Can I send MMS messages or attach images and files?](#can-i-send-mms-messages-or-attach-images-and-files)
@@ -61,6 +62,14 @@ There is more information for each plugin on their dedicated Wiki pages, includi
 ### Why can't I use **Remote Input** in Wayland?
 
 The Remote Input plugin uses AT-SPI to synthesize mouse and keyboard events, which is not functional in Wayland. See the [Remote Input](Remote-Input-Plugin#known-issues) plugin page for more information.
+
+### Why do SFTP directories open in the wrong application?
+
+Sometimes an application will incorrectly register as the default handler for the `inode/directory` mime-type. This has been reported to occur with at least Disk Usage Analyzer (baobab) and Quod Libet. You can set the correct handler by running the following command in a terminal as a regular user:
+
+    $ xdg-mime default org.gnome.Nautilus.desktop inode/directory
+
+`org.gnome.Nautilus.desktop` can be replaced with another file manager or application if desired.
 
 ## SMS Messaging
 There is more detailed information about SMS support in the [SMS Page](SMS) of the Wiki.
