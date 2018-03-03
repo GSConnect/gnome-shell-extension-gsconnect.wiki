@@ -25,7 +25,7 @@ There are two things to keep in mind when making feature requests:
 
 1. The limitations of the KDE Connect protocol
   
-    In order for a protocol-based feature to implement, it must be implemented on both devices which are communicating with each other. For example, you can not request a list of contacts directly from an Android device because the KDE Connect Android app does not support this, therefore the extension cannot implement this feature.
+    In order for a protocol-based feature to be implemented, it must be implemented on _both_ devices which are communicating with each other. For example, you can not request a list of contacts directly from an Android device because the KDE Connect Android app does not support this, therefore the extension cannot implement this feature.
 
 2. This extension follows the [Gnome Shell Design Principles][design] and [Gnome Human Interface Guidelines][hig]
 
