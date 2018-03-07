@@ -1,20 +1,15 @@
-This extension has not been reviewed on the official extensions website but is considered a stable replacement for KDE Connect on Gnome Shell. Stable releases are available for download on the [releases page][releases].
+Most users should install GSConnect from the [GNOME Shell Extensions website][ego-install] and will want to start by connecting an Android Device. The following steps will guide you through that process.
 
-## Installation and Pairing Instructions
-The following steps will guide you on how to install GSConnect for Gnome.  This Gnome extension has not yet been published as an extension and requires manual installation.
-1) On your Gnome desktop, download the [latest stable release][releases].
-2) Follow the [standard install instructions][install_from_zip]. Once installed:
-
-   * Gnome may ask you to restart Nautilus; and
-   * In the Gnome system menu, you will see a new "Mobile Devices" menu.  
-
-3) On your mobile device, install the KDE Connect app from [Google Play][playstore] or [F-Droid][fdroid].
-4) Open the KDE Connect app and you should see your "GSConnect" under "Available Devices".  Tap on this and the tap "Request Pairing".
+1) Install GSConnect from the [GNOME Shell Extensions website][ego-install], and once the service has started an icon will appear in the status area.
+3) Install the KDE Connect Android App on your device from [Google Play][google-play] or [F-Droid][f-droid].
+4) Open the App and tap *Pair new device* in the sidebar.
+5) You should see a device named **GSConnect** under *Available Devices*. If not, ensure both devices are connected to the same local network and swipe down to refresh.
+6) Tap on **GSConnect** and then tap *Request Pairing*.
 5) A notification will appear in Gnome and request that you accept the pairing, click "Accept".
 
-Your mobile device and your Gnome desktop are now paired and will remain paired when they are on the same network.  You can now [configure][configure] your device.
+Your mobile device and your Gnome desktop are now paired and will remain paired when they are on the same network. You can now [configure](Preferences) your device.
 
-If you have any issues see the [Frequently Asked Questions][FAQ]
+Please the [FAQ](Frequently-Asked-Questions) in the Wiki for answers to common questions before [opening an issue][git-issue] to report a problem or request a new feature.
 
 ## Installing from Zip
 As of 3.26, Gnome Tweaks can no longer install extensions from Zip files. You can install the zip using the following commands:
@@ -35,7 +30,7 @@ The master branch of this repository is usually fairly stable but may contain so
     cd build
     ninja install-zip
 
-### Dependencies
+## Dependencies
 
 This extension does not depend on an external program such as KDE Connect, MConnect or GConnect.
 
@@ -71,14 +66,13 @@ This extension does not depend on an external program such as KDE Connect, MConn
     * Fedora: `libcanberra-gtk3`
     * Ubuntu: `gnome-session-canberra`
 
+[ego-install]: https://extensions.gnome.org/extension/1319/gsconnect/
+[git-issue]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/
 [releases]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases
 [folks]: https://wiki.gnome.org/Projects/Folks
 [gdata]: https://wiki.gnome.org/Projects/libgdata
 [goa]: https://help.gnome.org/users/gnome-help/stable/accounts.html
 [libcanberra]: http://0pointer.de/lennart/projects/libcanberra/
 [gsound]: https://wiki.gnome.org/Projects/GSound
-[install_from_zip]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/Installation#installing-from-zip
-[playstore]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
-[fdroid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
-[configure]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/Preferences
-[FAQ]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/Frequently-Asked-Questions
+[google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
+[f-droid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
