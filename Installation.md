@@ -7,7 +7,7 @@ Most users should install GSConnect from the [GNOME Shell Extensions website][eg
 6) Tap on **GSConnect** and then tap *Request Pairing*.
 5) A notification will appear in Gnome and request that you accept the pairing, click "Accept".
 
-Your mobile device and your Gnome desktop are now paired and will remain paired when they are on the same network. You can now [configure](Preferences) your device.
+Your Android device is now paired to your desktop and will remain paired when connected to the same local network. You can now [configure](Preferences) your device.
 
 Please the [FAQ](Frequently-Asked-Questions) in the Wiki for answers to common questions before [opening an issue][git-issue] to report a problem or request a new feature.
 
