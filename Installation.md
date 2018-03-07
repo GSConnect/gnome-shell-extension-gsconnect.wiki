@@ -71,7 +71,7 @@ This extension does not depend on an external program such as KDE Connect, MConn
 [f-droid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
 [git-issue]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/
 
-[releases]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases/latest
+[latest-release]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases/latest
 
 [folks]: https://wiki.gnome.org/Projects/Folks
 [gdata]: https://wiki.gnome.org/Projects/libgdata
