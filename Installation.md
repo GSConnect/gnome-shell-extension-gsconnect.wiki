@@ -5,14 +5,14 @@ Most users should install GSConnect from the [GNOME Shell Extensions website][eg
 4) Open the App and tap *Pair new device* in the sidebar.
 5) You should see a device named **GSConnect** under *Available Devices*. If not, ensure both devices are connected to the same local network and swipe down to refresh.
 6) Tap on **GSConnect** and then tap *Request Pairing*.
-5) A notification will appear in Gnome and request that you accept the pairing, click "Accept".
+5) A notification will appear in Gnome giving you 30 seconds to complete the pairing process by clicking "Accept".
 
-Your Android device is now paired to your desktop and will remain paired when connected to the same local network. You can now [configure](Preferences) your device.
+Your Android device is now paired to your desktop and will remain paired when connected to the same local network. You can now [configure](Preferences) your device and plugins.
 
 Please the [FAQ](Frequently-Asked-Questions) in the Wiki for answers to common questions before [opening an issue][git-issue] to report a problem or request a new feature.
 
 ## Installing from Zip
-As of 3.26, Gnome Tweaks can no longer install extensions from Zip files. You can install the zip using the following commands:
+As of 3.26, Gnome Tweaks can no longer install extensions from Zip files. You can install the [latest stable release][latest-release] from Zip using the following commands:
 
 ```sh
 mkdir -p ~/.local/share/gnome-shell/extensions
@@ -67,12 +67,14 @@ This extension does not depend on an external program such as KDE Connect, MConn
     * Ubuntu: `gnome-session-canberra`
 
 [ego-install]: https://extensions.gnome.org/extension/1319/gsconnect/
+[google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
+[f-droid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
 [git-issue]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/
-[releases]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases
+
+[releases]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases/latest
+
 [folks]: https://wiki.gnome.org/Projects/Folks
 [gdata]: https://wiki.gnome.org/Projects/libgdata
 [goa]: https://help.gnome.org/users/gnome-help/stable/accounts.html
 [libcanberra]: http://0pointer.de/lennart/projects/libcanberra/
 [gsound]: https://wiki.gnome.org/Projects/GSound
-[google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
-[f-droid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
