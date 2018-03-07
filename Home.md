@@ -8,7 +8,7 @@ GSConnect is a complete [KDE Connect][kdeconnect] protocol implementation for Gn
 
 ### Getting Started
 
-The easiest way to get started is to install the extension from the official [GNOME Shell Extensions website][ego-install]. There is a short guide for [pairing your first device][wiki-install], [installing from Zip][wiki-install] and a [full list of dependencies][wiki-depends].
+The easiest way to get started is to install the extension from the official [GNOME Shell Extensions website][ego-install]. There is a short guide for [pairing your first device](Installation), [installing from Zip][Installation#installing-from-zip] and a [full list of dependencies](Installation#dependencies).
 
 The [Chrome extension][chrome-extension] and [Firefox Add-on][firefox-addon] can be installed after [Web Browser Integration][web-browser-integration] has been enabled in the preferences.
 
