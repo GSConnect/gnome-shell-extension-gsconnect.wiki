@@ -16,7 +16,7 @@ To connect an Android device, install the KDE Connect Android app from the [Goog
 
 ### Getting Help
 
-Please the [FAQ](Frequently-Asked-Questions) for answers to common questions before [opening an issue][git-issue] to report a problem or request a new feature.
+Please see the [FAQ](Frequently-Asked-Questions) for answers to common questions before [opening an issue][git-issue] to report a problem or request a new feature.
 
 The KDE Connect team has resources available for problems, feature requests and contributions related to the Android App:
 
