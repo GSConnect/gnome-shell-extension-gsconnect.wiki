@@ -1,28 +1,47 @@
-![Extension Screenshot][screenshot]
+# KDE Connect implementation for Gnome Shell 3.24+
 
-This extension is a complete [KDE Connect][kdeconnect] protocol that integrates with Gnome Shell, Nautilus, and Chrome or Firefox, the implementation is written in [GJS][gjs] 
+![Extension Screenshot][screenshot]​
+
+## Overview
+
+GSConnect is a complete [KDE Connect][kdeconnect] protocol implementation for Gnome Shell 3.24+ with Nautilus, Chrome and Firefox integration.
+
+### Getting Started
+
+The easiest way to get started is to install the extension from the official [GNOME Shell Extensions website][ego-install]. There is a short guide for [pairing your first device][wiki-install], [installing from Zip][wiki-install] and a [full list of dependencies][wiki-depends].
+
+The [Chrome extension][chrome-extension] and [Firefox Add-on][firefox-addon] can be installed after [Web Browser Integration][web-browser-integration] has been enabled in the preferences.
 
 To connect an Android device, install the KDE Connect Android app from the [Google Play Store][google-play] or [F-Droid][f-droid].
 
-### Installation
+### Getting Help
 
-This extension has not been reviewed on the official extensions website but is considered a stable replacement for KDE Connect on Gnome Shell.
+Please the [FAQ](Frequently-Asked-Questions) for answers to common questions before [opening an issue][git-issue] to report a problem or request a new feature.
 
-Stable releases are available for download on the [releases page][releases]. The Wiki contains instructions for [building from Git][wiki-git] and full list of [dependencies][wiki-depends].
+The KDE Connect team has resources available for problems, feature requests and contributions related to the Android App:
 
-The [Chrome extension][chrome-extension] and [Firefox Add-on][firefox-addon] can be installed after [Web Browser Integration][web-browser-integration] has been enabled in the preferences.
+* [Bug Tracker][kdec-bugs]
+* [Phabricator][kdec-phabricator]
+* [KDE Connect Mailing List][kdec-mail]
 
 ### Editing the Wiki
 
 Anyone is welcome to correct or add information to the Wiki that they think may be helpful to others. Below are a few recommendations:
 
-* Some readers may be using an online translator, so try to use simple and specific wording. Take care with common mistakes such as **their**/**there**, and try to avoid contractions such as **they're**.
+* Some readers may be using an online translator, so try to use simple and specific wording. Take care with common mistakes such as **their**/**there** which will not be obvious once translated.
 * Remember to remove any private information from screenshots.
 * Remember to update any links on other pages, if necessary.
 * If you would like to make a larger change, like adding or moving a page, consider opening an issue to discuss it with the community.
 
 
 [screenshot]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/screenshot.png
+
+[ego-install]: https://extensions.gnome.org/extension/1319/gsconnect/
+[git-issue]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/
+[kdec-bugs]: https://bugs.kde.org/buglist.cgi?quicksearch=kdeconnect
+[kdec-phabricator]: https://phabricator.kde.org/project/view/159/
+[kdec-mail]: https://mail.kde.org/mailman/listinfo/kdeconnect
+
 [gjs]: https://wiki.gnome.org/Projects/Gjs
 [kdeconnect]: https://community.kde.org/KDEConnect
 [google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
