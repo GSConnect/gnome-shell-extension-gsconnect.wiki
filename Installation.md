@@ -42,7 +42,7 @@ This extension does not depend on an external program such as KDE Connect, MConn
 
   `sshfs` is required to mount remote device filesystems and the plugin cannot be enabled without it.
 
-* [Contacts Integration](Telephony#contacts-integration)
+* [Contacts Integration](Telephony-Plugin#contacts-integration)
 
   Either [Folks][folks] which supports Evolution and Gnome Online Accounts (eg. Google Contacts, NextCloud):
     * Fedora: `folks`,
