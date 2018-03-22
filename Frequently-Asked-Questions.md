@@ -3,6 +3,7 @@ These are some frequently asked questions and answers to help newcomers out.
 * [Requests](#requests)
   * [Can you implement X?](#can-you-implement-x)
   * [Can you support Gnome Shell version X?](#can-you-support-gnome-shell-version-x)
+  * [What is the difference to "usual" KDE Connect/Mconnect?](#what-is-the-difference-to-usual-kde-connect-mconnect)
 * [Connecting Devices](#connecting-devices)
   * [What ports do I need to open?](#what-ports-do-i-need-to-open)
   * [Can I connect devices over the Internet?](#can-i-connect-devices-over-the-internet)
@@ -34,6 +35,10 @@ There are two things to keep in mind when making feature requests:
 ### Can you support Gnome Shell version X?
 
 Only Gnome Shell 3.24 (GJS 1.48) and 3.26 (GJS 1.50) are supported. Most users running older versions of Gnome Shell are doing so because they are running distributions such as an Ubuntu Long-Term Service (LTS) release or something similar. This means not only supporting older versions of Gnome Shell but also Javascript and many other libraries which makes debugging a difficult and long process.
+
+### What is the difference to "usual" KDE Connect/Mconnect?
+
+In contrast to the [MConnect shell extension](https://github.com/andyholmes/gnome-shell-extension-mconnect) this GNOME extension does *not* require the KDE Connect or [Mconnect](https://github.com/bboozzoo/mconnect) server application to be installed. In fact, if you have them installed, you are urged to uninstall them when using this extension, because this GNOME extension has these things built-in.
 
 ## Connecting Devices
 ### What ports do I need to open?
