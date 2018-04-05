@@ -53,7 +53,7 @@ This extension does not depend on an external program such as KDE Connect, MConn
     * Ubuntu: `gir1.2-goa-1.0`, `gir1.2-gdata-0.0`
 
 * [Nautilus Integration](Preferences#nautilus-integration)
-  * Fedora: `nautilus-python`, `nautilus-extensions`
+  * Fedora: `nautilus-python`, `nautilus-extensions`, (F28: `python2-gobject`)
   * Ubuntu: `python-nautilus`, `gir1.2-nautilus-3.0`
 
 * Themed Sound Effects
