@@ -27,6 +27,7 @@ The master branch of this repository is usually fairly stable but may contain so
 
     git clone https://github.com/andyholmes/gnome-shell-extension-gsconnect.git
     meson gnome-shell-extension-gsconnect/ build
+    mkdir -p ~/.local/share/gnome-shell/extensions
     cd build
     ninja install-zip
 
