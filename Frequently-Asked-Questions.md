@@ -5,9 +5,9 @@ These are some frequently asked questions and answers to help newcomers out.
   * [Can you support Gnome Shell version X?](#can-you-support-gnome-shell-version-x)
   * [What is the difference to "usual" KDE Connect/Mconnect?](#what-is-the-difference-to-usual-kde-connect-mconnect)
 * [Connecting Devices](#connecting-devices)
+  * [Why can't I see my device?](#why-cant-i-see-my-device)
   * [What ports do I need to open?](#what-ports-do-i-need-to-open)
   * [Can I connect devices over the Internet?](#can-i-connect-devices-over-the-internet)
-  * [Can I run this and KDE Connect?](#can-i-run-this-and-kde-connect)
   * [Why don't I see the "Mobile Devices" menu in the Gnome System menu?](#why-dont-i-see-the-mobile-devices-menu-in-the-gnome-system-menu)
 * [Plugins](#plugins)
   * [Why can't I use Remote Input in Wayland?](#why-cant-i-use-remote-input-in-wayland)
@@ -41,6 +41,14 @@ Only Gnome Shell 3.24 (GJS 1.48) and 3.26 (GJS 1.50) are supported. Most users r
 In contrast to the [MConnect shell extension](https://github.com/andyholmes/gnome-shell-extension-mconnect) this GNOME extension does *not* require the KDE Connect or [Mconnect](https://github.com/bboozzoo/mconnect) server application to be installed. In fact, if you have them installed, you are urged to uninstall them when using this extension, because this GNOME extension has these things built-in.
 
 ## Connecting Devices
+### Why can't I see my device?
+
+The default port for discovering and connecting to devices is port 1716. If you have KDE Connect installed or running when GSConnect starts it will end up running on port 1717. Although the protocol allows using this port, the Android app will have trouble discovering devices and the `host:port` must be added manually.
+
+![Manually adding a device](https://user-images.githubusercontent.com/1265208/37671023-009fca7a-2c28-11e8-9d14-3fe9f1831982.png)
+
+If you have recently uninstalled KDE Connect, the service (`kdeconnectd`) may still be running and you will have to stop it and restart the GSConnect service. The easiest way to do that is by logging out and logging in again.
+
 ### What ports do I need to open?
 
 The KDE Connect protocol uses ports between 1716 and 1764 over both TCP and UDP to connect and communicate with devices.
@@ -52,10 +60,6 @@ For file transfers, sftp, and syncing notification icons, the protocol uses port
 ### Can I connect devices over the Internet?
 
 Devices are usually discovered by broadcasting a UDP packet to the LAN then receiving incoming TCP connections in response, or receiving a UDP packet from the LAN and responding by opening a TCP connection. There is nothing preventing connecting to devices over the Internet (WAN), so long as the IP address and port are reachable, but there is no support in the extension for initiating such connections.
-
-### Can I run this and KDE Connect?  
-
-There is nothing preventing the extension from working alongside other KDE Connect services, but you may encounter difficulties connecting your devices if it is not bound to port 1716. In this case, you will probably have to manually enter the IP address in the Android app.
 
 ### Why don't I see the "Mobile Devices" menu in the Gnome System menu?
 
