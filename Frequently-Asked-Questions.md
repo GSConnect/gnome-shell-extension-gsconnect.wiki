@@ -49,6 +49,8 @@ The default port for discovering and connecting to devices is port 1716. If you 
 
 If you have recently uninstalled KDE Connect, the service (`kdeconnectd`) may still be running and you will have to stop it and restart the GSConnect service. The easiest way to do that is by logging out and logging in again.
 
+If you have a VPN running on your device (phone), that may block communications. Try turning the VPN off and see if communication is enabled.
+
 ### What ports do I need to open?
 
 The KDE Connect protocol uses ports between 1716 and 1764 over both TCP and UDP to connect and communicate with devices.
