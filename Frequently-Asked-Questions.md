@@ -3,6 +3,7 @@ These are some frequently asked questions and answers to help newcomers out.
 * [Requests](#requests)
   * [Can you implement X?](#can-you-implement-x)
   * [Can you support Gnome Shell version X?](#can-you-support-gnome-shell-version-x)
+  * [Can you support Cinnamon?](#can-you-support-cinnamon)
   * [What is the difference to "usual" KDE Connect/Mconnect?](#what-is-the-difference-to-usual-kde-connect-mconnect)
 * [Connecting Devices](#connecting-devices)
   * [Why can't I see my device?](#why-cant-i-see-my-device)
@@ -35,6 +36,10 @@ There are two things to keep in mind when making feature requests:
 ### Can you support Gnome Shell version X?
 
 Only Gnome Shell 3.24 (GJS 1.48) and 3.26 (GJS 1.50) are supported. Most users running older versions of Gnome Shell are doing so because they are running distributions such as an Ubuntu Long-Term Service (LTS) release or something similar. This means not only supporting older versions of Gnome Shell but also Javascript and many other libraries which makes debugging a difficult and long process.
+
+### Can you support Cinnamon?
+
+Sorry, there are currently no plans to support Cinnamon. The most reasonable approach would be for someone familiar with Cinnamon extensions to maintain a fork kept in sync with master.
 
 ### What is the difference to "usual" KDE Connect/Mconnect?
 
