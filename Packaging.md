@@ -1,0 +1,92 @@
+> ***THIS PAGE IS INCOMPLETE AND/OR OUTDATED***
+
+> **Note to Users**
+> 
+> This documentation is meant for packagers. If you encounter a packaging bug with GSConnect, you should file a *downstream* bug report with the distribution or package maintainer.
+
+GSConnect uses a complete meson build that can produce a user Zip or system package.
+
+If you need additional build options to package GSConnect for your distribution, consider [opening an issue](#) explaining your requirements before maintaining a downstream patch. If the required changes don't break compatibility for another packager, they will probably be approved.
+
+### PackageKit
+
+As of v13 GSConnect includes support for PackageKit. [`service/ui/software.js`](#) contains a `PackageGroup` dictionary containing the possible package names for each distribution to meet a feature's dependencies. This makes it easy for your users to install dependencies, even when they get GSConnect from [extensions.gnome.org](https://extensions.gnome.org/).
+
+You may submit a [Pull Request](#) to add package names for your distribution and there are tables in the [Installation](Installation#dependencies) page that you can add them to.
+
+### Dependencies
+
+Below is a description of requirements for each feature. The core has no external dependencies other than Gnome Shell, so Packagers can decide what they consider core dependencies of GSConnect. Dependencies are defined below as **required** and **recommended** on the assumption that Plugin functionality is core, but external functionality is not.
+
+* **Contacts Integration (libfolks)**
+  
+  **REQUIRES:** `libgobject-2.0.so.0`, `libfolks-eds.so.25`, `Folks-0.6.typelib`
+  
+  GSConnect supports integrating desktop contacts using libfolks, which aggregates contacts from Gnome Online Accounts, Evolution and more.
+  
+  If libfolks is not supported an address book cached from received data will be used.
+  
+* **Files Integration (nautilus-python)**
+  
+  **REQUIRES:** `Nautilus-3.0.typelib`, `libnautilus-python.so`
+
+  GSConnect includes a Nautilus extension written using the Python bindings.
+  
+  If support for n
+
+* **Sound Effects (libcanberra)**
+  
+  **REQUIRES:** `canberra-gtk-play`
+  
+  GSConnect plays sounds from the sound-theme-spec. Most Gnome Shell users will have libcanberra and `canberra-gtk-play` installed as a dependency of the desktop. GSConnect can also use the GSound  API if available, but this is optional.
+  
+  The **Find My Phone** plugin loops a sound effect when receiving a location request.
+
+* **Remote Filesystem (libfuse-sshfs)**
+
+  **REQUIRES:** `sshfs`
+
+  Due to limitations with Android remote file systems can not be mounted using GVfs, Nautilus or any other higher level interface. The `sshfs` binary is used by KDE Connect and GSConnect in nearly identical ways.
+  
+  The **SFTP** plugin uses `sshfs` to access remote filesystems (currently Android only).
+
+### Notes on `meson` options:
+
+* **`--libdir`** *`LIBDIR`*
+
+  Should be the *`LIBDIR`* that `gnome-shell` uses. GSConnect uses this to look for the PulseAudio bindings shipped with `gnome-shell` (`Gvc-1.0.typelib`) that are usually in `PREFIX/LIBDIR/gnome-shell/`. It is assumed to be the same for Mozilla native-messaging-host manifests (see below).
+
+  When installed as a user extension *`LIBDIR`* is inferred from `gjs`'s GIRepository search path. When building as a system package the system default is used (see `meson --help`) if not given. If `PREFIX/LIBDIR/gnome-shell/Gvc-1.0.typelib` is not found at runtime GSConnect will fallback to inferring *`LIBDIR`* from `gjs`.
+  
+* **`--session_bus_services_dir`** *`PATH`*
+
+  GSConnect uses DBus Activation so that the Shell extension can start the service at login and restart it if updated.
+  
+  When installed as a user extension the service file is installed to `XDG_DATA_HOME/dbus-1/services/` by the Shell extension when it is loaded (not enabled/disabled). When building as a system package the default is to check `pkg-config`, then fallback back to `PREFIX/DATADIR/dbus-1/services`.
+
+* **`--nautilus`** *`boolean`*
+
+  Default is `true`. If `false` the file `nautilus-gsconnect.py` will not be installed.
+  
+  When installed as a user extension the Nautilus extension will be installed in `XDG_DATA_HOME/nautilus-python/extensions/` by the Shell extension when it is loaded (not enabled/disabled). When building as a system package it will be installed to `PREFIX/DATADIR/nautilus-python/extensions/`.
+
+* **`--webextension`** *`boolean`*
+
+  Default is `true`. If `false` the WebExtension manifests will not be installed, making it impossible for the Native Messaging Host to be started by the Chrome Extension or Firefox Add-On.
+  
+  When installed as a user extension the manifests are installed by the Shell extension when it is loaded (not enabled/disabled) in the following locations:
+  
+  ```sh
+  XDG_CONFIG_HOME/google-chrome{,-beta,-unstable}/NativeMessagingHosts/
+  XDG_CONFIG_HOME/chromium/NativeMessagingHosts/
+  HOME/.mozilla/native-messaging-hosts/
+  ```
+  
+  When building as a system package:
+  
+  ```sh
+  SYSCONFDIR/opt/chrome/native-messaging-hosts/
+  SYSCONFDIR/chromium/native-messaging-hosts/
+  XDG_CONFIG_HOME/chromium/NativeMessagingHosts/
+  PREFIX/LIBDIR/mozilla/native-messaging-hosts/
+  ```
