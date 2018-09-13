@@ -1,3 +1,12 @@
+> ## ATTENTION
+>
+> GSConnect is in the process of merging a rewrite. Translatable strings are
+> not finalized and pull requests for translations will be considered
+> work-in-progress until further notice. Subscribe to the
+> [Translations Discussion thread](../issues/1) to receive updates.
+>
+> For more information, see [v13 Status](v13-Status).
+
 Thank you for considering contributing a translation to this project. I know it takes a lot of time and effort and I try to make it as easy as possible by using clear language, reusing phrases and keeping changes to a minimum. Consider subscribing to the [Translation Thread](../issues/1) to be notified of new and changed translatables. I usually give a few days notice before the next release, but you're welcome to ask for an extension so your translation can make it into a release.
 
 ### Getting setup
