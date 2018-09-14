@@ -50,7 +50,7 @@ The only true dependency of GSConnect is `gnome-shell >= 3.28`, so packagers can
 
 ### Notes on `meson` Options
 
-If you need additional build options to package GSConnect for your distribution, consider [opening an issue](#) explaining your requirements before maintaining a downstream patch. If the required changes don't break compatibility for another packager, they will probably be approved.
+If you need additional build options to package GSConnect for your distribution, consider opening a [New Issue](../issues/new) describing your requirements before maintaining a downstream patch. If the required changes don't break compatibility for another packager, they will probably be approved.
 
 * **`--libdir`** *`LIBDIR`*
 
