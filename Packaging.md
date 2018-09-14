@@ -2,21 +2,19 @@
 
 > **Note to Users**
 > 
-> This documentation is meant for packagers. If you encounter a packaging bug with GSConnect, you should file a *downstream* bug report with the distribution or package maintainer.
+> This documentation is meant for distribution packagers. If you encounter a packaging bug with GSConnect, you should file a *downstream* bug report with the distribution or package maintainer.
 
 GSConnect uses a complete meson build that can produce a user Zip or system package.
 
-If you need additional build options to package GSConnect for your distribution, consider [opening an issue](#) explaining your requirements before maintaining a downstream patch. If the required changes don't break compatibility for another packager, they will probably be approved.
-
 ### PackageKit
 
-As of v13 GSConnect includes support for PackageKit. [`service/ui/software.js`](#) contains a `PackageGroup` dictionary containing the possible package names for each distribution to meet a feature's dependencies. This makes it easy for your users to install dependencies, even when they get GSConnect from [extensions.gnome.org](https://extensions.gnome.org/).
+As of v13 GSConnect includes support for installing dependencies with PackageKit. [`service/ui/software.js`](#) contains a `PackageGroup` dictionary containing the possible package names for each distribution to meet a feature's dependencies. This makes it easy for your users to install dependencies, even when they get GSConnect from [extensions.gnome.org](https://extensions.gnome.org/).
 
-You may submit a [Pull Request](#) to add package names for your distribution and there are tables in the [Installation](Installation#dependencies) page that you can add them to.
+You may submit a [Pull Request](../pulls) to add package names for your distribution and there are tables in the [Installation](Installation#dependencies) page that you can add them to. Please don't add package names that are not required for a feature to function even if they seem closely related.
 
 ### Dependencies
 
-Below is a description of requirements for each feature. The core has no external dependencies other than Gnome Shell, so Packagers can decide what they consider core dependencies of GSConnect. Dependencies are defined below as **required** and **recommended** on the assumption that Plugin functionality is core, but external functionality is not.
+The only true dependency of GSConnect is `gnome-shell >= 3.28`, so packagers can decide what they consider required or optional dependencies. Each feature below lists the precise shared objects (`.so`), typelibs (`.typelib`) or binaries required, and briefly describes what plugin or functionality requires it.
 
 * **Contacts Integration (libfolks)**
   
@@ -30,15 +28,15 @@ Below is a description of requirements for each feature. The core has no externa
   
   **REQUIRES:** `Nautilus-3.0.typelib`, `libnautilus-python.so`
 
-  GSConnect includes a Nautilus extension written using the Python bindings.
-  
-  If support for n
+  GSConnect includes a Nautilus extension written using the Python bindings allowing files to be sent from the context menu of selected items.
+
+  See the `meson` notes for `--nautilus` below for more information.
 
 * **Sound Effects (libcanberra)**
   
   **REQUIRES:** `canberra-gtk-play`
   
-  GSConnect plays sounds from the sound-theme-spec. Most Gnome Shell users will have libcanberra and `canberra-gtk-play` installed as a dependency of the desktop. GSConnect can also use the GSound  API if available, but this is optional.
+  GSConnect plays sounds from the sound-theme-spec and most Gnome Shell users will have libcanberra and `canberra-gtk-play` installed as a dependency of the desktop. GSConnect can also use the GSound API if available, but this is optional.
   
   The **Find My Phone** plugin loops a sound effect when receiving a location request.
 
@@ -46,11 +44,13 @@ Below is a description of requirements for each feature. The core has no externa
 
   **REQUIRES:** `sshfs`
 
-  Due to limitations with Android remote file systems can not be mounted using GVfs, Nautilus or any other higher level interface. The `sshfs` binary is used by KDE Connect and GSConnect in nearly identical ways.
+  Due to limitations with Android remote file systems can not be mounted using GVfs, Nautilus or any other higher level interface (See [Issue #84](../issues/83)). The `sshfs` binary is used by KDE Connect and GSConnect in nearly identical ways.
   
   The **SFTP** plugin uses `sshfs` to access remote filesystems (currently Android only).
 
-### Notes on `meson` options:
+### Notes on `meson` Options
+
+If you need additional build options to package GSConnect for your distribution, consider [opening an issue](#) explaining your requirements before maintaining a downstream patch. If the required changes don't break compatibility for another packager, they will probably be approved.
 
 * **`--libdir`** *`LIBDIR`*
 
@@ -70,6 +70,8 @@ Below is a description of requirements for each feature. The core has no externa
   
   When installed as a user extension the Nautilus extension will be installed in `XDG_DATA_HOME/nautilus-python/extensions/` by the Shell extension when it is loaded (not enabled/disabled). When building as a system package it will be installed to `PREFIX/DATADIR/nautilus-python/extensions/`.
 
+  Although there is currently no build target for producing a separate package for the Nautilus extension, it's certainly possible if that's appropriate for your distribution.
+
 * **`--webextension`** *`boolean`*
 
   Default is `true`. If `false` the WebExtension manifests will not be installed, making it impossible for the Native Messaging Host to be started by the Chrome Extension or Firefox Add-On.
@@ -87,6 +89,5 @@ Below is a description of requirements for each feature. The core has no externa
   ```sh
   SYSCONFDIR/opt/chrome/native-messaging-hosts/
   SYSCONFDIR/chromium/native-messaging-hosts/
-  XDG_CONFIG_HOME/chromium/NativeMessagingHosts/
   PREFIX/LIBDIR/mozilla/native-messaging-hosts/
   ```
