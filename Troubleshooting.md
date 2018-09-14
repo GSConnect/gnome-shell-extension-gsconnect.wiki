@@ -2,22 +2,19 @@
 
 These are some common problems that may occur when using GSConnect. Please see the [FAQ](Frequently-Asked-Questions) for more general questions about GSConnect.
 
-### Detected Problems
+* [Detected Problems](#detected-problems)
+  * [Network Service Failed](#network-service-failed)
+  * [Bluetooth Service Failed](#bluetooth-service-failed)
+  * [PulseAudio Service Failed](#pulseaudio-error)
+  * [Bluetooth Not Supported](#blutetooth-not-supported)
+  * [Wayland Not Supported](#wayland-not-supported)
 
-* [Network Service Failed](#network-service-failed)
-* [Bluetooth Service Failed](#bluetooth-service-failed)
-* [PulseAudio Service Failed](#pulseaudio-error)
-* [Bluetooth Not Supported](#blutetooth-not-supported)
-* [Wayland Not Supported](#wayland-not-supported)
+* [Connecting Devices](#connecting-devices)
+  * [Connecting an Android Device](#connecting-an-android-device)
 
-### Connecting Devices
-
-* [Connecting an Android Device](#connecting-an-android-device)
-
-### Other problems
-
-* [Can't connect a device](#why-cant-i-see-my-device)
-* [Remote filesystems open in the wrong application](#remote-filesystems-open-in-the-wrong-application)
+* [Other problems](#other-problems)
+  * [Can't connect a device](#why-cant-i-see-my-device)
+  * [Remote filesystems open in the wrong application](#remote-filesystems-open-in-the-wrong-application)
   
 * [Guides](#)
   * [What ports do I need to open?](#what-ports-do-i-need-to-open)
