@@ -74,7 +74,7 @@ If you need additional build options to package GSConnect for your distribution,
 
 * **`--webextension`** *`boolean`*
 
-  Default is `true`. If `false` the WebExtension manifests will not be installed, making it impossible for the Native Messaging Host to be started by the Chrome Extension or Firefox Add-On.
+  Default is `true`. If `false` the WebExtension manifests will not be installed, making it impossible for the Native Messaging Host to be started by the Chrome Extension or Firefox Add-On. Although there is currently no build target for producing a separate package for the manifests it is possible, although the WebExtension itself will always be distributed from the browser's extension or add-on website.
   
   When installed as a user extension the manifests are installed by the Shell extension when it is loaded (not enabled/disabled) in the following locations:
   
