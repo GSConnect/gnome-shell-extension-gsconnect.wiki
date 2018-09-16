@@ -33,10 +33,10 @@ There are also some experimental features included such as Bluetooth and SMS/Con
 |         | Fix GMenu submenus not showing sometimes      |   |
 |         | Fix SMS URI handling                          |   |
 |         | Fix Contacts/Sms UI                           |   |
-|         | Refactor Telephony wrt upcoming SMS Plugin    |   |
 | v13-RC1 | Error detection and notification              |   |
 |         | PackageKit integration                        |   |
 |         | Improve HiDPI support                         |   |
+|         | Refactor Telephony wrt upcoming SMS Plugin    |   |
 | v13-RC2 | Finalize translatable strings                 |   |
 |         | Meson target for WebExtension translations    |   |
 |         | Last call for new & updated translations      |   |
