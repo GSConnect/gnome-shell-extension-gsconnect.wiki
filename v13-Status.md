@@ -4,7 +4,7 @@
 
 v13 represents a major rewrite of GSConnect and contains many changes to the architecture, settings and default behaviour. While much of the code base is stable and functional, there is no doubt that there will be some problems during the transition.
 
-There will be at least one release candidate and testers would be greatly appreciated, especially from users with less common hardware or setups such as HiDPI, touchscreens and Wayland.
+There will be at least one release candidate and testers would be greatly appreciated, especially from users with less common hardware or setups such as HiDPI, touchscreens, Wayland and networks with large numbers of devices.
 
 If you decide to take part in testing, keep in mind that this will be a process, so use your judgement and try to only open a [New Issue][new-issue] for problems that are critical or have broad consequences. Include **[v13]** in the title of the issue when opening.
 
