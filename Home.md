@@ -28,8 +28,6 @@ GSConnect is a complete implementation of KDE Connect especially for Gnome Shell
 with Nautilus, Chrome and Firefox integration. It is does not rely on the KDE
 Connect desktop application and will not work with it installed.
 
-See [Related Projects](#related-projects) for a list of implementations.
-
 ### Getting Started
 
 The easiest way to get started is to install the extension from the official
