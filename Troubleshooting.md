@@ -13,7 +13,6 @@ These are some common problems that may occur when using GSConnect. Please see t
   * [Connecting an Android Device](#connecting-an-android-device)
 
 * [Other problems](#other-problems)
-  * [Can't connect a device](#why-cant-i-see-my-device)
   * [Remote filesystems open in the wrong application](#remote-filesystems-open-in-the-wrong-application)
   
 * [Guides](#)
@@ -95,12 +94,6 @@ Some features require functionality not yet available in Gnome on Wayland. Curre
 
 ![Manually adding a device][add-devices-by-ip]
 
-### Why can't I see my device?
-
-The default port for discovering and connecting to devices is port 1716. If you have KDE Connect installed or running when GSConnect starts it will end up running on port 1717. Although the protocol allows using this port, the Android app will have trouble discovering devices and the `host:port` must be added manually.
-
-![Manually adding a device][add-devices-by-ip]
-
 If you have recently uninstalled KDE Connect, the service (`kdeconnectd`) may still be running and you will have to stop it and restart the GSConnect service. The easiest way to do that is by logging out and logging in again.
 
 If you have a VPN running on your device (phone), that may block communications. Try turning the VPN off and see if communication is enabled.
@@ -112,14 +105,6 @@ GSConnect uses ports between 1716 and 1764 over both TCP and UDP to connect and 
 ### Can I connect devices over the Internet?
 
 Devices are usually discovered by broadcasting a UDP packet to the LAN then receiving incoming TCP connections in response, or receiving a UDP packet from the LAN and responding by opening a TCP connection. There is nothing preventing connecting to devices over the Internet (WAN), so long as the IP address and port are reachable, but there is no support in the extension for initiating such connections.
-
-### Why don't I see the "Mobile Devices" menu in the Gnome System menu?
-
-Make sure the Gnome extension has not been disabled using the "Gnome Tweak Tool" or at https://extensions.gnome.org/local/.
-
-### Why can't I use **Remote Input** in Wayland?
-
-The Remote Input plugin uses AT-SPI to synthesize mouse and keyboard events, which is not functional in Wayland. See the [Remote Input](Remote-Input-Plugin#known-issues) plugin page for more information.
 
 ### Remote filesystems open in the wrong application
 
