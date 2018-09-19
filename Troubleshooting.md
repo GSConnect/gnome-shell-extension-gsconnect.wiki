@@ -5,7 +5,7 @@ These are some common problems that may occur when using GSConnect. Please see t
 * [Detected Problems](#detected-problems)
   * [Network Error](#LanError)
   * [Proxy Error](#ProxyError)
-  * [Bluetooth Service Failed](#BluetoothError)
+  * [Bluetooth Error](#BluetoothError)
   * [PulseAudio Service Failed](#GvcError)
   * [Wayland Not Supported](#WaylandNotSupported)
 
