@@ -93,14 +93,13 @@ Some features require functionality not yet available in Gnome on Wayland. Curre
 3. Click <kbd>Refresh</kbd> in GSConnect preferences or swipe down in the Android app
 4. If the Android device is still not visible, add GSConnect's IP manually:
 
-![Manually adding a device](https://user-images.githubusercontent.com/1265208/37671023-009fca7a-2c28-11e8-9d14-3fe9f1831982.png)
-
+![Manually adding a device][add-devices-by-ip]
 
 ### Why can't I see my device?
 
 The default port for discovering and connecting to devices is port 1716. If you have KDE Connect installed or running when GSConnect starts it will end up running on port 1717. Although the protocol allows using this port, the Android app will have trouble discovering devices and the `host:port` must be added manually.
 
-![Manually adding a device](https://user-images.githubusercontent.com/1265208/37671023-009fca7a-2c28-11e8-9d14-3fe9f1831982.png)
+![Manually adding a device][add-devices-by-ip]
 
 If you have recently uninstalled KDE Connect, the service (`kdeconnectd`) may still be running and you will have to stop it and restart the GSConnect service. The easiest way to do that is by logging out and logging in again.
 
@@ -130,6 +129,7 @@ Sometimes the wrong application is registered as the default handler for the `in
 
 `org.gnome.Nautilus.desktop` can be replaced with another file manager or application if desired.
 
+[add-devices-by-ip]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/add-devices-by-ip.png
 
 [new-issue]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/new
 [design]: https://wiki.gnome.org/Projects/GnomeShell/Design/Principles
