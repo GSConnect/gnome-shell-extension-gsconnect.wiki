@@ -3,7 +3,8 @@
 These are some common problems that may occur when using GSConnect. Please see the [FAQ](Frequently-Asked-Questions) for more general questions about GSConnect.
 
 * [Detected Problems](#detected-problems)
-  * [Network Service Failed](#network-service-failed)
+  * [Network Service Failed](#LanError)
+  * [Proxy Error](#ProxyError)
   * [Bluetooth Service Failed](#bluetooth-service-failed)
   * [PulseAudio Service Failed](#pulseaudio-error)
   * [Bluetooth Not Supported](#blutetooth-not-supported)
@@ -26,7 +27,7 @@ These are some common problems that may occur when using GSConnect. Please see t
 
 This is a short list of common problems that GSConnect can detect automatically. Please do not edit this section.
 
-### Network Service Failed
+<h3 id="LanError">Network Service Failed</h3>
 
 GSConnect requires ports **1716-1764** for **TCP and UDP**. This error means another program is using those ports, usually KDE Connect (`kdeconnectd`).
 
@@ -61,23 +62,23 @@ GSConnect requires ports **1716-1764** for **TCP and UDP**. This error means ano
 
 4. If the problem persists, please open a [New Issue][new-issue].
 
-### Bluetooth Service Failed
+<h3 id="ProxyError">Proxy Error</h3>
+
+This error means a connection failed to connect or authenticate with the network proxy. No further help yet, sorry.
+
+<h3 id="BluetoothError">Bluetooth Service Failed</h3>
 
 Bluetooth support is experimental and not officially supported. This error means that GSConnect failed to connect to Bluez or register the service profile.
 
 If you are interested in developing Bluetooth support in GSConnect, please see the [[DEVEL] Bluetooth Support](https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/17) thread.
 
-### PulseAudio Service Failed
+<h3 id="GvcError">PulseAudio Service Failed</h3>
 
 GSConnect uses the PulseAudio bindings shipped with Gnome Shell for volume control features. This error means that GSConnect failed to find the required typelib (`Gvc-1.0.typelib`).
 
 If you installed GSConnect from a distribution package manager, please file a bug with the package maintainer and reference the [Packaging](Packaging) page. 
 
 If you installed GSConnect from https://extensions.gnome.org or another user install method, please open a [New Issue][new-issue] including your distribution, install method and output of `locate Gvc-1.0.typelib`.
-
-### Bluetooth Not Supported
-
-Some features are not available for Bluetooth connections, such as file transfers and remote filesystem browsing. These feature will be unavailable while connected over Bluetooth.
 
 ### Wayland Not Supported
 
