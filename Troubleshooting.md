@@ -6,7 +6,7 @@ These are some common problems that may occur when using GSConnect. Please see t
   * [Network Error](#LanError)
   * [Proxy Error](#ProxyError)
   * [Bluetooth Error](#BluetoothError)
-  * [PulseAudio Service Failed](#GvcError)
+  * [PulseAudio Error](#GvcError)
   * [Wayland Not Supported](#WaylandNotSupported)
 
 * [Connecting Devices](#connecting-devices)
@@ -71,7 +71,7 @@ Bluetooth support is experimental and not officially supported. This error means
 
 If you are interested in developing Bluetooth support in GSConnect, please see the [[DEVEL] Bluetooth Support](https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/17) thread.
 
-<h3 id="GvcError">PulseAudio Service Failed</h3>
+<h3 id="GvcError">PulseAudio Error</h3>
 
 GSConnect uses the PulseAudio bindings shipped with Gnome Shell for volume control features. This error means that GSConnect failed to find the required typelib (`Gvc-1.0.typelib`).
 
