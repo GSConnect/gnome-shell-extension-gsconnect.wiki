@@ -5,10 +5,9 @@ These are some common problems that may occur when using GSConnect. Please see t
 * [Detected Problems](#detected-problems)
   * [Network Service Failed](#LanError)
   * [Proxy Error](#ProxyError)
-  * [Bluetooth Service Failed](#bluetooth-service-failed)
-  * [PulseAudio Service Failed](#pulseaudio-error)
-  * [Bluetooth Not Supported](#blutetooth-not-supported)
-  * [Wayland Not Supported](#wayland-not-supported)
+  * [Bluetooth Service Failed](#BluetoothError)
+  * [PulseAudio Service Failed](#GvcError)
+  * [Wayland Not Supported](#WaylandNotSupported)
 
 * [Connecting Devices](#connecting-devices)
   * [Connecting an Android Device](#connecting-an-android-device)
@@ -80,7 +79,7 @@ If you installed GSConnect from a distribution package manager, please file a bu
 
 If you installed GSConnect from https://extensions.gnome.org or another user install method, please open a [New Issue][new-issue] including your distribution, install method and output of `locate Gvc-1.0.typelib`.
 
-### Wayland Not Supported
+<h3 id="WaylandNotSupported">Wayland Not Supported</h3>
 
 Some features require functionality not yet available in Gnome on Wayland. Currently **Clipboard** features are enabled using a workaround, but **Remote Input** features are disabled (see [Accessibility + Wayland](https://wiki.gnome.org/Accessibility/Wayland) for more information). **Clipboard** features may be disabled on Wayland in future.
 
