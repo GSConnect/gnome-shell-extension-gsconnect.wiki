@@ -3,7 +3,7 @@
 These are some common problems that may occur when using GSConnect. Please see the [FAQ](Frequently-Asked-Questions) for more general questions about GSConnect.
 
 * [Detected Problems](#detected-problems)
-  * [Network Service Failed](#LanError)
+  * [Network Error](#LanError)
   * [Proxy Error](#ProxyError)
   * [Bluetooth Service Failed](#BluetoothError)
   * [PulseAudio Service Failed](#GvcError)
@@ -26,7 +26,7 @@ These are some common problems that may occur when using GSConnect. Please see t
 
 This is a short list of common problems that GSConnect can detect automatically. Please do not edit this section.
 
-<h3 id="LanError">Network Service Failed</h3>
+<h3 id="LanError">Network Error</h3>
 
 GSConnect requires ports **1716-1764** for **TCP and UDP**. This error means another program is using those ports, usually KDE Connect (`kdeconnectd`).
 
