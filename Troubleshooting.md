@@ -32,32 +32,32 @@ GSConnect requires ports **1716-1764** for **TCP and UDP**. This error means ano
 
 1. Check if KDE Connect is running with `pidof`:
 
-  ```sh
-  $ pidof kdeconnectd
-  18839
-  ```
+    ```sh
+    $ pidof kdeconnectd
+    18839
+    ```
 
    Or check which program is using port 1716 with `lsof` or `ss`:
 
-  ```sh
-  $ lsof -i UDP:1716
-  COMMAND     PID   USER   FD   TYPE  DEVICE SIZE/OFF NODE NAME
-  kdeconnec 18839 andrew   19u  IPv6 2394913      0t0  UDP *:1716
+    ```sh
+    $ lsof -i UDP:1716
+    COMMAND     PID   USER   FD   TYPE  DEVICE SIZE/OFF NODE NAME
+    kdeconnec 18839 andrew   19u  IPv6 2394913      0t0  UDP *:1716
 
-  $ ss -lup sport = :1716
-  State   Recv-Q  Send-Q  Local Address:Port  Peer Address:Port
-  UNCONN  2304    0       0.0.0.0:1716        *:*               users:(("kdeconnectd",pid=18839,fd=19))
-  ```
+    $ ss -lup sport = :1716
+    State   Recv-Q  Send-Q  Local Address:Port  Peer Address:Port
+    UNCONN  2304    0       0.0.0.0:1716        *:*               users:(("kdeconnectd",pid=18839,fd=19))
+    ```
 
 2. If KDE Connect (`kdeconnectd`) is running, you should uninstall it and stop the server. If you have recently uninstalled KDE Connect the server may still be running.
 
-  ```sh
-  $ killall -9 kdeconnectd
-  ```
+    ```sh
+    $ killall -9 kdeconnectd
+    ```
 
 3. Restart GSConnect in the **Advanced** page of the Preferences window.
 
-  [ ***FIXME SCREENSHOT*** ]
+    [ ***FIXME SCREENSHOT*** ]
 
 4. If the problem persists, please open a [New Issue][new-issue].
 
