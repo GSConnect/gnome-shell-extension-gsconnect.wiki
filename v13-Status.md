@@ -2,7 +2,7 @@
 
 ## General
 
-v13 represents a major rewrite of GSConnect and contains many changes to the architecture, settings and default behaviour. While much of the code base is stable and functional, there is no doubt that there will be some problems during the transition.
+v13 will be the next stable release and is based on a major rewrite with many changes to the architecture, settings and default behaviour. While `master` should be stable and functional, there is no doubt that there will be some problems.
 
 There will be at least one release candidate and testers would be greatly appreciated, especially from users with less common hardware or setups such as HiDPI, touchscreens, Wayland and networks with large numbers of devices.
 
