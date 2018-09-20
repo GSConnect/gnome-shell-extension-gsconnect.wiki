@@ -52,11 +52,19 @@ The only true dependency of GSConnect is `gnome-shell >= 3.28`, so packagers can
 
 If you need additional build options to package GSConnect for your distribution, consider opening a [New Issue](../issues/new) describing your requirements before maintaining a downstream patch. If the required changes don't break compatibility for another packager, they will probably be approved.
 
-* **`--libdir`** *`LIBDIR`*
+* **`--libdir`** *`LIBDIR`* *(also see `--gnome_shell_libdir` and `--mozilla_libdir`)*
 
-  Should be the *`LIBDIR`* that `gnome-shell` uses. GSConnect uses this to look for the PulseAudio bindings shipped with `gnome-shell` (`Gvc-1.0.typelib`) that are usually in `PREFIX/LIBDIR/gnome-shell/`. It is assumed to be the same for Mozilla native-messaging-host manifests (see below).
+  Should be the *`LIBDIR`* that `gnome-shell` uses. GSConnect uses this to look for the PulseAudio bindings shipped with `gnome-shell` (`Gvc-1.0.typelib`) that are usually in `PREFIX/LIBDIR/gnome-shell/`.
 
   When installed as a user extension *`LIBDIR`* is inferred from `gjs`'s GIRepository search path. When building as a system package the system default is used (see `meson --help`) if not given. If `PREFIX/LIBDIR/gnome-shell/Gvc-1.0.typelib` is not found at runtime GSConnect will fallback to inferring *`LIBDIR`* from `gjs`.
+
+* **`--gnome_shell_libdir`** *`PATH`*
+
+  Default is `LIBDIR`. If will override `LIBDIR` when searching for `Gvc-1.0.typelib`.
+
+* **`--mozilla_libdir`** *`PATH`*
+
+  Default is `LIBDIR`. If will override `LIBDIR` when installing the Firefox WebExtension manifest.
   
 * **`--session_bus_services_dir`** *`PATH`*
 
