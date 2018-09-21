@@ -19,5 +19,6 @@
   * [Share](Share-Plugin)
   * [Telephony](Telephony-Plugin)
     * [SMS](SMS)
+* [Packaging](Packaging)
 * [Contributing](Contributing)
 * [Translating](Translating)
