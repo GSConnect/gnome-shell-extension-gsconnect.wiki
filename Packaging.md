@@ -1,5 +1,3 @@
-> ***THIS PAGE IS INCOMPLETE AND/OR OUTDATED***
-
 > **Note to Users**
 > 
 > This documentation is meant for distribution packagers. If you encounter a packaging bug with GSConnect, you should file a *downstream* bug report with the distribution or package maintainer.
