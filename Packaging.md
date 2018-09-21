@@ -52,19 +52,15 @@ The only true dependency of GSConnect is `gnome-shell >= 3.28`, so packagers can
 
 If you need additional build options to package GSConnect for your distribution, consider opening a [New Issue](../issues/new) describing your requirements before maintaining a downstream patch. If the required changes don't break compatibility for another packager, they will probably be approved.
 
-* **`--libdir`** *`LIBDIR`* *(also see `--gnome_shell_libdir` and `--mozilla_libdir`)*
+* **`--libdir`** *`LIBDIR`*
 
-  Should be the *`LIBDIR`* that `gnome-shell` uses. GSConnect uses this to look for the PulseAudio bindings shipped with `gnome-shell` (`Gvc-1.0.typelib`) that are usually in `PREFIX/LIBDIR/gnome-shell/`.
+  By default GSConnect uses this to look for the PulseAudio bindings shipped with `gnome-shell` (`Gvc-1.0.typelib`) that are usually in `PREFIX/LIBDIR/gnome-shell/`.
 
   When installed as a user extension *`LIBDIR`* is inferred from `gjs`'s GIRepository search path. When building as a system package the system default is used (see `meson --help`) if not given. If `PREFIX/LIBDIR/gnome-shell/Gvc-1.0.typelib` is not found at runtime GSConnect will fallback to inferring *`LIBDIR`* from `gjs`.
 
 * **`--gnome_shell_libdir`** *`PATH`*
 
-  Default is `LIBDIR`. If will override `LIBDIR` when searching for `Gvc-1.0.typelib`.
-
-* **`--mozilla_libdir`** *`PATH`*
-
-  Default is `LIBDIR`. If will override `LIBDIR` when installing the Firefox WebExtension manifest.
+  Default is `LIBDIR`. If provided it will override `LIBDIR` when searching for `Gvc-1.0.typelib`.
   
 * **`--session_bus_services_dir`** *`PATH`*
 
@@ -78,7 +74,7 @@ If you need additional build options to package GSConnect for your distribution,
   
   When installed as a user extension the Nautilus extension will be installed in `XDG_DATA_HOME/nautilus-python/extensions/` by the Shell extension when it is loaded (not enabled/disabled). When building as a system package it will be installed to `PREFIX/DATADIR/nautilus-python/extensions/`.
 
-  Although there is currently no build target for producing a separate package for the Nautilus extension, it's certainly possible if that's appropriate for your distribution.
+  Although there is currently no build target for producing a separate package for the Nautilus extension, if that's appropriate for your distribution you are welcome to do so. The Nautilus extension only requires access to the Session DBus and translations.
 
 * **`--webextension`** *`boolean`*
 
@@ -98,4 +94,16 @@ If you need additional build options to package GSConnect for your distribution,
   SYSCONFDIR/opt/chrome/native-messaging-hosts/
   SYSCONFDIR/chromium/native-messaging-hosts/
   PREFIX/LIBDIR/mozilla/native-messaging-hosts/
+  ```
+
+* **`--chrome_nmhdir`** *`PATH`*
+* **`--chromium_nmhdir`** *`PATH`*
+* **`--mozilla_nmhdir`** *`PATH`*
+
+  When building as a system package, these three options override the install path for the native messaging hosts so that the destination is:
+  
+  ```sh
+  CHROME_NMHDIR/opt/chrome/native-messaging-hosts/
+  CHROMIUM_NMHDIR/chromium/native-messaging-hosts/
+  MOZILLA_NMHDIR/mozilla/native-messaging-hosts/
   ```
