@@ -8,7 +8,7 @@ GSConnect uses a complete meson build that can produce a user Zip or system pack
 
 ### PackageKit
 
-As of v13 GSConnect includes support for installing dependencies with PackageKit. [`service/ui/software.js`](#) contains a `PackageGroup` dictionary containing the possible package names for each distribution to meet a feature's dependencies. This makes it easy for your users to install dependencies, even when they get GSConnect from [extensions.gnome.org](https://extensions.gnome.org/).
+As of v13 GSConnect includes support for installing dependencies with PackageKit. [`service/ui/packagekit.js`][packagekit-js] contains a `PackageGroup` dictionary containing the possible package names for each distribution to meet a feature's dependencies. This makes it easy for your users to install dependencies, even when they get GSConnect from [extensions.gnome.org](https://extensions.gnome.org/).
 
 You may submit a [Pull Request](../pulls) to add package names for your distribution and there are tables in the [Installation](Installation#dependencies) page that you can add them to. Please don't add package names that are not required for a feature to function even if they seem closely related.
 
@@ -111,3 +111,5 @@ If you need additional build options to package GSConnect for your distribution,
   CHROMIUM_NMHDIR/chromium/native-messaging-hosts/
   MOZILLA_NMHDIR/mozilla/native-messaging-hosts/
   ```
+
+[packagekit-js]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/src/service/ui/packagekit.js
