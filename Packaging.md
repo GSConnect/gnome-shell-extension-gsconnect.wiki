@@ -60,7 +60,11 @@ If you need additional build options to package GSConnect for your distribution,
 
 * **`--gnome_shell_libdir`** *`PATH`*
 
-  Default is `LIBDIR`. If provided it will override `LIBDIR` when searching for `Gvc-1.0.typelib`.
+  Default is `PREFIX/LIBDIR`, where `LIBDIR` is as defined by `--libdir`. If provided it will override `LIBDIR` when searching for `Gvc-1.0.typelib` so that the result is:
+
+  ```sh
+  GNOME_SHELL_LIBDIR/gnome-shell/Gvc-1.0.typelib
+  ```
   
 * **`--session_bus_services_dir`** *`PATH`*
 
