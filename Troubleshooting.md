@@ -30,36 +30,34 @@ This is a short list of common problems that GSConnect can detect automatically.
 
 GSConnect requires ports **1716-1764** for **TCP and UDP**. This error means another program is using those ports, usually KDE Connect (`kdeconnectd`).
 
-1. Check if KDE Connect is running with `pidof`:
+1. **Check if KDE Connect is running**
+
+    If you have recently uninstalled KDE Connect the server may still be running.
 
     ```sh
     $ pidof kdeconnectd
     18839
-    ```
-
-   Or check which program is using port 1716 with `lsof` or `ss`:
-
-    ```sh
     $ lsof -i UDP:1716
     COMMAND     PID   USER   FD   TYPE  DEVICE SIZE/OFF NODE NAME
     kdeconnec 18839 andrew   19u  IPv6 2394913      0t0  UDP *:1716
-
-    $ ss -lup sport = :1716
-    State   Recv-Q  Send-Q  Local Address:Port  Peer Address:Port
-    UNCONN  2304    0       0.0.0.0:1716        *:*               users:(("kdeconnectd",pid=18839,fd=19))
     ```
 
-2. If KDE Connect (`kdeconnectd`) is running, you should uninstall it and stop the server. If you have recently uninstalled KDE Connect the server may still be running.
+2. **Stop KDE Connect (`kdeconnectd`) if it is running**
+
+   You should also uninstall KDE Connect, since it will start each time you log into your session. 
 
     ```sh
     $ killall -9 kdeconnectd
     ```
 
-3. Restart GSConnect in the **Advanced** page of the Preferences window.
+3. **Restart GSConnect in the Service Preferences**
 
-    [ ***FIXME SCREENSHOT*** ]
+    ![Service Preferences][preferences-service]
+   
 
-4. If the problem persists, please open a [New Issue][new-issue].
+4. **Open a New Issue**
+   
+   If you are still getting this error notification, please open a [New Issue][new-issue].
 
 <h3 id="ProxyError">Proxy Error</h3>
 
@@ -95,9 +93,12 @@ Some features require functionality not yet available in Gnome on Wayland. Curre
 1. Install the Android app from [Play Store](#) or [F-droid](#)
 2. Open the Android app and GSConnect preferences
 3. Click <kbd>Refresh</kbd> in GSConnect preferences or swipe down in the Android app
+
+   ![Service Preferences][preferences-service]
+
 4. If the Android device is still not visible, add GSConnect's IP manually:
 
-![Manually adding a device][add-devices-by-ip]
+   <img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/add-devices-by-ip.png" width="640">
 
 If you have recently uninstalled KDE Connect, the service (`kdeconnectd`) may still be running and you will have to stop it and restart the GSConnect service. The easiest way to do that is by logging out and logging in again.
 
@@ -119,7 +120,8 @@ Sometimes the wrong application is registered as the default handler for the `in
 
 `org.gnome.Nautilus.desktop` can be replaced with another file manager or application if desired.
 
-[add-devices-by-ip]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/add-devices-by-ip.png
+[add-devices-by-ip]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/add-devices-by-ip.png
+[preferences-service]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-service.png
 
 [new-issue]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/new
 [design]: https://wiki.gnome.org/Projects/GnomeShell/Design/Principles
