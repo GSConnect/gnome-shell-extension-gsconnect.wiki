@@ -7,6 +7,7 @@ These are some common problems that may occur when using GSConnect. Please see t
   * [Proxy Error](#ProxyError)
   * [Bluetooth Error](#BluetoothError)
   * [PulseAudio Error](#GvcError)
+  * [SSH Signature Error](#SSHSignatureError)
   * [Wayland Not Supported](#WaylandNotSupported)
 
 * [Connecting Devices](#connecting-devices)
@@ -77,6 +78,10 @@ GSConnect uses the PulseAudio bindings shipped with Gnome Shell for volume contr
 If you installed GSConnect from a distribution package manager, please file a bug with the package maintainer and reference the [Packaging](Packaging) page. 
 
 If you installed GSConnect from https://extensions.gnome.org or another user install method, please open a [New Issue][new-issue] including your distribution and output of `locate Gvc-1.0.typelib`.
+
+<h3 id="SSHSignatureError">SSH Signature Error</h3>
+
+Some newer versions of OpenSSH seem to be incompatible with the Android app, which breaks remote file system (SFTP) support. The issue is known by developers and a fix is in progress. Please be patient.
 
 <h3 id="WaylandNotSupported">Wayland Not Supported</h3>
 
