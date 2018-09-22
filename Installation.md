@@ -1,17 +1,27 @@
 Most users should install GSConnect from the [GNOME Shell Extensions website][ego-install] and will want to start by connecting an Android Device. The following steps will guide you through that process.
 
-1) Install GSConnect from the [GNOME Shell Extensions website][ego-install], and once the service has started an icon will appear in the status area.
-3) Install the KDE Connect Android App on your device from [Google Play][google-play] or [F-Droid][f-droid].
-4) Open the App and tap *Pair new device* in the sidebar.
-5) You should see a device named **GSConnect** under *Available Devices*. If not, ensure both devices are connected to the same local network and swipe down to refresh.
-6) Tap on **GSConnect** and then tap *Request Pairing*.
-5) A notification will appear in Gnome giving you 30 seconds to complete the pairing process by clicking "Accept".
+1. Install GSConnect from the [GNOME Shell Extensions website][ego-install], and once the service has started an icon will appear in the status area.
+2. Install the KDE Connect Android App on your device from [Google Play][google-play] or [F-Droid][f-droid].
+3. Open the App and tap <kbd>**⊕ Pair new device**</kbd> in the sidebar.
 
-Your Android device is now paired to your desktop and will remain paired when connected to the same local network. You can now [configure](Preferences) your device and plugins.
+   <img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/main-sidebar.png" width="300" />
 
-Please the [FAQ](Frequently-Asked-Questions) in the Wiki for answers to common questions before [opening an issue][git-issue] to report a problem or request a new feature.
+4. You should see a device named **GSConnect** under *Available Devices*. If not, ensure both devices are connected to the same local network and swipe down to refresh.
+
+   <img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/main-activity.png" width="300" />
+   
+5. Tap on <kbd>**GSConnect**</kbd> and then tap <kbd>**REQUEST PAIRING**</kbd>.
+
+   <img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/device-request-pairing.png" width="300" />
+   
+6. A desktop notification will be shown giving you 30 seconds to complete the pairing process by clicking <kbd>**Accept**</kbd>.
+
+Your Android device is now paired to your desktop and you can now [configure](Preferences) your device and plugins.
+
+If you are having trouble connecting a device, please see [Troubleshooting](../Troubleshooting) before opening a [New Issue](../issues/new).
 
 ## Installing from Zip
+
 As of 3.26, Gnome Tweaks can no longer install extensions from Zip files. You can install the [latest stable release][latest-release] from Zip using the following commands:
 
 ```sh
@@ -23,59 +33,83 @@ unzip -o gsconnect.andyholmes.github.io.zip -d ~/.local/share/gnome-shell/extens
 * Wayland users must log out and log back in.
 
 ## Building from Git
+
 The master branch of this repository is usually fairly stable but may contain some features still in development or unpolished user interface elements. If that's okay, you can build and install from git with [Meson](http://mesonbuild.com):
 
-    git clone https://github.com/andyholmes/gnome-shell-extension-gsconnect.git
-    meson gnome-shell-extension-gsconnect/ build
-    mkdir -p ~/.local/share/gnome-shell/extensions
-    cd build
-    ninja install-zip
+```sh
+$ git clone https://github.com/andyholmes/gnome-shell-extension-gsconnect.git
+$ meson gnome-shell-extension-gsconnect/ _build
+$ mkdir -p ~/.local/share/gnome-shell/extensions
+$ ninja -C _build install-zip
+```
+
+If you are interested in packaging GSConnect for your distribution, please see the [Packaging](Packaging) page. It can be built for system installation using the default `install` target:
+
+```sh
+meson --prefix /usr --libdir lib/ gnome-shell-extension-gsconnect/ _build
+ninja -C _build install
+```
 
 ## Dependencies
 
-This extension does not depend on an external program such as KDE Connect, MConnect or GConnect.
+**This extension does not depend on the KDE Connect desktop application**
 
-* Gnome Shell >= 3.24 (GJS >= 1.48)
+**v12** requires `gnome-shell 3.24-3.28`, while v13 will require `gnome-shell >= 3.28`. Some plugin features require additional software to be installed. As of v13, GSConnect can install dependencies using PackageKit:
 
-  Versions of Gnome Shell older than 3.24 or GJS older than 1.48 are [not supported](Frequently-Asked-Questions#can-you-support-gnome-shell-version-x).
+* <img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-software.png">
 
-* [Browse Files](Browse-Files-Plugin)
 
-  `sshfs` is required to mount remote device filesystems and the plugin cannot be enabled without it.
+* **Remote Filesystems** require [sshfs][sshfs] to be mounted and accessed. This is required by the *SFTP* plugin.
+  
+  | Distribution  | Required Packages |
+  |---------------|-------------------|
+  | Arch          | `sshfs`           |
+  | Debian/Ubuntu | `sshfs`           |
+  | Fedora        | `fuse-sshfs`      |
+  | Gentoo        | `sshfs`           |
+  | openSUSE      | `sshfs`           |
 
-* [Contacts Integration](Telephony-Plugin#contacts-integration)
+* **Sound Effects** require [libcanberra][libcanberra] and [GSound][gsound] can be used if available. This is required by the *Find My Phone* plugin.
+  
+  | Distribution  | Required Packages        | Optional Packages            |
+  |---------------|--------------------------|------------------------------|
+  | Arch          | `libcanberra`            | `gsound`                     |
+  | Debian/Ubuntu | `gnome-session-canberra` | `gir1.2-gsound-1.0`          |
+  | Fedora        | `libcanberra-gtk3`       | `gsound`                     |
+  | Gentoo        | `libcanberra`            | `gsound`                     |
+  | openSUSE      | `canberra-gtk-play`      | `typelib-1_0-GSound`         |
 
-  Either [Folks][folks] which supports Evolution and Gnome Online Accounts (eg. Google Contacts, NextCloud):
-    * Fedora: `folks`,
-    * Ubuntu: `libfolks-dev`, `libfolks-eds25`
+* **Contacts Integration** requires [Folks][folks] to access desktop contacts (Gnome Online Accounts, Evolution, local address book). This can be used by the *Telephony* and *Notifications* plugins.
+  
+  | Distribution  | Required Packages                                      |
+  |---------------|--------------------------------------------------------|
+  | Arch          | `folks`                                                |
+  | Debian/Ubuntu | `libglib2.0-dev`, `gir1.2-folks-0.6`, `libfolks-eds25` |
+  | Fedora        | `folks`                                                |
+  | Gentoo        | `folks`                                                |
+  | openSUSE      | `typelib-1_0-FolksEds-0_6`                             |
 
-  Or Google Contacts via [GData][gdata] and [Gnome Online Accounts][goa]
-    * Fedora: `gnome-online-accounts`, `libgdata`
-    * Ubuntu: `gir1.2-goa-1.0`, `gir1.2-gdata-0.0`
+* **Files Integration** requires [Nautilus Extensions][nautilus] to modify the context menu. This can be used to share files from Nautilus.
+  
+  | Distribution  | Required Packages                                      |
+  |---------------|--------------------------------------------------------|
+  | Arch          | `python-nautilus`                                      |
+  | Debian/Ubuntu | `python-nautilus`, `gir1.2-nautilus-3.0`               |
+  | Fedora        | `nautilus-python`, `nautilus-extensions`               |
+  | Gentoo        | `nautilus-python`                                      |
+  | openSUSE      | `python-nautilus`                                      |
 
-* [Nautilus Integration](Preferences#nautilus-integration)
-  * Fedora: `nautilus-python`, `nautilus-extensions`, (F28: `python2-gobject`)
-  * Ubuntu: `python-nautilus`, `gir1.2-nautilus-3.0`
-
-* Themed Sound Effects
-
-  Either [GSound][gsound]
-    * Fedora: `gsound`
-    * Ubuntu: `gir1.2-gsound-1.0`
-
-  Or the [libcanberra][libcanberra] tool `canberra-gtk-play`
-    * Fedora: `libcanberra-gtk3`
-    * Ubuntu: `gnome-session-canberra`
 
 [ego-install]: https://extensions.gnome.org/extension/1319/gsconnect/
 [google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
 [f-droid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
-[git-issue]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/
+
+[pair-new-device]: ../extra/kdeconnect-android/pair-new-device.png
 
 [latest-release]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases/latest
 
 [folks]: https://wiki.gnome.org/Projects/Folks
-[gdata]: https://wiki.gnome.org/Projects/libgdata
-[goa]: https://help.gnome.org/users/gnome-help/stable/accounts.html
+[nautilus]: https://wiki.gnome.org/Projects/NautilusPython
+[sshfs]: https://github.com/libfuse/sshfs
 [libcanberra]: http://0pointer.de/lennart/projects/libcanberra/
 [gsound]: https://wiki.gnome.org/Projects/GSound
