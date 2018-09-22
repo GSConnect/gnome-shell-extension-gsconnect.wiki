@@ -105,9 +105,9 @@ If you need additional build options to package GSConnect for your distribution,
   When building as a system package, these three options override the install path for the native messaging hosts so that the destination is:
   
   ```sh
-  CHROME_NMHDIR/opt/chrome/native-messaging-hosts/
-  CHROMIUM_NMHDIR/chromium/native-messaging-hosts/
-  MOZILLA_NMHDIR/mozilla/native-messaging-hosts/
+  CHROME_NMHDIR/org.gnome.shell.extensions.gsconnect.json
+  CHROMIUM_NMHDIR/org.gnome.shell.extensions.gsconnect.json
+  MOZILLA_NMHDIR/org.gnome.shell.extensions.gsconnect.json
   ```
 
 [packagekit-js]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/src/service/ui/packagekit.js
