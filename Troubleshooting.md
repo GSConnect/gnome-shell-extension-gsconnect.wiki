@@ -1,5 +1,3 @@
-> ***THIS PAGE IS INCOMPLETE AND/OR OUTDATED***
-
 These are some common problems that may occur when using GSConnect. Please see the [FAQ](Frequently-Asked-Questions) for more general questions about GSConnect.
 
 * [Detected Problems](#detected-problems)
