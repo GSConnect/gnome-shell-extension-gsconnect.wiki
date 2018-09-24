@@ -75,8 +75,16 @@ Some features require functionality not yet available in Gnome on Wayland. Curre
 
 ### Connecting an Android device
 
-1. Install the Android app from [Play Store][google-play] or [F-droid][f-droid]
+1. Install the [KDE Connect][kdeconnect] Android app from [Play Store][google-play] or [F-droid][f-droid]
+
+   [<img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' height='80'/>][google-play][<img src="https://f-droid.org/badge/get-it-on.png"
+      alt="Get it on F-Droid"
+      height="80">][f-droid]
+
 2. Open the Android app and GSConnect preferences
+
+    ![GSConnect & KDE Connect Android][gsconnect-android]
+
 3. Click <kbd>Refresh</kbd> in GSConnect preferences or the Android app
 
    ![Service Preferences][preferences-refresh]
@@ -109,10 +117,12 @@ Sometimes the wrong application is registered as the default handler for the `in
 [preferences-service]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-service.png
 [preferences-service-restart]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-service-restart.png
 [preferences-shell]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-shell.png
+[gsconnect-android]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/gsconnect-android.png
 
 [new-issue]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/new
 [design]: https://wiki.gnome.org/Projects/GnomeShell/Design/Principles
 [hig]: https://developer.gnome.org/hig/stable/
 [dconf-editor]: https://wiki.gnome.org/Projects/dconf#GUI_editor
+[kdeconnect]: https://community.kde.org/KDEConnect
 [google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
 [f-droid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
