@@ -5,7 +5,6 @@ These are some common problems that may occur when using GSConnect. Please see t
 * [Detected Problems](#detected-problems)
   * [Network Error](#LanError)
   * [Proxy Error](#ProxyError)
-  * [Bluetooth Error](#BluetoothError)
   * [PulseAudio Error](#GvcError)
   * [Incompatible SSH Library](#SSHSignatureError)
   * [Wayland Not Supported](#WaylandNotSupported)
@@ -62,12 +61,6 @@ GSConnect requires ports **1716-1764** for **TCP and UDP**. This error means ano
 <h3 id="ProxyError">Proxy Error</h3>
 
 This error means a connection failed to connect or authenticate with the network proxy. No further help yet, sorry.
-
-<h3 id="BluetoothError">Bluetooth Service Failed</h3>
-
-Bluetooth support is experimental and not officially supported. This error means that GSConnect failed to connect to Bluez or register the service profile.
-
-If you are interested in developing Bluetooth support in GSConnect, please see the [[DEVEL] Bluetooth Support](https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/17) thread.
 
 <h3 id="GvcError">PulseAudio Error</h3>
 
