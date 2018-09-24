@@ -70,7 +70,7 @@ Some newer versions of OpenSSH seem to be incompatible with the Android app, whi
 
 <h3 id="WaylandNotSupported">Wayland Not Supported</h3>
 
-Some features require functionality not yet available in Gnome on Wayland. Currently **Clipboard features are enabled** using a workaround, but **Remote Input features are disabled** (see [Accessibility + Wayland](https://wiki.gnome.org/Accessibility/Wayland) for more information). **Clipboard** features may be disabled on Wayland in future.
+Some features require functionality not yet available in Gnome on Wayland. Currently **Clipboard features are enabled** using a workaround, but **Remote Input features are disabled** (see [Accessibility + Wayland](https://wiki.gnome.org/Accessibility/Wayland) for more information). Clipboard features may be disabled on Wayland in future.
 
 
 ## Connecting Devices
