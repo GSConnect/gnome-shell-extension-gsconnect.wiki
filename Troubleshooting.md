@@ -43,7 +43,7 @@ GSConnect requires ports **1716-1764** for **TCP and UDP**. This error means ano
 
 3. **Restart GSConnect in the Service Preferences**
 
-    ![Service Preferences][preferences-service]
+    ![Restart the service][preferences-service-restart]
    
 
 4. **Open a New Issue**
@@ -107,6 +107,7 @@ Sometimes the wrong application is registered as the default handler for the `in
 [preferences-connect-to]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-connect-to.png
 [preferences-refresh]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-refresh.png
 [preferences-service]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-service.png
+[preferences-service-restart]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-service-restart.png
 [preferences-shell]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-shell.png
 
 [new-issue]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/new
