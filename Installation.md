@@ -1,20 +1,29 @@
 Most users should install GSConnect from the [GNOME Shell Extensions website][ego-install] and will want to start by connecting an Android Device. The following steps will guide you through that process.
 
-1. Install GSConnect from the [GNOME Shell Extensions website][ego-install], and once the service has started an icon will appear in the status area.
-2. Install the KDE Connect Android App on your device from [Google Play][google-play] or [F-Droid][f-droid].
+1. Install GSConnect from the [GNOME Shell Extensions website][ego-install], and the service icon will appear when it has started.
+   ![ego][ego]
+
+2. Install the [KDE Connect][kdeconnect] Android App.
+
+   [<img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' height='80'/>][google-play][<img src="https://f-droid.org/badge/get-it-on.png"
+      alt="Get it on F-Droid"
+      height="80">][f-droid]
+
 3. Open the App and tap <kbd>**⊕ Pair new device**</kbd> in the sidebar.
 
    <img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/main-sidebar.png" width="300" />
 
 4. You should see a device named **GSConnect** under *Available Devices*. If not, ensure both devices are connected to the same local network and swipe down to refresh.
 
-   <img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/main-activity.png" width="300" />
+   ![GSConnect & KDE Connect Android][gsconnect-android]
    
 5. Tap on <kbd>**GSConnect**</kbd> and then tap <kbd>**REQUEST PAIRING**</kbd>.
 
    <img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/device-request-pairing.png" width="300" />
    
 6. A desktop notification will be shown giving you 30 seconds to complete the pairing process by clicking <kbd>**Accept**</kbd>.
+
+   ![Pair Request][pair-notification]
 
 Your Android device is now paired to your desktop and you can now [configure](Preferences) your device and plugins.
 
@@ -101,6 +110,11 @@ ninja -C _build install
 
 
 [ego-install]: https://extensions.gnome.org/extension/1319/gsconnect/
+[ego]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/ego-service-icon.png
+[gsconnect-android]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/gsconnect-android.png
+[pair-notification]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/pair-notification.png
+
+[kdeconnect]: https://community.kde.org/KDEConnect
 [google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
 [f-droid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
 
