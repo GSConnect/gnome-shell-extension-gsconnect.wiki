@@ -14,12 +14,6 @@ These are some common problems that may occur when using GSConnect. Please see t
 
 * [Other problems](#other-problems)
   * [Remote filesystems open in the wrong application](#remote-filesystems-open-in-the-wrong-application)
-  
-* [Guides](#)
-  * [What ports do I need to open?](#what-ports-do-i-need-to-open)
-  * [Why can't I use Remote Input in Wayland?](#why-cant-i-use-remote-input-in-wayland)
-  * [Can I connect devices over the Internet?](#can-i-connect-devices-over-the-internet)
-  * [Why don't I see the "Mobile Devices" menu in the Gnome System menu?](#why-dont-i-see-the-mobile-devices-menu-in-the-gnome-system-menu)
 
 ## Detected Problems
 
