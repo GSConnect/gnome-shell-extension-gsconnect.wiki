@@ -76,34 +76,32 @@ Some newer versions of OpenSSH seem to be incompatible with the Android app, whi
 
 <h3 id="WaylandNotSupported">Wayland Not Supported</h3>
 
-Some features require functionality not yet available in Gnome on Wayland. Currently **Clipboard** features are enabled using a workaround, but **Remote Input** features are disabled (see [Accessibility + Wayland](https://wiki.gnome.org/Accessibility/Wayland) for more information). **Clipboard** features may be disabled on Wayland in future.
+Some features require functionality not yet available in Gnome on Wayland. Currently **Clipboard features are enabled** using a workaround, but **Remote Input features are disabled** (see [Accessibility + Wayland](https://wiki.gnome.org/Accessibility/Wayland) for more information). **Clipboard** features may be disabled on Wayland in future.
 
 
 ## Connecting Devices
 
 ### Connecting an Android device
 
-1. Install the Android app from [Play Store](#) or [F-droid](#)
+1. Install the Android app from [Play Store][google-play] or [F-droid][f-droid]
 2. Open the Android app and GSConnect preferences
-3. Click <kbd>Refresh</kbd> in GSConnect preferences or swipe down in the Android app
+3. Click <kbd>Refresh</kbd> in GSConnect preferences or the Android app
 
-   ![Service Preferences][preferences-service]
+   ![Service Preferences][preferences-refresh]
 
-4. If the Android device is still not visible, add GSConnect's IP manually:
+4. If still not successful, try adding GSConnect's IP manually:
 
    <img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/add-devices-by-ip.png" width="640">
 
-If you have recently uninstalled KDE Connect, the service (`kdeconnectd`) may still be running and you will have to stop it and restart the GSConnect service. The easiest way to do that is by logging out and logging in again.
+5. Then try connecting to the Android device directly:
 
-If you have a VPN running on your device (phone), that may block communications. Try turning the VPN off and see if communication is enabled.
+    ![Connect to...][preferences-connect-to]
 
-### What ports do I need to open?
+6. Check you Proxy, Router and VPN
 
-GSConnect uses ports between 1716 and 1764 over both TCP and UDP to connect and communicate with devices. See [Network Service Failed](#network-service-failed).
+   You must open ports **1716-1764** for **TCP and UDP** and **allow broadcasts**.
 
-### Can I connect devices over the Internet?
-
-Devices are usually discovered by broadcasting a UDP packet to the LAN then receiving incoming TCP connections in response, or receiving a UDP packet from the LAN and responding by opening a TCP connection. There is nothing preventing connecting to devices over the Internet (WAN), so long as the IP address and port are reachable, but there is no support in the extension for initiating such connections.
+7. Open a [New Issue][new-issue].
 
 ### Remote filesystems open in the wrong application
 
@@ -114,9 +112,14 @@ Sometimes the wrong application is registered as the default handler for the `in
 `org.gnome.Nautilus.desktop` can be replaced with another file manager or application if desired.
 
 [add-devices-by-ip]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/add-devices-by-ip.png
+[preferences-connect-to]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-connect-to.png
+[preferences-refresh]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-refresh.png
 [preferences-service]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-service.png
+[preferences-shell]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-shell.png
 
 [new-issue]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/new
 [design]: https://wiki.gnome.org/Projects/GnomeShell/Design/Principles
 [hig]: https://developer.gnome.org/hig/stable/
 [dconf-editor]: https://wiki.gnome.org/Projects/dconf#GUI_editor
+[google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
+[f-droid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
