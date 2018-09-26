@@ -50,20 +50,15 @@ The only true dependency of GSConnect is `gnome-shell >= 3.28`, so packagers can
 
 If you need additional build options to package GSConnect for your distribution, consider opening a [New Issue](../issues/new) describing your requirements before maintaining a downstream patch. If the required changes don't break compatibility for another packager, they will probably be approved.
 
-  By default GSConnect uses this to look for the PulseAudio bindings shipped with `gnome-shell` (`Gvc-1.0.typelib`) that are usually in `PREFIX/LIBDIR/gnome-shell/`.
-
-* **`--libdir`** *`LIBDIR`*
-
-  By default GSConnect uses this when looking for the PulseAudio bindings shipped with `gnome-shell` (`Gvc-1.0.typelib`) that are usually in `PREFIX/LIBDIR/gnome-shell/`.
-
-  When installed as a user extension *`PREFIX/LIBDIR`* is inferred from `gjs`'s GIRepository search path. When building as a system package the system default is used (see `meson --help`) if not given. If `PREFIX/LIBDIR/gnome-shell/Gvc-1.0.typelib` is not found at runtime GSConnect will fallback to inferring the path from `gjs`.
-
 * **`-Dgnome_shell_libdir=PATH`**
 
   Default is `PREFIX/LIBDIR`, where `LIBDIR` is as defined by `--libdir`. If provided it will override `LIBDIR` when searching for `Gvc-1.0.typelib` so that the result is:
 
   ```sh
   GNOME_SHELL_LIBDIR/gnome-shell/Gvc-1.0.typelib
+  ```
+
+  When installed as a user extension *`PREFIX/LIBDIR`* is inferred from `gjs`'s GIRepository search path. When building as a system package, GSConnect will fallback to this behaviour if `GNOME_SHELL_LIBDIR/gnome-shell/Gvc-1.0.typelib` is not found at runtime.
 
 * **`-Dgsettings_schemadir=PATH`**
 
@@ -82,6 +77,12 @@ If you need additional build options to package GSConnect for your distribution,
   GSConnect uses DBus Activation so that the Shell extension can start the service at login and restart it if updated.
   
   When installed as a user extension the service file is installed to `XDG_DATA_HOME/dbus-1/services/` by the Shell extension when it is loaded (not enabled/disabled). When building as a system package the default is to check `pkg-config`, then fallback back to `PREFIX/DATADIR/dbus-1/services`.
+
+* **`-Dfusermount_path=fusermount`**
+* **`-Dopenssl_path=openssl`**
+* **`-Dsshfs_path=sshfs`**
+
+   When building as a system package, each option will override the default behaviour of searching `PATH` when spawning an external process. In other words, the default is the executable name (eg. `sshfs`), but may be overriden with an absolute path to the executable (eg. `/usr/bin/sshfs`).
 
 * **`-Dnautilus=true`**
 
