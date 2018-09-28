@@ -8,7 +8,32 @@ GSConnect is made of two distinct parts; the Gnome Shell extension and the servi
 
 ### Gnome Shell
 
-The Shell extension includes default CSS rules in [`stylesheet.css`][stylesheet-css]
+The Shell extension includes default CSS rules in [`stylesheet.css`][stylesheet-css]. The main UI widget in GSConnect is the device menu, which has an object hierarchy like so:
+
+* `PopupMenu.PopupBaseMenuItem.gsconnect-device-box`
+  * `StButton.gsconnect-device-button`
+    * `StDrawingArea`
+  * `StBoxLayout.gsconnect-control-box`
+    * `StBoxLayout.gsconnect-title-bar`
+      * `StLabel.gsconnect-device-name`
+        * `StWidget.gsconnect-title-separator` (inherits from .popup-separator-menu-item)
+        * `StBoxLayout.gsconnect-device-battery`
+          * `StLabel`
+          * `StIcon`
+    * `StBoxLayout.gsconnect-plugin-bar`
+      * `StButton.gsconnect-menu-action` (inherits from .system-menu-action)
+        * `StIcon`
+    * `StBoxLayout.gsconnect-status-bar`
+      * `StLabel`
+
+#### Tooltips
+
+GSConnect uses custom tooltip widgets with an object hierarchy like so:
+
+* `StBin.gsconnect-tooltip`
+  * `StBoxLayout`
+    * `StIcon`
+    * `StLabel`
 
 ### Gtk
 
