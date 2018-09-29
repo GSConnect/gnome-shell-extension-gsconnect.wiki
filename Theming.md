@@ -8,23 +8,55 @@ GSConnect is made of two distinct parts; the Gnome Shell extension and the servi
 
 ### Gnome Shell
 
-The Shell extension includes default CSS rules in [`stylesheet.css`][stylesheet-css]. The main UI widget in GSConnect is the device menu, which has an object hierarchy like so:
+The Shell extension includes default CSS rules in [`stylesheet.css`][stylesheet-css] and is more likely the CSS you will change as a themer.
 
-* `PopupMenu.PopupBaseMenuItem.gsconnect-device-box`
+#### Device Menu
+
+ The main UI widget in GSConnect is the **Device Menu**, used in both the User Menu and Indicator display modes, which inherits from `.popup-menu-item`.
+
+Of special note is the `.gsconnect-device-button` which is the circular widget with device icon in the center. The child `StDrawingArea` will scale itself to the desktop scale factor and the width/height given (more details in [`stylesheet.css`][stylesheet-css]).
+
+* `PopupMenu.PopupBaseMenuItem.gsconnect-device` (inherits from `.popup-menu-item`)
   * `StButton.gsconnect-device-button`
     * `StDrawingArea`
-  * `StBoxLayout.gsconnect-control-box`
-    * `StBoxLayout.gsconnect-title-bar`
+  * `StBoxLayout.gsconnect-device-box`
+    * `StBoxLayout.gsconnect-device-title`
       * `StLabel.gsconnect-device-name`
-        * `StWidget.gsconnect-title-separator` (inherits from .popup-separator-menu-item)
+        * `StWidget.popup-separator-menu-item`
         * `StBoxLayout.gsconnect-device-battery`
           * `StLabel`
           * `StIcon`
-    * `StBoxLayout.gsconnect-plugin-bar`
-      * `StButton.gsconnect-menu-action` (inherits from .system-menu-action)
+    * `StBoxLayout.gsconnect-device-actions`
+      * `StButton.gsconnect-device-action` (inherits from `.system-menu-action`)
         * `StIcon`
-    * `StBoxLayout.gsconnect-status-bar`
+    * `StBoxLayout.gsconnect-device-status`
       * `StLabel`
+
+#### Do Not Disturb
+
+This dialog generally inherits from the Network Manager dialog (`.nm-dialog`) in Gnome Shell, but provides a top-level class `.gsconnect-dnd-dialog` to make overriding easier. There are also classes for the timer and radio button widgets (currently only used in this dialog):
+
+* `ModalDialog.ModalDialog.gsconnect-dnd-dialog` (inherits from `.nm-dialog`)
+  * `StBoxLayout.nm-dialog-header-hbox`
+    * `StIcon.nm-dialog-header-icon`
+    * `StBoxLayout`
+      * `StLabel.nm-dialog-header`
+      * `StLabel.nm-dialog-subheader`
+    * `StBoxLayout.nm-dialog-content`
+      * `StBoxLayout.gsconnect-radio-list`
+        * `StBoxLayout.gsconnect-radio-button` (Until you turn off...)
+          * `StButton.pager-button`
+            * `StIcon`
+          * `StLabel`
+        * `StBoxLayout.gsconnect-radio-button` (Until 00:00)
+          * `StButton.pager-button`
+            * `StIcon`
+          * `StBoxLayout.gsconnect-dnd-timer`
+            * `StLabel`
+            * `StButton.pager-button`
+              * `StIcon`
+            * `StButton.pager-button`
+              * `StIcon`
 
 #### Tooltips
 
