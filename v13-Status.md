@@ -38,7 +38,7 @@ There are also some experimental features included such as Bluetooth and SMS/Con
 |         | Improve HiDPI support                         | ✓ |
 |         | Refactor Telephony wrt upcoming SMS Plugin    | ✓ |
 |         | Script for WebExtension translations          | ✓ |
-|         | Fix #212                                      |   |
+|         | Fix #212                                      | ✓ |
 | v13-RC1 | First release candidate                       |   |
 |         | Finalize translatable strings                 |   |
 |         | Confirm requirements of distro packagers      |   |
