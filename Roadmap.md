@@ -1,32 +1,26 @@
 > **NOTE: This wiki page is for testers and developers, please do not edit it.**
 
-## General
-
-v13 will be the next stable release and is based on a major rewrite with many changes to the architecture, settings and default behaviour. While `master` should be stable and functional, there is no doubt that there will be some problems.
-
-There will be at least one release candidate and testers would be greatly appreciated, especially from users with less common hardware or setups such as HiDPI, touchscreens, Wayland and networks with large numbers of devices.
-
-If you decide to take part in testing, keep in mind that this will be a process, so use your judgement and try to only open a [New Issue][new-issue] for problems that are critical or have broad consequences. Include **[v13]** in the title of the issue when opening.
-
-For discussion and questions about v13, please use the IRC/Matrix channel:
+For discussion and questions, please use the IRC/Matrix channel:
 
 * IRC: irc://irc.gimp.org/#gsconnect
 * Matrix: https://matrix.to/#/#_gimpnet_#gsconnect:matrix.org
 
-## Notable Changes
+## Current Status
 
-* Requires `gnome-shell >= 3.28`
-* All supported plugins are loaded by default
-* New `systemvolume`/PulseAudio plugin
-* New "Do Not Disturb" feature in User Menu
-* Improved notification support (GNotifications and behaviour)
-* Support for GData (Google) dropped in favour of libfolks aggregation
-* Most DBus interfaces replaced by GAction/GMenu and ObjectManager
-* More use of async and threading
+The next stable release will be **v13**, based on rewrite. The current development release is **v13-rc1** which should be stable for most users.
 
-There are also some experimental features included such as Bluetooth and SMS/Contacts sync that require building the Android app from git. As these features are a work-in-progress within the KDE Connect project, please do not file issues for these features.
+Testers would be appreciated (include **[v13]** in the title of a [New Issue][new-issue]), in particular for some of the following issues:
 
-## Tentative Roadmap
+* "Dirty" upgrade from v12 -> v13
+* HiDPI Screens
+* Touchscreens
+* Wayland (except Remote Input)
+* Proxy networks
+* Networks with large numbers of devices
+
+There are also experimental features included such as Bluetooth and SMS/Contacts sync that require building the Android app from git.
+
+## Roadmap
 
 | Target  | Task                                          | ✓ |
 |---------|-----------------------------------------------|---|
