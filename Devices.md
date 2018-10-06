@@ -20,6 +20,72 @@ There is a small status area where summary information and controls for pairing 
 ### Plugins
 The plugins section will be populated with a list of plugins supported by the device, with controls for enabling, disabling and configuration (if applicable). A full list of plugins and their capabilities supported by GSConnect is available in the sidebar.
 
+#### Battery
+
+Allows you to monitor the battery level and charging state of a remote device, as well as report local battery statistics. If the battery level of your device reaches the "threshold" level, which is usually defined by the "Battery Saver" feature of Android devices (eg. 15%), a warning notification will be shown which may have a button allowing you to make the device ring to quickly find it.
+
+![Battery plugin as seen in the Device Menu](https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/device-menu-battery.png)
+
+#### Contacts
+
+Work In Progress
+
+#### Clipboard
+
+Allows you to sync the desktop and remote device clipboard content (**text** only). You can choose the direction of automatic sync and assign keyboard shortcuts to "push" and "pull" the current clipboard content.
+
+#### Find My Phone
+
+Allows you to make a remote device ring to help quickly locate it. It also allows remote devices to do the same.
+
+![Locate Device plugin as seen in the Device Menu][device-menu-locate]
+
+#### Mousepad
+
+Allows a remote device to control the desktop mouse and keyboard. This plugin is disabled on Wayland ([Accessibility + Wayland](https://wiki.gnome.org/Accessibility/Wayland)).
+
+#### MPRIS
+
+The Media Player Control plugin allows remote devices to control local MPRIS2 capable media players on your desktop.
+
+#### Notification
+
+Allows you to sync notifications between two devices, with options for what notifications to forward.
+
+#### Ping
+
+Allows you to send and receive pings to/from remote devices, with an optional message. Currently there is no user interface for sending pings.
+
+#### Run Commands
+
+Allows you define local commands that can be executed by remote devices and execute remote commands defined by remote devices. The commands are run with `/bin/sh -c`.
+
+#### SFTP
+
+Allows you to mount device filesystems and browse the files. Usually the filesystem will delay connecting until the directory is accessed. It can be mounted using the menu action otherwise.
+
+![Browse Files as seen in the Device Menu](https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/device-menu-browse.png)
+
+There are a number of known issues with SFTP/SSHFS on Android; See the [bugs posted on the KDE Connect bug tracker](https://bugs.kde.org/buglist.cgi?quicksearch=kdeconnect%20sftp) before opening an issue.
+
+#### Share
+
+The Share Plugin allows you send and receive files or links. Received files will be saved in Downloads.
+
+![Share Dialog](https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/share-window.png)
+
+![Share as seen in the Device Menu](https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/device-menu-share.png)
+
+If you have Nautilus Integration enabled, you can also send files (but not directories) from the file browser context menu.
+
+#### SMS
+
+Work In Progress
+
+#### Telephony
+
+Notifies you of incoming and in progress phone calls. Notifications for incoming calls will allow you to mute the ringer. You can choose to automatically adjust the system volume and pause playing media when the phone is ringing or answered.
+
 ### Keyboard Shortcuts
 The extension allows you to assign keyboard shortcuts to the device menu and functions for quick access.
 
