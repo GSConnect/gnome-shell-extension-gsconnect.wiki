@@ -30,18 +30,20 @@ There are also some experimental features included such as Bluetooth and SMS/Con
 
 | Target  | Task                                          | ✓ |
 |---------|-----------------------------------------------|---|
-|         | Fix GMenu submenus not showing sometimes      | ? |
+|         | Fix GMenu submenus not showing sometimes      | ✓ |
 |         | Fix SMS URI handling                          | ✓ |
-|         | Fix Contacts/Sms UI                           | ✓ |
-| v13-RC1 | Error detection and notification              | ✓ |
+|         | Fix Contacts/Sms UI                           | ? |
+|         | Error detection and notification              | ✓ |
 |         | PackageKit integration                        | ✓ |
 |         | Improve HiDPI support                         | ✓ |
 |         | Refactor Telephony wrt upcoming SMS Plugin    | ✓ |
-| v13-RC2 | Finalize translatable strings                 |   |
 |         | Script for WebExtension translations          | ✓ |
-|         | Last call for new & updated translations      |   |
+|         | Fix #212                                      |   |
+| v13-RC1 | First release candidate                       |   |
+|         | Finalize translatable strings                 |   |
 |         | Confirm requirements of distro packagers      |   |
-|         | Confirm HiDPI support with users              |   |
+|         | Last call for new & updated translations      |   |
+| v13-RC2 | Second release candidate                      |   |
 | v13     | Release on Github, submit to Extensions site  |   |
 | TBA     | Command-line scripting                        |   |
 |         | Menu Editor (maybe)                           |   |
