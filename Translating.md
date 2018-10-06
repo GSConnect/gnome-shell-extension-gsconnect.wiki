@@ -1,15 +1,6 @@
-> ## ATTENTION
->
-> GSConnect is in the process of merging a rewrite. Translatable strings are
-> not finalized and pull requests for translations will be considered
-> work-in-progress until further notice. Subscribe to the
-> [Translations Discussion thread](../issues/1) to receive updates.
->
-> For more information, see [v13 Status](v13-Status).
-
 Thank you for considering contributing a translation to this project. I know it takes a lot of time and effort and I try to make it as easy as possible. The WebExtension translations are now handled automatically, so you only need to translate the standard POT file.
 
-Consider subscribing to the [Translation Thread](../issues/1) to be notified of changes and updates. I usually give fair notice before the next release, but you can ask for more time so your translation can make it into a release.
+Consider subscribing to the [Translation Thread](../issues/1) to be notified of changes and updates. I usually give notice before the next release, and you can ask for more time to get your translation into the next release.
 
 ### Getting setup
 
@@ -64,8 +55,6 @@ $ meson gnome-shell-extension-gsconnect _build
 
    ![...](https://github-images.s3.amazonaws.com/help/pull_requests/recently_pushed_branch.png)
 
-
-[mdn-i18n]: https://developer.mozilla.org/Add-ons/WebExtensions/Internationalization
 [pull-request]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/pulls
 [pot]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/tree/master/po/org.gnome.Shell.Extensions.GSConnect.pot
 [po]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/tree/master/po/
