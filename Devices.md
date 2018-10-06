@@ -1,3 +1,5 @@
+> ***THIS PAGE IS INCOMPLETE AND/OR OUTDATED***
+
 ## Main Page
 ![Devices Page][preferences-devices-page]
 
