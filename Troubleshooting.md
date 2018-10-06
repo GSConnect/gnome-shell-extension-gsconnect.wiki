@@ -58,7 +58,7 @@ This error means a connection failed to connect or authenticate with the network
 
 GSConnect uses the PulseAudio bindings shipped with Gnome Shell for volume control features. This error means that GSConnect failed to find the required typelib (`Gvc-1.0.typelib`).
 
-If you installed GSConnect from a distribution package manager, please file a bug with the package maintainer and reference the [Packaging](Packaging) page. 
+If you installed GSConnect from a distribution package, please file a bug with the package maintainer and reference the [Packaging](Packaging) page. 
 
 If you installed GSConnect from https://extensions.gnome.org or another user install method, please open a [New Issue][new-issue] including your distribution and output of `locate Gvc-1.0.typelib`.
 
