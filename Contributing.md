@@ -1,5 +1,3 @@
-# Contributing
-
 Thank you for considering contributing to this project. It means that you not
 only find it useful, but that you think there's something that could be done to
 make it more useful, or useful to more people.
