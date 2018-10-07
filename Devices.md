@@ -1,30 +1,18 @@
 > ***THIS PAGE IS INCOMPLETE AND/OR OUTDATED***
 
-## Main Page
-![Devices Page][preferences-devices-page]
+### Device Preferences
 
-### Public Name
-**The name visible to other devices**
+Each device has a menu with items for pairing, connecting and device actions if connected. The Sharing page contains the most commonly configured options, determining what information and actions the remote device can access.
 
-The public name is the name that will visible to other devices using the KDE Connect protocol.
-    
-## Device Page
-
-Each connected or paired device will be given its own page for pairing, plugin configuration and keyboard shortcut assignment. The list of devices on the left displays devices that are paired or connected and can be refreshed using the button at the bottom.
-
-When an unpaired device becomes disconnected, it will automatically be removed from the list and its page will become inaccessible.
-
-![Device Page][preferences-devices-device]
-    
-### Status Area
-There is a small status area where summary information and controls for pairing and reconnection (if paired and disconnected) are available. You can unpair or request pairing with a device by clicking the lock icon.
+![Devices Page][preferences-device-menu]
 
 ### Plugins
-The plugins section will be populated with a list of plugins supported by the device, with controls for enabling, disabling and configuration (if applicable). A full list of plugins and their capabilities supported by GSConnect is available in the sidebar.
+
+All supported plugins are enabled by default and can be disabled in the **Advanced** page. Below is a brief overview of each plugin's purpose.
 
 #### Battery
 
-Allows you to monitor the battery level and charging state of a remote device, as well as report local battery statistics. If the battery level of your device reaches the "threshold" level, which is usually defined by the "Battery Saver" feature of Android devices (eg. 15%), a warning notification will be shown which may have a button allowing you to make the device ring to quickly find it.
+Allows you to monitor the battery level and charging state of a remote device, as well as report local power statistics. A low battery notification will be shown if the device requests it, which may have a button allowing you to ring the device.
 
 ![Battery plugin as seen in the Device Menu](https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/device-menu-battery.png)
 
@@ -103,5 +91,5 @@ The extension allows you to assign keyboard shortcuts to the device menu and fun
 * A keyboard shortcut set in Gnome Control Center will override an extension shortcut **without warning**
 * Extension shortcuts are bound to the *global* Gnome Shell area and will override *local* window shortcuts **without warning**
 
-[preferences-devices-page]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/preferences-devices-page.png
-[preferences-devices-device]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/preferences-devices-device.png
+[preferences-device-menu]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/preferences-device-menu.png
+[preferences-device-sharing]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/preferences-device-sharing.png
