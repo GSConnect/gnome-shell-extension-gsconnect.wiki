@@ -1,49 +1,51 @@
-These are some frequently asked questions and answers to help newcomers out.
+**Please see [Troubleshooting](Troubleshooting) for help Connecting devices.**
 
+Below is a list of common questions about GSConnect itself.
+
+* [What is GSConnect?](#what-is-gsconnect)
 * [Requests](#requests)
   * [Can you implement X?](#can-you-implement-x)
   * [Can you support Gnome Shell version X?](#can-you-support-gnome-shell-version-x)
   * [Can you support Cinnamon?](#can-you-support-cinnamon)
-  * [What is the difference to "usual" KDE Connect/Mconnect?](#what-is-the-difference-to-usual-kde-connect-mconnect)
-* [Connecting Devices](#connecting-devices)
-  * [Why can't I see my device?](#why-cant-i-see-my-device)
+* [Networking](#networking)
   * [What ports do I need to open?](#what-ports-do-i-need-to-open)
   * [Can I connect devices over the Internet?](#can-i-connect-devices-over-the-internet)
-  * [Why don't I see the "Mobile Devices" menu in the Gnome System menu?](#why-dont-i-see-the-mobile-devices-menu-in-the-gnome-system-menu)
 * [Plugins](#plugins)
-  * [Why can't I use Remote Input in Wayland?](#why-cant-i-use-remote-input-in-wayland)
   * [Why do SFTP directories open in the wrong application?](#why-do-sftp-directories-open-in-the-wrong-application)
-* [SMS](#sms)
-  * [Can I send messages to multiple people?](#can-i-send-messages-multiple-people)
-  * [Can I send MMS messages or attach images and files?](#can-i-send-mms-messages-or-attach-images-and-files)
-  * [Can I reply to incoming SMS messages like in KDE?](#can-i-reply-to-incoming-sms-messages-like-in-kde)
-* [Preferences](#preferences)
+* [File Locations](#file-locations)
+  * [Where are the cached files stored?](#where-are-cached-files-stored)
   * [Where are the settings stored?](#where-are-settings-stored)
   * [How can I reset all settings?](#how-can-i-reset-settings)
+  
+## What is GSConnect?
+
+The KDE Connect project allows devices to securely share content such as notifications and files as well as interactive features such as SMS messaging and remote input. The KDE Connect team maintains cross-desktop, Android and Sailfish applications as well as an interface for KDE Plasma.
+
+GSConnect is a complete implementation of KDE Connect especially for Gnome Shell with Nautilus, Chrome and Firefox integration. It is does not rely on the KDE Connect desktop application and will not work with it installed.
 
 ## Requests
 ### Can you implement X?
-There are two things to keep in mind when making feature requests:
+There are a few things to keep in mind when making feature requests:
 
-1. The limitations of the KDE Connect protocol
+1. **Protocol Features**
   
-    In order for a protocol-based feature to be implemented, it must be implemented on _both_ devices which are communicating with each other. For example, you can not request a list of contacts directly from an Android device because the KDE Connect Android app does not support this, therefore the extension cannot implement this feature.
+   Some features require changes or additions to the KDE Connect protocol and must be supported by both devices. GSConnect will not break or extend the KDE Connect protocol and these features must be requested with the KDE Connect team.
 
-2. This extension follows the [Gnome Shell Design Principles][design] and [Gnome Human Interface Guidelines][hig]
+2. **Interface Features**
 
-     The goal of this extension is to integrate your devices into Gnome Shell as transparently as possible, rather than being a program you use. When possible, the extension will try to draw from Gnome settings and re-use established interface patterns, rather than re-implement or re-invent them. Additionally, requests for UI elements or settings that few will use will probably be refused.
+   GSConnect follows the [Gnome Shell Design Principles][design] and [Gnome Human Interface Guidelines][hig] and tries to integrate devices transparently with as little setup as possible. Requests for advanced settings and UI options will probably be refused, but you can still ask!
+  
+3. Features already implemented by KDE Connect
+
+   All efforts are made to achieve feature parity with KDE Connect, and if possible are implemented parallel to upstream development. Requests to implement features from KDE Connect will always be accepted, but may take some time to implement.
 
 ### Can you support Gnome Shell version X?
 
-Only Gnome Shell 3.24 (GJS 1.48) and 3.26 (GJS 1.50) are supported. Most users running older versions of Gnome Shell are doing so because they are running distributions such as an Ubuntu Long-Term Service (LTS) release or something similar. This means not only supporting older versions of Gnome Shell but also Javascript and many other libraries which makes debugging a difficult and long process.
+As of v13 Gnome Shell 3.28+ is required. JavaScript and API features are required that are not available in older versions.
 
 ### Can you support Cinnamon?
 
-Sorry, there are currently no plans to support Cinnamon. The most reasonable approach would be for someone familiar with Cinnamon extensions to maintain a fork kept in sync with master.
-
-### What is the difference to "usual" KDE Connect/Mconnect?
-
-In contrast to the [MConnect shell extension](https://github.com/andyholmes/gnome-shell-extension-mconnect) this GNOME extension does *not* require the KDE Connect or [Mconnect](https://github.com/bboozzoo/mconnect) server application to be installed. In fact, if you have them installed, you are urged to uninstall them when using this extension, because this GNOME extension has these things built-in.
+Sorry, there are no plans to support Cinnamon. If you are interested in maintaining an upstream branch for Cinnamon, please open a [New Issue][new-issue] with a proposal.
 
 ## Connecting Devices
 ### Why can't I see my device?
@@ -58,11 +60,7 @@ If you have a VPN running on your device (phone), that may block communications
 
 ### What ports do I need to open?
 
-The KDE Connect protocol uses ports between 1716 and 1764 over both TCP and UDP to connect and communicate with devices.
-
-For discovering and connecting to devices, the server will attempt to bind to port 1716 with TCP/UDP and if unavailable will start counting up to 1764 until it finds an open port. In principle, it *may* only be necessary to open port 1716 with TCP/UDP for device connections.
-
-For file transfers, sftp, and syncing notification icons, the protocol uses ports between 1739 and 1764 over TCP, counting up from 1739 to 1764 until it finds an open port. In principle, it *may* only be necessary to open as many ports as concurrent transfers you expect to perform.
+GSConnect uses ports between 1716 and 1764 over both TCP and UDP to connect and communicate with devices. See [Network Service Failed](Troubleshooting#network-service-failed).
 
 ### Can I connect devices over the Internet?
 
@@ -74,10 +72,7 @@ Make sure the Gnome extension has not been disabled using the "Gnome Tweak Tool"
 
 
 ## Plugins
-There is more information for each plugin on their dedicated Wiki pages, including known issues.
-### Why can't I use **Remote Input** in Wayland?
-
-The Remote Input plugin uses AT-SPI to synthesize mouse and keyboard events, which is not functional in Wayland. See the [Remote Input](Remote-Input-Plugin#known-issues) plugin page for more information.
+There is an overview for each plugin on [Device](Devices#plugins) page.
 
 ### Why do SFTP directories open in the wrong application?
 
@@ -87,21 +82,16 @@ Sometimes an application will incorrectly register as the default handler for th
 
 `org.gnome.Nautilus.desktop` can be replaced with another file manager or application if desired.
 
-## SMS Messaging
-There is more detailed information about SMS support in the [SMS Page](SMS) of the Wiki.
-### Can I send messages to multiple people?
+## File Locations
 
-Yes, you can add people to a conversation using the button in the top-left of the SMS application. Any messages received from the people currently in a conversation will be logged in that window.
+### Where are the cached files stored?
 
-### Can I send MMS messages or attach images and files?
+Cached files are stored in the user cache directory under gsconnect. Each device has it's own sub-directory, while the remaining files and folders are cached by the service:
 
-No, this is not supported by the KDE Connect protocol. Your best option is to send links to any multimedia that you wish to share.
+    ~/.cache/gsconnect/2a3937ff8d7bcb8b/battery.json
+    ~/.cache/gsconnect/folks/contacts.json
+    ~/.cache/gsconnect/7b2c8d552e9043232d1466e28af55367.png
 
-### Can I reply to incoming SMS messages?
-
-Yes, clicking the body of the notification will open a new window, log the message and add the sender as a recipient. If a conversation is in progress with the sender, the message will already be logged in that window and clicking the notification will present the window.
-
-## Preferences
 ### Where are the settings stored?
 
 Settings are stored in dconf using GSettings. You can access the settings using [dconf-editor][dconf-editor] at the path:
@@ -123,6 +113,7 @@ And for all of a device's plugins or just one device plugin with the command:
     dconf reset -f /org/gnome/shell/extensions/gsconnect/device/<device-id>/plugin/[<plugin-name>]
 
 
+[new-issue]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/new
 [design]: https://wiki.gnome.org/Projects/GnomeShell/Design/Principles
 [hig]: https://developer.gnome.org/hig/stable/
 [dconf-editor]: https://wiki.gnome.org/Projects/dconf#GUI_editor
