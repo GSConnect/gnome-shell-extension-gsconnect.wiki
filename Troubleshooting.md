@@ -1,5 +1,10 @@
 These are some common problems that may occur when using GSConnect. Please see the [FAQ](Frequently-Asked-Questions) for more general questions about GSConnect.
 
+* [Connecting an Android Device](#connecting-an-android-device)
+
+* [Other problems](#other-problems)
+  * [Remote filesystems open in the wrong application](#remote-filesystems-open-in-the-wrong-application)
+
 * [Detected Problems](#detected-problems)
   * [Network Error](#LanError)
   * [Proxy Error](#ProxyError)
@@ -7,15 +12,49 @@ These are some common problems that may occur when using GSConnect. Please see t
   * [Incompatible SSH Library](#SSHSignatureError)
   * [Wayland Not Supported](#WaylandNotSupported)
 
-* [Connecting Devices](#connecting-devices)
-  * [Connecting an Android Device](#connecting-an-android-device)
 
-* [Other problems](#other-problems)
-  * [Remote filesystems open in the wrong application](#remote-filesystems-open-in-the-wrong-application)
+## Connecting an Android device
+
+1. **Install the [KDE Connect][kdeconnect] Android app from [Play Store][google-play] or [F-droid][f-droid]**
+
+   [<img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' height='80'/>][google-play][<img src="https://f-droid.org/badge/get-it-on.png"
+      alt="Get it on F-Droid"
+      height="80">][f-droid]
+
+2. **Open the Android App and GSConnect Preferences**
+
+    ![GSConnect & KDE Connect Android][gsconnect-android]
+
+3. **Click <kbd>Refresh</kbd> in GSConnect preferences or the Android app**
+
+   ![Service Preferences][preferences-refresh]
+
+4. **Connect to GSConnect by IP**
+
+   <img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/add-devices-by-ip.png" width="640">
+
+5. **Connect to Android by IP:**
+
+    ![Connect to...][preferences-connect-to]
+
+6. **Check your Firewall, Proxy, Router and VPN**
+
+   Open ports **1716-1764** for **TCP and UDP** and **allow broadcasts**.
+
+7. **Open a [New Issue][new-issue]**
+
+## Other Problems
+### Files and directories open in the wrong application
+
+Sometimes the wrong application is registered as the default handler for the `inode/directory` mime-type. You can set the correct handler by running the following command in a terminal as a regular user:
+
+    $ xdg-mime default org.gnome.Nautilus.desktop inode/directory
+
+`org.gnome.Nautilus.desktop` can be replaced with another file manager or application if desired.
 
 ## Detected Problems
 
-This is a short list of common problems that GSConnect can detect automatically. Please do not edit this section.
+> **These problems are automatically detected. Please do not edit this section.**
 
 <h3 id="LanError">Network Error</h3>
 
@@ -70,46 +109,6 @@ Some newer versions of OpenSSH seem to be incompatible with the Android app, whi
 
 Some features require functionality not yet available in Gnome on Wayland. Currently **Remote Input features are disabled** (see [Accessibility + Wayland](https://wiki.gnome.org/Accessibility/Wayland) for more information). Clipboard features are enabled using a workaround, but **may be disabled in future**.
 
-
-## Connecting Devices
-
-### Connecting an Android device
-
-1. Install the [KDE Connect][kdeconnect] Android app from [Play Store][google-play] or [F-droid][f-droid]
-
-   [<img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' height='80'/>][google-play][<img src="https://f-droid.org/badge/get-it-on.png"
-      alt="Get it on F-Droid"
-      height="80">][f-droid]
-
-2. Open the Android app and GSConnect preferences
-
-    ![GSConnect & KDE Connect Android][gsconnect-android]
-
-3. Click <kbd>Refresh</kbd> in GSConnect preferences or the Android app
-
-   ![Service Preferences][preferences-refresh]
-
-4. If still not successful, try adding GSConnect's IP manually:
-
-   <img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/add-devices-by-ip.png" width="640">
-
-5. Then try connecting to the Android device directly:
-
-    ![Connect to...][preferences-connect-to]
-
-6. Check you Proxy, Router and VPN
-
-   You must open ports **1716-1764** for **TCP and UDP** and **allow broadcasts**.
-
-7. Open a [New Issue][new-issue].
-
-### Remote filesystems open in the wrong application
-
-Sometimes the wrong application is registered as the default handler for the `inode/directory` mime-type. You can set the correct handler by running the following command in a terminal as a regular user:
-
-    $ xdg-mime default org.gnome.Nautilus.desktop inode/directory
-
-`org.gnome.Nautilus.desktop` can be replaced with another file manager or application if desired.
 
 [add-devices-by-ip]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/add-devices-by-ip.png
 [preferences-connect-to]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-connect-to.png
