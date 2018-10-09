@@ -11,7 +11,7 @@ Most users should follow the [Basic](#basic) instructions to setup GSConnect. Mo
 
    ![ego][ego]
 
-2. **Install the [KDE Connect][kdeconnect] Android App**
+2. **Install [KDE Connect][kdeconnect] Android from [Google Play][google-play] or [F-droid][f-droid]**
 
    [<img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' height='80'/>][google-play][<img src="https://f-droid.org/badge/get-it-on.png"
       alt="Get it on F-Droid"
