@@ -1,27 +1,35 @@
-Most users should install GSConnect from the [GNOME Shell Extensions website][ego-install] and will want to start by connecting an Android Device. The following steps will guide you through that process.
+Most users should follow the [Basic](#basic) instructions to setup GSConnect. More advanced users can refer to the instructions for installing from ZIP or Git.
 
-1. Install GSConnect from the [GNOME Shell Extensions website][ego-install], and the service icon will appear when it has started.
+* [Basic](#basic)
+* [Installing from ZIP](#installing-from-zip)
+* [Building from Git](#building-from-git)
+* [Dependencies](#dependencies)
+
+## Basic
+
+1. **Install GSConnect from the [GNOME Shell Extensions website][ego-install]**
+
    ![ego][ego]
 
-2. Install the [KDE Connect][kdeconnect] Android App.
+2. **Install the [KDE Connect][kdeconnect] Android App**
 
    [<img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' height='80'/>][google-play][<img src="https://f-droid.org/badge/get-it-on.png"
       alt="Get it on F-Droid"
       height="80">][f-droid]
 
-3. Open the App and tap <kbd>**⊕ Pair new device**</kbd> in the sidebar.
+3. **Open the App and tap <kbd>**⊕ Pair new device**</kbd> in the sidebar**
 
    <img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/main-sidebar.png" width="300" />
 
-4. You should see a device named **GSConnect** under *Available Devices*. If not, ensure both devices are connected to the same local network and swipe down to refresh.
+4. **Swipe down to refresh and you should see your device**
 
    ![GSConnect & KDE Connect Android][gsconnect-android]
    
-5. Tap on <kbd>**GSConnect**</kbd> and then tap <kbd>**REQUEST PAIRING**</kbd>.
+5. **Tap on <kbd>**GSConnect**</kbd> and then tap <kbd>**REQUEST PAIRING**</kbd>**
 
    <img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/device-request-pairing.png" width="300" />
    
-6. A desktop notification will be shown giving you 30 seconds to complete the pairing process by clicking <kbd>**Accept**</kbd>.
+6. **Complete the pairing process by clicking <kbd>**Accept**</kbd> in the notification**
 
    ![Pair Request][pair-notification]
 
@@ -63,9 +71,9 @@ ninja -C _build install
 
 **This extension does not depend on the KDE Connect desktop application**
 
-**v12** requires `gnome-shell 3.24-3.28`, while v13 will require `gnome-shell >= 3.28`. Some plugin features require additional software to be installed. As of v13, GSConnect can install dependencies using PackageKit:
+**v12** requires `gnome-shell 3.24-3.28`, while **v13** will require `gnome-shell >= 3.28`. Some plugin features require additional software to be installed. As of v13, GSConnect can install dependencies using PackageKit:
 
-* <img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-software.png">
+<img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-other.png">
 
 
 * **Remote Filesystems** require [sshfs][sshfs] to be mounted and accessed. This is required by the *SFTP* plugin.
