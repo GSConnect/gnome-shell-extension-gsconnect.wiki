@@ -20,9 +20,9 @@ $ meson gnome-shell-extension-gsconnect _build
 1. Ensure the translation template is updated and aligned:
 
    ```sh
-   $ git -C gnome-shell-extension-gsconnect pull
-   $ ninja -C _build org.gnome.Shell.Extensions.GSConnect-pot
-   $ ninja -C _build org.gnome.Shell.Extensions.GSConnect-update-po
+   git -C gnome-shell-extension-gsconnect pull
+   ninja -C _build org.gnome.Shell.Extensions.GSConnect-pot
+   ninja -C _build org.gnome.Shell.Extensions.GSConnect-update-po
    ```
 
 2. Use a program such as [POEdit][poedit] to create a new translation for your language from `gnome-shell-extension-gsconnect/po/org.gnome.Shell.Extensions.GSConnect.pot`.
@@ -38,7 +38,7 @@ $ meson gnome-shell-extension-gsconnect _build
 3. To test your translation install the extension and restart Gnome Shell:
 
    ```sh
-   $ ninja -C _build install-zip
+   ninja -C _build install-zip
    ```
 
    If you are using X11/Xorg you can restart Gnome Shell with <kbd>Alt</kbd> + <kbd>F2</kbd> then `restart`. If you are using Wayland you must restart your session.
@@ -46,9 +46,9 @@ $ meson gnome-shell-extension-gsconnect _build
 4. When you're happy with your translation, commit the changes and push them to your fork:
 
    ```sh
-   $ cd gnome-shell-extension-gsconnect
-   $ git commit -a -m "Add/update French translation"
-   $ git push
+   cd gnome-shell-extension-gsconnect
+   git commit -a -m "Add/update French translation"
+   git push
    ```
 
 5. Then open a new [Pull Request][pull-request] from your fork at `https://github.com/<your_username>/gnome-shell-extension-gsconnect`.
