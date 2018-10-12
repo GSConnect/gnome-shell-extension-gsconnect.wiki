@@ -26,7 +26,7 @@ There are also experimental features included such as Bluetooth and SMS/Contacts
 |---------|-----------------------------------------------|---|
 |         | Fix GMenu submenus not showing sometimes      | ✓ |
 |         | Fix SMS URI handling                          | ✓ |
-|         | Fix Contacts/Sms UI                           | ? |
+|         | Fix Contacts/Sms UI                           | ✓ |
 |         | Error detection and notification              | ✓ |
 |         | PackageKit integration                        | ✓ |
 |         | Improve HiDPI support                         | ✓ |
@@ -37,7 +37,6 @@ There are also experimental features included such as Bluetooth and SMS/Contacts
 |         | Finalize translatable strings                 | ✓ |
 |         | Confirm requirements of distro packagers      |   |
 |         | Last call for new & updated translations      |   |
-| v13-RC2 | Second release candidate                      |   |
 | v13     | Release on Github, submit to Extensions site  |   |
 | TBA     | Command-line scripting                        |   |
 |         | Menu Editor (maybe)                           |   |
