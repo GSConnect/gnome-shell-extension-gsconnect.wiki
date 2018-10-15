@@ -1,5 +1,3 @@
-> **NOTE: This wiki page is for testers and developers, please do not edit it.**
-
 For discussion and questions, please use the IRC/Matrix channel:
 
 * IRC: irc://irc.gimp.org/#gsconnect
@@ -35,11 +33,10 @@ There are also experimental features included such as Bluetooth and SMS/Contacts
 |         | Fix #212                                      | ✓ |
 | v13-RC1 | First release candidate                       | ✓ |
 |         | Finalize translatable strings                 | ✓ |
-|         | Confirm requirements of distro packagers      |   |
-|         | Last call for new & updated translations      |   |
+|         | Confirm requirements of distro packagers      | ✓ |
 | v13     | Release on Github, submit to Extensions site  |   |
-| TBA     | Command-line scripting                        |   |
-|         | Menu Editor (maybe)                           |   |
-|         | Messaging/Repliable notifications             |   |
+|         | Command-line scripting (TBA)                  |   |
+|         | Messaging/Repliable notifications             | ✓ |
+| v14     | TBA                                           |   |
 
 [new-issue]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/
