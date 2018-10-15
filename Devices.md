@@ -77,15 +77,7 @@ Work In Progress
 Notifies you of incoming and in progress phone calls. Notifications for incoming calls will allow you to mute the ringer. You can choose to automatically adjust the system volume and pause playing media when the phone is ringing or answered.
 
 ### Keyboard Shortcuts
-The extension allows you to assign keyboard shortcuts to the device menu and functions for quick access.
-
-* [**Open Menu**](Preferences#show-indicators) - Open the menu determined by the [Show Indicators](Preferences#show-indicators) preference
-* [**Send SMS**](SMS) - Open a new SMS window
-* [**Locate Device**](Locate-Device-Plugin) - Locate the device by causing it to ring
-* [**Browse Files**](Browse-Files-Plugin) - Open the device menu, mount the device and expand the directory list
-* [**Share File/URL**](Share-Plugin) - Open a File Chooser Dialog for sharing file or links with the device
-
-#### Shortcut Conflicts
+The extension allows you to assign keyboard shortcuts to device actions.
 
 * Extension shortcuts will be rejected if already registered for another device function or by the Gnome Control Center
 * A keyboard shortcut set in Gnome Control Center will override an extension shortcut **without warning**
