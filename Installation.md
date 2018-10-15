@@ -1,11 +1,11 @@
 Most users should follow the [Basic](#basic) instructions to setup GSConnect. More advanced users can refer to the instructions for installing from ZIP or Git.
 
-* [Basic](#basic)
+* [Standard](#standard)
 * [Installing from ZIP](#installing-from-zip)
 * [Building from Git](#building-from-git)
 * [Dependencies](#dependencies)
 
-## Basic
+## Standard
 
 1. **Install GSConnect from the [GNOME Shell Extensions website][ego-install]**
 
