@@ -6,7 +6,7 @@
   * [Keyboard Shortcuts](Devices#keyboard-shortcuts)
   * [Plugins](Devices#plugins)
 * [Preferences](Preferences)
-  * [Nautilus Integration](Preferences#nautilus-integration)
+  * [Files Integration](Preferences#files-integration)
   * [Web Browser Integration](Preferences#web-browser-integration)
 * [Contributing](Contributing)
 * [Packaging](Packaging)
