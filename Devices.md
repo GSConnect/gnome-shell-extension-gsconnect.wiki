@@ -10,6 +10,8 @@ Each device has a menu with items for pairing, connecting and device actions if 
 
 All supported plugins are enabled by default and can be disabled in the **Advanced** page. Below is a brief overview of each plugin's purpose.
 
+![Devices Page][preferences-device-advanced]
+
 #### Battery
 
 Allows you to monitor the battery level and charging state of a remote device, as well as report local power statistics. A low battery notification will be shown if the device requests it, which may have a button allowing you to ring the device.
@@ -83,5 +85,6 @@ The extension allows you to assign keyboard shortcuts to device actions.
 * A keyboard shortcut set in Gnome Control Center will override an extension shortcut **without warning**
 * Extension shortcuts are bound to the *global* Gnome Shell area and will override *local* window shortcuts **without warning**
 
+[preferences-device-advanced]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/preferences-device-advanced.png
 [preferences-device-menu]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/preferences-device-menu.png
 [preferences-device-sharing]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/preferences-device-sharing.png
