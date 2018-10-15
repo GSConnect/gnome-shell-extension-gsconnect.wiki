@@ -25,11 +25,11 @@ If enabled, a traditional battery icon with percentage will be shown in the Devi
 
 ![Device User Menu Entry][device-menu-battery-icon]
 
-## Files (Nautilus) Integration
+## Files Integration
     
-If supported, a list of devices that can receive files will be added to Nautilus context menu. Clicking on a device will send the currently selected files to that device.
+If supported, a list of devices that can receive files will be added to the Files (Nautilus) context menu. Clicking on a device will send the currently selected files to that device.
 
-![Nautilus Integration][nautilus-integration]
+![Files Integration][files-integration]
 
 ## Web Browser Integration
 
@@ -43,7 +43,7 @@ The [Chrome/Chromium Extension][chrome-] and [Firefox Add-on][firefox] allow you
 [device-user-menu-menu]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/device-user-menu-menu.png
 [device-menu-battery-icon]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/device-menu-battery-icon.png
 
-[nautilus-integration]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/nautilus-integration.png
+[files-integration]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/nautilus-integration.png
 
 [chrome]: https://chrome.google.com/webstore/detail/gsconnect/jfnifeihccihocjbfcfhicmmgpjicaec
 [firefox]: https://addons.mozilla.org/en-US/firefox/addon/gsconnect/
