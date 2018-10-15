@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Installation](Installation)
-* [Troubleshooting](Troubleshooting)
+* [Help](Help)
 * [FAQ](Frequently-Asked-Questions)
 * [Devices](Devices)
   * [Keyboard Shortcuts](Devices#keyboard-shortcuts)
