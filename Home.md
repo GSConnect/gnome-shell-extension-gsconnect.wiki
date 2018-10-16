@@ -10,7 +10,7 @@
 
 ### Getting Started
 
-The easiest way to get started is to follow the standard **[Installation Instructions][install]**. There are browser extensions available in the [Chrome Web Store][chrome] and [Firefox Add-ons][firefox].
+Most users should follow the standard **[Installation Instructions][install]**. There are browser extensions available in the [Chrome Web Store][chrome] and [Firefox Add-ons][firefox].
 
 KDE Connect has mobile apps available for Android ([Play Store][google-play] or [F-Droid][f-droid]) and Sailfish ([OpenRepos][open-repos]).
 
