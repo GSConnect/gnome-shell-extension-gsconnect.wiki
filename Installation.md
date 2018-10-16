@@ -1,9 +1,9 @@
-Most users should follow the [Basic](#basic) instructions to setup GSConnect. More advanced users can refer to the instructions for installing from ZIP or Git.
+### Contents
 
-* [Standard](#standard)
-* [Installing from ZIP](#installing-from-zip)
-* [Building from Git](#building-from-git)
-* [Dependencies](#dependencies)
+* **[Standard](#standard)**
+* **[Installing from ZIP](#installing-from-zip)**
+* **[Building from Git](#building-from-git)**
+* **[Dependencies](#dependencies)**
 
 ## Standard
 
@@ -37,7 +37,7 @@ If you are having trouble connecting a device, please see the **[Help](Help)** p
 
 ## Installing from Zip
 
-As of 3.26, Gnome Tweaks can no longer install extensions from Zip files. You can install the [latest stable release][latest-release] from Zip using the following commands:
+You can install the [latest stable release][latest-release] from Zip using the following commands:
 
 ```sh
 mkdir -p ~/.local/share/gnome-shell/extensions
@@ -49,21 +49,22 @@ unzip -o gsconnect.andyholmes.github.io.zip -d ~/.local/share/gnome-shell/extens
 
 ## Building from Git
 
-The master branch of this repository is usually fairly stable but may contain some features still in development or unpolished user interface elements. If that's okay, you can build and install from git with [Meson](http://mesonbuild.com):
+You can build and install from the `master` branch with [Meson](http://mesonbuild.com):
 
 ```sh
-$ git clone https://github.com/andyholmes/gnome-shell-extension-gsconnect.git
-$ meson gnome-shell-extension-gsconnect/ _build
-$ mkdir -p ~/.local/share/gnome-shell/extensions
-$ ninja -C _build install-zip
+git clone https://github.com/andyholmes/gnome-shell-extension-gsconnect.git
+meson gnome-shell-extension-gsconnect/ _build
+mkdir -p ~/.local/share/gnome-shell/extensions
+ninja -C _build install-zip
 ```
-
-If you are interested in packaging GSConnect for your distribution, please see the [Packaging](Packaging) page. It can be built for system installation using the default `install` target:
+It can be built for system installation using the default `install` target:
 
 ```sh
 meson --prefix /usr --libdir lib/ gnome-shell-extension-gsconnect/ _build
 ninja -C _build install
 ```
+
+Please see the [Packaging](Packaging) page if you are interested in packaging GSConnect for a distribution. 
 
 ## Dependencies
 
@@ -94,7 +95,7 @@ ninja -C _build install
   | Gentoo        | `libcanberra`            | `gsound`                     |
   | openSUSE      | `canberra-gtk-play`      | `typelib-1_0-GSound`         |
 
-* **Contacts Integration** requires [Folks][folks] to access desktop contacts (Gnome Online Accounts, Evolution, local address book). This can be used by the *Telephony* and *Notifications* plugins.
+* **Desktop Contacts** requires [Folks][folks] to access desktop contacts (Gnome Online Accounts, Evolution, local address book). This can be used by the *Telephony* and *Notifications* plugins.
   
   | Distribution  | Required Packages                                      |
   |---------------|--------------------------------------------------------|
