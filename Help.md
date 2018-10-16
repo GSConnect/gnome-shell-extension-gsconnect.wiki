@@ -60,9 +60,9 @@ Sometimes the wrong application is registered as the default handler for the `in
 
 Cached files are stored in the user cache directory under gsconnect. Each device has it's own sub-directory, while the remaining files and folders are cached by the service:
 
-    ~/.cache/gsconnect/2a3937ff8d7bcb8b/battery.json
-    ~/.cache/gsconnect/folks/contacts.json
-    ~/.cache/gsconnect/7b2c8d552e9043232d1466e28af55367.png
+    ~/.cache/gsconnect/<device-id>/battery.json
+    ~/.cache/gsconnect/contacts.json
+    ~/.cache/gsconnect/7b2c8d552e9043232d1466e28af55367
 
 ### Where are the settings stored?
 
@@ -72,17 +72,11 @@ Settings are stored in dconf using GSettings. You can access the settings using 
 
 ### How can I reset all settings?
 
-There is currently no GUI element for resetting preferences to their default. You can reset all settings (including pairing certificates) for GSConnect from the command-line using:
+There is a button in the **Advanced** page of the device preferences for completely removing a device. You can completely remove all GSConnect settings and files from the command-line:
 
     dconf reset -f /org/gnome/shell/extensions/gsconnect/
-
-For all devices or just one device (including pairing certificates) with the command:
-
-    dconf reset -f /org/gnome/shell/extensions/gsconnect/device/[<device-id>]
-
-And for all of a device's plugins or just one device plugin with the command:
-
-    dconf reset -f /org/gnome/shell/extensions/gsconnect/device/<device-id>/plugin/[<plugin-name>]
+    rm -rf ~/.cache/gsconnect
+    rm -rf ~/.config/gsconnect
 
 ## Detected Problems
 
