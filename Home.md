@@ -10,9 +10,18 @@
 
 ### Getting Started
 
-Most users should follow the standard **[Installation Instructions][install]**. There are browser extensions available in the [Chrome Web Store][chrome] and [Firefox Add-ons][firefox].
+Most users should follow the standard **[Installation Instructions][install]**.
 
-KDE Connect has mobile apps available for Android ([Play Store][google-play] or [F-Droid][f-droid]) and Sailfish ([OpenRepos][open-repos]).
+Chrome, Chromium and Firefox extensions:
+
+   [<img alt="Available in the Chrome Web Store" src="https://developer.chrome.com/webstore/images/ChromeWebStore_BadgeWBorder_v2_206x58.png" hspace="12"/>][google-play] [<img src="https://addons.cdn.mozilla.net/static/img/addons-buttons/AMO-button_1.png"
+      alt="Get the Add-On">][f-droid]
+
+KDE Connect apps for Android and Sailfish ([OpenRepos][open-repos]).
+
+   [<img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' height='80'/>][google-play][<img src="https://f-droid.org/badge/get-it-on.png"
+      alt="Get it on F-Droid"
+      height="80">][f-droid]
 
 ### Getting Help
 
