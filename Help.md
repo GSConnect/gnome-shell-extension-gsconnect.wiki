@@ -1,5 +1,3 @@
-These are some common problems that may occur when using GSConnect. Please see the [FAQ](Frequently-Asked-Questions) for more general questions about GSConnect.
-
 * [Connecting an Android Device](#connecting-an-android-device)
 * [Other problems](#other-problems)
   * [Remote filesystems open in the wrong application](#remote-filesystems-open-in-the-wrong-application)
