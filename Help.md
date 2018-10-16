@@ -3,6 +3,10 @@ These are some common problems that may occur when using GSConnect. Please see t
 * [Connecting an Android Device](#connecting-an-android-device)
 * [Other problems](#other-problems)
   * [Remote filesystems open in the wrong application](#remote-filesystems-open-in-the-wrong-application)
+* [File Locations](#file-locations)
+  * [Where are the cached files stored?](#where-are-cached-files-stored)
+  * [Where are the settings stored?](#where-are-settings-stored)
+  * [How can I reset all settings?](#how-can-i-reset-settings)
 * [Detected Problems](#detected-problems)
   * [Network Error](#LanError)
   * [Proxy Error](#ProxyError)
@@ -49,6 +53,36 @@ Sometimes the wrong application is registered as the default handler for the `in
     $ xdg-mime default org.gnome.Nautilus.desktop inode/directory
 
 `org.gnome.Nautilus.desktop` can be replaced with another file manager or application if desired.
+
+## File Locations
+
+### Where are the cached files stored?
+
+Cached files are stored in the user cache directory under gsconnect. Each device has it's own sub-directory, while the remaining files and folders are cached by the service:
+
+    ~/.cache/gsconnect/2a3937ff8d7bcb8b/battery.json
+    ~/.cache/gsconnect/folks/contacts.json
+    ~/.cache/gsconnect/7b2c8d552e9043232d1466e28af55367.png
+
+### Where are the settings stored?
+
+Settings are stored in dconf using GSettings. You can access the settings using [dconf-editor][dconf-editor] at the path:
+
+    /org/gnome/shell/extensions/gsconnect/
+
+### How can I reset all settings?
+
+There is currently no GUI element for resetting preferences to their default. You can reset all settings (including pairing certificates) for GSConnect from the command-line using:
+
+    dconf reset -f /org/gnome/shell/extensions/gsconnect/
+
+For all devices or just one device (including pairing certificates) with the command:
+
+    dconf reset -f /org/gnome/shell/extensions/gsconnect/device/[<device-id>]
+
+And for all of a device's plugins or just one device plugin with the command:
+
+    dconf reset -f /org/gnome/shell/extensions/gsconnect/device/<device-id>/plugin/[<plugin-name>]
 
 ## Detected Problems
 
