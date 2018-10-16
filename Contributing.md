@@ -73,10 +73,10 @@ git commit --amend --no-edit
 
 ## Questions
 
-For general discussion, there is an IRC/Matrix channel for GSConnect:
+For general discussion, there is an IRC/Matrix channel available:
 
-* Matrix: https://matrix.to/#/#_gimpnet_#gsconnect:matrix.org
-* IRC: irc://irc.gimp.org/#gsconnect
+* **Matrix:** https://matrix.to/#/#_gimpnet_#gsconnect:matrix.org
+* **IRC:** <a href="irc://irc.gimp.org/#gsconnect">irc://irc.gimp.org/#gsconnect</a>
 
 If that's not convenient, discussion can happen in the comments to your
 [Pull Request][pr] or you can open a [New Issue][issue] for more public
