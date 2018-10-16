@@ -1,7 +1,6 @@
 * [Home](Home)
 * [Installation](Installation)
 * [Help](Help)
-* [FAQ](Frequently-Asked-Questions)
 * [Devices](Devices)
   * [Plugins](Devices#plugins)
   * [Keyboard Shortcuts](Devices#keyboard-shortcuts)
