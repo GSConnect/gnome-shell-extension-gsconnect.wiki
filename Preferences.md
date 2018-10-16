@@ -33,7 +33,7 @@ If supported, a list of devices that can receive files will be added to the File
 
 ## Web Browser Integration
 
-The [Chrome/Chromium Extension][chrome-] and [Firefox Add-on][firefox] allow you to share links either directly in your device's browser or share with a contact by SMS.
+The [Chrome/Chromium Extension][chrome] and [Firefox Add-on][firefox] allow you to share links either directly in your device's browser or share with a contact by SMS.
 
 ![Web Browser Integration][webextension-screenshot]
 
