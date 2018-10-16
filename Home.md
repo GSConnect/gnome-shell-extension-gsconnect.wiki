@@ -4,10 +4,6 @@
 
 ## Overview
 
-> **NOTE:** The current stable release (v12) does not support Gnome Shell 3.30.
-> Please see [Issue #186](https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/186)
-> for a fixed Zip.
-
 **[KDE Connect][kdeconnect]** allows devices to securely share content like notifications or files and other features like SMS messaging and remote control. The KDE Connect team has applications for Linux, Android, Sailfish and Windows.
 
 **[GSConnect][ego]** is a complete implementation of KDE Connect especially for Gnome Shell with Nautilus, Chrome and Firefox integration. It does not rely on the KDE Connect desktop application and will not work with it installed.
