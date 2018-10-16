@@ -35,7 +35,7 @@ Most users should follow the [Basic](#basic) instructions to setup GSConnect. Mo
 
 Your Android device is now paired to your desktop and you can now [configure](Preferences) your device and plugins.
 
-If you are having trouble connecting a device, please see [Troubleshooting](../Troubleshooting) before opening a [New Issue](../issues/new).
+If you are having trouble connecting a device, please see the [Help](Help) page before opening a [New Issue](../issues/new).
 
 ## Installing from Zip
 
