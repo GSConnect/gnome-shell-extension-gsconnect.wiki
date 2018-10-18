@@ -70,10 +70,7 @@ Please see the [Packaging](Packaging) page if you are interested in packaging GS
 
 **This extension does not depend on the KDE Connect desktop application**
 
-**v12** requires `gnome-shell 3.24-3.28`, while **v13** will require `gnome-shell >= 3.28`. Some plugin features require additional software to be installed. As of v13, GSConnect can install dependencies using PackageKit:
-
-<img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-other.png">
-
+As of **v13** GSConnect requires `gnome-shell >= 3.28`. Some features require additional software that can be installed using PackageKit, if supported.
 
 * **Remote Filesystems** require [sshfs][sshfs] to be mounted and accessed. This is required by the *SFTP* plugin.
   
