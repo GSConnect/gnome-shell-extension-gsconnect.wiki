@@ -1,8 +1,6 @@
-**[Home](Home)**
-
-**[Installation](Installation)**
-
-**[Help](Help)**
+#### [Home](Home)
+#### [Installation](Installation)
+#### [Help](Help)
 
 **[Preferences](Preferences)**
   * [Devices](Devices)
