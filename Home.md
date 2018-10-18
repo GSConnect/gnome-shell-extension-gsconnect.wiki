@@ -1,4 +1,4 @@
-# KDE Connect implementation for Gnome Shell 3.24+
+# KDE Connect implementation for Gnome Shell 3.28+
 
 ![Extension Screenshot][screenshot]
 
