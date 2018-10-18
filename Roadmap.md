@@ -1,42 +1,20 @@
 For discussion and questions, please use the IRC/Matrix channel:
 
-* IRC: irc://irc.gimp.org/#gsconnect
-* Matrix: https://matrix.to/#/#_gimpnet_#gsconnect:matrix.org
+* **Matrix:** https://matrix.to/#/#_gimpnet_#gsconnect:matrix.org
+* **IRC:** <a href="irc://irc.gimp.org/#gsconnect">irc://irc.gimp.org/#gsconnect</a>
 
-## Current Status
+### Current Status
 
-The next stable release will be **v13**, based on rewrite. The current development release is **v13-rc1** which should be stable for most users.
+The current stable release is **v13**. Work has begun on the next stable release, **v14**.
 
-Testers would be appreciated (include **[v13]** in the title of a [New Issue][new-issue]), in particular for some of the following issues:
+There are experimental features included such as Bluetooth and SMS/Contacts sync that require building the Android app from git.
 
-* "Dirty" upgrade from v12 -> v13
-* HiDPI Screens
-* Touchscreens
-* Wayland (except Remote Input)
-* Proxy networks
-* Networks with large numbers of devices
-
-There are also experimental features included such as Bluetooth and SMS/Contacts sync that require building the Android app from git.
-
-## Roadmap
+### Roadmap
 
 | Target  | Task                                          | ✓ |
 |---------|-----------------------------------------------|---|
-|         | Fix GMenu submenus not showing sometimes      | ✓ |
-|         | Fix SMS URI handling                          | ✓ |
-|         | Fix Contacts/Sms UI                           | ✓ |
-|         | Error detection and notification              | ✓ |
-|         | PackageKit integration                        | ✓ |
-|         | Improve HiDPI support                         | ✓ |
-|         | Refactor Telephony wrt upcoming SMS Plugin    | ✓ |
-|         | Script for WebExtension translations          | ✓ |
-|         | Fix #212                                      | ✓ |
-| v13-RC1 | First release candidate                       | ✓ |
-|         | Finalize translatable strings                 | ✓ |
-|         | Confirm requirements of distro packagers      | ✓ |
-| v13     | Release on Github, submit to Extensions site  |   |
-|         | Command-line scripting (TBA)                  |   |
-|         | Messaging/Repliable notifications             | ✓ |
+| v13     | Release on Github, submit to Extensions site  | ✓ |
+|         | Keyboard Input Dialog                         | ✓ |
+|         | Save SMS/Settings geometry                    | ✓ |
+|         | Command-line scripting                        |   |
 | v14     | TBA                                           |   |
-
-[new-issue]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/
