@@ -16,5 +16,6 @@ There are experimental features included such as Bluetooth and SMS/Contacts sync
 | v13     | Release on Github, submit to Extensions site  | ✓ |
 |         | Keyboard Input Dialog                         | ✓ |
 |         | Save SMS/Settings geometry                    | ✓ |
+|         | Menu re-design                                |   |
 |         | Command-line scripting                        |   |
 | v14     | TBA                                           |   |
