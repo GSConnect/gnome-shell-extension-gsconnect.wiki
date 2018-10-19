@@ -14,8 +14,8 @@ Most users should follow the standard **[Installation Instructions][install]**.
 
 Chrome, Chromium and Firefox extensions:
 
-   [<img alt="Available in the Chrome Web Store" src="https://developer.chrome.com/webstore/images/ChromeWebStore_BadgeWBorder_v2_206x58.png" hspace="12"/>][google-play] [<img src="https://addons.cdn.mozilla.net/static/img/addons-buttons/AMO-button_1.png"
-      alt="Get the Add-On">][f-droid]
+   [<img alt="Available in the Chrome Web Store" src="https://developer.chrome.com/webstore/images/ChromeWebStore_BadgeWBorder_v2_206x58.png" hspace="12"/>][chrome] [<img src="https://addons.cdn.mozilla.net/static/img/addons-buttons/AMO-button_1.png"
+      alt="Get the Add-On">][firefox]
 
 KDE Connect apps for Android and Sailfish ([OpenRepos][open-repos]).
 
