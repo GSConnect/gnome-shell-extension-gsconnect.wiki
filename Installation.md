@@ -1,8 +1,8 @@
 ### Contents
 
 * **[Standard](#standard)**
-* **[Installing from ZIP](#installing-from-zip)**
-* **[Building from Git](#building-from-git)**
+* **[Install from ZIP](#installing-from-zip)**
+* **[Install from Git](#building-from-git)**
 * **[Dependencies](#dependencies)**
 
 ## Standard
@@ -35,7 +35,7 @@
 
 If you are having trouble connecting a device, please see the **[Help](Help)** page before opening a [New Issue](../issues/new).
 
-## Installing from Zip
+## Install from Zip
 
 You can install the [latest stable release][latest-release] from Zip using the following commands:
 
@@ -47,9 +47,9 @@ unzip -o gsconnect.andyholmes.github.io.zip -d ~/.local/share/gnome-shell/extens
 * Xorg users can restart Gnome Shell using <kbd>Alt</kbd> + <kbd>F2</kbd> then `restart`
 * Wayland users must log out and log back in.
 
-## Building from Git
+## Install from Git
 
-You can build and install from the `master` branch with [Meson](http://mesonbuild.com):
+You can build or install from git with [Meson](http://mesonbuild.com):
 
 ```sh
 git clone https://github.com/andyholmes/gnome-shell-extension-gsconnect.git
