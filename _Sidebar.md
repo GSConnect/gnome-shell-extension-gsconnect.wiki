@@ -1,7 +1,7 @@
 * **[Home](Home)**
 * **[Installation](Installation)**
-  * [Install from Zip](Installation)
-  * [Install from Git](Installation)
+  * [Install from Zip](Installation#install-from-zip)
+  * [Install from Git](Installation#install-from-git)
 * **[Help](Help)**
 * **[Preferences](Preferences)**
   * [Devices](Devices)
