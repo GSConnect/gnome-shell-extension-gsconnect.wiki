@@ -1,7 +1,7 @@
 ### Contents
 
 * **[Standard](#standard)**
-* **[Install from ZIP](#installing-from-zip)**
+* **[Install from Zip](#installing-from-zip)**
 * **[Install from Git](#building-from-git)**
 * **[Dependencies](#dependencies)**
 
@@ -37,15 +37,22 @@ If you are having trouble connecting a device, please see the **[Help](Help)** p
 
 ## Install from Zip
 
-You can install the [latest stable release][latest-release] from Zip using the following commands:
+1. **Download the [Latest Release][latest-release]**
 
-```sh
-mkdir -p ~/.local/share/gnome-shell/extensions
-unzip -o gsconnect.andyholmes.github.io.zip -d ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io
-```
+   Since GNOME Extensions website reviews all submissions, the **[Latest Release][latest-release]** is sometimes newer.
 
-* Xorg users can restart Gnome Shell using <kbd>Alt</kbd> + <kbd>F2</kbd> then `restart`
-* Wayland users must log out and log back in.
+2. **Extract the extension**
+    
+   ```sh
+   mkdir -p ~/.local/share/gnome-shell/extensions
+   rm -rf ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io
+   unzip -o gsconnect.andyholmes.github.io.zip -d ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io
+   ```
+
+3. **Restart Gnome Shell**
+
+   * **X11/Xorg:** <kbd>Alt</kbd> + <kbd>F2</kbd> then `restart`
+   * **Wayland:** Log out and log in.
 
 ## Install from Git
 
