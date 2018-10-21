@@ -50,7 +50,7 @@ Please see the **[Help][help]** page before opening a [New Issue][issue]. There 
 [ego]: https://extensions.gnome.org/extension/1319/gsconnect/
 [help]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/Help
 [install]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/Installation#standard
-[install]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/Installation#installing-from-zip
+[install-zip]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/Installation#installing-from-zip
 [issue]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/
 [chrome]: https://chrome.google.com/webstore/detail/gsconnect/jfnifeihccihocjbfcfhicmmgpjicaec
 [firefox]: https://addons.mozilla.org/firefox/addon/gsconnect/
