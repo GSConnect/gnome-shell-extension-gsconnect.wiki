@@ -12,6 +12,8 @@
 
 Most users should follow the standard **[Installation Instructions][install]**.
 
+Gnome 3.30 user must **download the [latest release](https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases/latest)** and **[Install from Zip][install-zip]**.
+
 Chrome, Chromium and Firefox extensions:
 
    [<img alt="Available in the Chrome Web Store" src="https://developer.chrome.com/webstore/images/ChromeWebStore_BadgeWBorder_v2_206x58.png" hspace="12"/>][chrome] [<img src="https://addons.cdn.mozilla.net/static/img/addons-buttons/AMO-button_1.png"
@@ -48,6 +50,7 @@ Please see the **[Help][help]** page before opening a [New Issue][issue]. There 
 [ego]: https://extensions.gnome.org/extension/1319/gsconnect/
 [help]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/Help
 [install]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/Installation#standard
+[install]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/Installation#installing-from-zip
 [issue]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/
 [chrome]: https://chrome.google.com/webstore/detail/gsconnect/jfnifeihccihocjbfcfhicmmgpjicaec
 [firefox]: https://addons.mozilla.org/firefox/addon/gsconnect/
