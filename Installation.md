@@ -1,8 +1,8 @@
 ### Contents
 
 * **[Standard](#standard)**
-* **[Install from Zip](#installing-from-zip)**
-* **[Install from Git](#building-from-git)**
+* **[Install from Zip](#install-from-zip)**
+* **[Install from Git](#install-from-git)**
 * **[Dependencies](#dependencies)**
 
 ## Standard
