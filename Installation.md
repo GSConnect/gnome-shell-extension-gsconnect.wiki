@@ -39,7 +39,7 @@ If you are having trouble connecting a device, please see the **[Help](Help)** p
 
 1. **Download the [Latest Release][latest-release]**
 
-   Since GNOME Extensions website reviews all submissions, the **[Latest Release][latest-release]** is sometimes newer.
+   The GNOME Extensions website reviews all submissions and often distributes an older version.
 
 2. **Extract the extension**
     
