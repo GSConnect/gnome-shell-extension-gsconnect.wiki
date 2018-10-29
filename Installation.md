@@ -99,7 +99,7 @@ As of **v13** GSConnect requires `gnome-shell >= 3.28`. Some features require ad
   | Gentoo        | `libcanberra`            | `gsound`                     |
   | openSUSE      | `canberra-gtk-play`      | `typelib-1_0-GSound`         |
 
-* **Extended Keyboard Support** _(not yet in released version)_ requires [Caribou][caribou].
+* **Extended Keyboard Support** _(not yet in released version)_ requires [Caribou][caribou] for modifiers (<kbd>Alt</kbd>, <kbd>Ctrl</kbd>, <kbd>Super</kbd>, etc) and Unicode. This is used by the *Mousepad* plugin when simulating local keyboard events.
 
   | Distribution  | Required Packages        |
   |---------------|--------------------------|
