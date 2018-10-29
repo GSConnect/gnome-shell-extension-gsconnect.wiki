@@ -99,6 +99,16 @@ As of **v13** GSConnect requires `gnome-shell >= 3.28`. Some features require ad
   | Gentoo        | `libcanberra`            | `gsound`                     |
   | openSUSE      | `canberra-gtk-play`      | `typelib-1_0-GSound`         |
 
+* **Extended Keyboard Support** _(not yet in released version)_ requires [Caribou][caribou].
+
+  | Distribution  | Required Packages        |
+  |---------------|--------------------------|
+  | Arch          | `caribou`                |
+  | Debian/Ubuntu | `gir1.2-caribou-1.0`     |
+  | Fedora        | `caribou`                |
+  | Gentoo        | `caribou`                |
+  | openSUSE      | `typelib-1_0-Caribou-1_0`|
+
 * **Desktop Contacts** requires [Folks][folks] to access desktop contacts (Gnome Online Accounts, Evolution, local address book). This can be used by the *Telephony* and *Notifications* plugins.
   
   | Distribution  | Required Packages                                      |
@@ -138,3 +148,4 @@ As of **v13** GSConnect requires `gnome-shell >= 3.28`. Some features require ad
 [sshfs]: https://github.com/libfuse/sshfs
 [libcanberra]: http://0pointer.de/lennart/projects/libcanberra/
 [gsound]: https://wiki.gnome.org/Projects/GSound
+[caribou]: https://wiki.gnome.org/Projects/Caribou
