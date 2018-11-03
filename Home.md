@@ -2,7 +2,7 @@
 
 ![Extension Screenshot][screenshot]
 
-## Overview
+## Overview [![Build Status](https://travis-ci.com/andyholmes/gnome-shell-extension-gsconnect.svg?branch=master)](https://travis-ci.com/andyholmes/gnome-shell-extension-gsconnect)
 
 **[KDE Connect][kdeconnect]** allows devices to securely share content like notifications or files and other features like SMS messaging and remote control. The KDE Connect team has applications for Linux, Android, Sailfish and Windows.
 
