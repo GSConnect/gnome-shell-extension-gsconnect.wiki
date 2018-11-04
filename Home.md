@@ -1,8 +1,10 @@
 # KDE Connect implementation for GNOME
+## [![Build Status](https://travis-ci.com/andyholmes/gnome-shell-extension-gsconnect.svg?branch=master)](https://travis-ci.com/andyholmes/gnome-shell-extension-gsconnect) [![GitHub issues](https://img.shields.io/github/issues/andyholmes/gnome-shell-extension-gsconnect.svg)](https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues) [![GitHub license](https://img.shields.io/github/license/andyholmes/gnome-shell-extension-gsconnect.svg)](https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/LICENSE) [![matrix](https://img.shields.io/badge/matrix-join%20chat-54b191.svg)](https://matrix.to/#/#gsconnect:matrix.org) [![matrix](https://img.shields.io/badge/irc-join%20chat-54b191.svg)](irc://irc.gimp.org/#gsconnect)
 
 ![Extension Screenshot][screenshot]
 
-## Overview [![Build Status](https://travis-ci.com/andyholmes/gnome-shell-extension-gsconnect.svg?branch=master)](https://travis-ci.com/andyholmes/gnome-shell-extension-gsconnect)
+## Overview
+
 
 **[KDE Connect][kdeconnect]** allows devices to securely share content like notifications or files and other features like SMS messaging and remote control. The KDE Connect team has applications for Linux, Android, Sailfish and Windows.
 
@@ -10,11 +12,7 @@
 
 ### Getting Started
 
-Most users should follow the standard **[Installation Instructions][install]**.
-
-Gnome 3.30 user must **download the [latest release](https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases/latest)** and **[Install from Zip][install-zip]**.
-
-Chrome, Chromium and Firefox extensions:
+New users should follow the standard **[Installation Instructions][install]**. There are also browser extensions available for Chrome/Chromium and Firefox:
 
    [<img alt="Available in the Chrome Web Store" src="https://developer.chrome.com/webstore/images/ChromeWebStore_BadgeWBorder_v2_206x58.png" hspace="12"/>][chrome] [<img src="https://addons.cdn.mozilla.net/static/img/addons-buttons/AMO-button_1.png"
       alt="Get the Add-On">][firefox]
@@ -29,10 +27,10 @@ KDE Connect apps for Android and Sailfish ([OpenRepos][open-repos]).
 
 Please see the **[Help][help]** page before opening a [New Issue][issue]. There is also a IRC/Matrix channel available:
 
-* **Matrix:** https://matrix.to/#/#_gimpnet_#gsconnect:matrix.org
+* **Matrix:** https://matrix.to/#/#gsconnect:matrix.org
 * **IRC:** <a href="irc://irc.gimp.org/#gsconnect">irc://irc.gimp.org/#gsconnect</a>
 
-[KDE Connect][kdeconnect] has resources available for their Linux, Android and Sailfish applications:
+**[KDE Connect][kdeconnect]** has resources available for their Linux, Android and Sailfish applications:
 
 * [Bug Tracker](https://bugs.kde.org/buglist.cgi?quicksearch=kdeconnect)
 * [Phabricator](https://phabricator.kde.org/project/view/159/)
