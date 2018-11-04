@@ -12,6 +12,8 @@ The Shell extension includes default CSS rules in [`stylesheet.css`][stylesheet-
 
 #### Device Menu
 
+> ***This description is quite out of date as of v15***
+
  The main UI widget in GSConnect is the **Device Menu**, used in both the User Menu and Indicator display modes, which inherits from `.popup-menu-item`.
 
 Of special note is the `.gsconnect-device-button` which is the circular widget with device icon in the center. The child `StDrawingArea` will scale itself to the desktop scale factor and the width/height given (more details in [`stylesheet.css`][stylesheet-css]).
@@ -81,10 +83,6 @@ The service includes default CSS rules in [`application.css`][application-css], 
   Used for message bubbles in the SMS/Messaging window, which are a subclass of `GtkLabel`. Incoming messages are always aligned to the left side and outgoing messages to the right side, regardless of language direction.
 
   Message bubbles may have links in them, with `color` set to `@theme_selected_fg_color` by default to contrast with the default `background` of `@theme_selected_bg_color` (20% or 100% opacity).
-
-* **`.connection-status`**
-
-  This is a simple overlay display in the SMS/Messaging window when the associated device goes offline. **There's a good chance this class will be removed in the near future.**
 
 
 [application-css]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/data/application.css
