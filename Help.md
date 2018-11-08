@@ -4,7 +4,7 @@
 * [File Locations](#file-locations)
   * [Where are the cached files stored?](#where-are-cached-files-stored)
   * [Where are the settings stored?](#where-are-settings-stored)
-  * [How can I reset all settings?](#how-can-i-reset-settings)
+  * [How can I reset all settings?](#how-can-i-reset-all-settings)
 * [Detected Problems](#detected-problems)
   * [Network Error](#LanError)
   * [Proxy Error](#ProxyError)
