@@ -16,11 +16,9 @@ All supported plugins are enabled by default and can be disabled in the **Advanc
 
 Allows you to monitor the battery level and charging state of a remote device, as well as report local power statistics. A low battery notification will be shown if the device requests it, which may have a button allowing you to ring the device.
 
-![Battery plugin as seen in the Device Menu](https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/device-menu-battery.png)
-
 #### Contacts
 
-Work In Progress
+Allows you to use the remote device as a source for contacts. Desktop contacts (libfolks) will only be used as a source for this device if this plugin is disabled.
 
 #### Clipboard
 
@@ -30,11 +28,11 @@ Allows you to sync the desktop and remote device clipboard content (**text** onl
 
 Allows you to make a remote device ring to help quickly locate it. It also allows remote devices to do the same.
 
-![Locate Device plugin as seen in the Device Menu][device-menu-locate]
-
 #### Mousepad
 
-Allows a remote device to control the desktop mouse and keyboard. This plugin is disabled on Wayland ([Accessibility + Wayland](https://wiki.gnome.org/Accessibility/Wayland)).
+Allows a remote device to control the desktop mouse and keyboard. This plugin is also used by the Presentation Remote.
+
+This plugin is **disabled on Wayland** ([Accessibility + Wayland](https://wiki.gnome.org/Accessibility/Wayland)).
 
 #### MPRIS
 
@@ -42,7 +40,7 @@ The Media Player Control plugin allows remote devices to control local MPRIS2 ca
 
 #### Notification
 
-Allows you to sync notifications between two devices, with options for what notifications to forward.
+Allows you to sync notifications between two devices, with options for what notifications to forward. Some Android apps allow you to "quick reply", such as Telegram and most SMS apps.
 
 #### Ping
 
@@ -56,8 +54,6 @@ Allows you define local commands that can be executed by remote devices and exec
 
 Allows you to mount device filesystems and browse the files. Usually the filesystem will delay connecting until the directory is accessed. It can be mounted using the menu action otherwise.
 
-![Browse Files as seen in the Device Menu](https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/device-menu-browse.png)
-
 There are a number of known issues with SFTP/SSHFS on Android; See the [bugs posted on the KDE Connect bug tracker](https://bugs.kde.org/buglist.cgi?quicksearch=kdeconnect%20sftp) before opening an issue.
 
 #### Share
@@ -66,13 +62,11 @@ The Share Plugin allows you send and receive files or links. Received files will
 
 ![Share Dialog](https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/share-window.png)
 
-![Share as seen in the Device Menu](https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/device-menu-share.png)
-
-If you have Nautilus Integration enabled, you can also send files (but not directories) from the file browser context menu.
+If you have Nautilus Integration enabled, you may also send files (but not directories) from the file browser context menu.
 
 #### SMS
 
-Work In Progress
+Allows you to send and receive SMS messages using the Messaging window. This will only work for Android apps which use the standard database for storing messages. Both Signal and Samsung Messages are known *not* to work with this plugin.
 
 #### Telephony
 
