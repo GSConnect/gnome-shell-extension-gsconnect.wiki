@@ -1,5 +1,3 @@
-> ***THIS PAGE IS INCOMPLETE AND/OR OUTDATED***
-
 ### Device Preferences
 
 Each device has a menu with items for pairing, connecting and device actions if connected. The Sharing page contains the most commonly configured options, determining what information and actions the remote device can access.
