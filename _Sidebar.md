@@ -8,7 +8,6 @@
   * [Plugins](Devices#plugins)
   * [Files Integration](Preferences#files-integration)
   * [Web Browser Integration](Preferences#web-browser-integration)
-* **[Roadmap](Roadmap)**
 * **[Contributing](Contributing)**
 * **[Packaging](Packaging)**
 * **[Theming](Theming)**
