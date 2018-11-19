@@ -1,4 +1,4 @@
-Go to **Mobile Settings** select your device and add a new command
+On your desktop go to **Mobile Settings** select your device and add a new command
 
 1st input box Name: `Lock Screen`
 
