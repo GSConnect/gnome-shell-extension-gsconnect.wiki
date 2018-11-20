@@ -64,17 +64,26 @@ Cached files are stored in the user cache directory under gsconnect. Each device
 
 ### Where are the settings stored?
 
-Settings are stored in dconf using GSettings. You can access the settings using [dconf-editor][dconf-editor] at the path:
+> ***WARNING:** Do not remove these settings while the service is running.*
+
+Most settings are stored in dconf using GSettings. You can access the settings using [dconf-editor][dconf-editor] at the path:
 
     /org/gnome/shell/extensions/gsconnect/
 
+The service certificate and private key are stored at the path
+
+    ~/.config/gsconnect
+
 ### How can I reset all settings?
 
-There is a button in the **Advanced** page of the device preferences for completely removing a device. You can completely remove all GSConnect settings and files from the command-line:
+To completely remove a device and all it's settings, use the button in the **Advanced** page of the [device preferences](Devices#plugins).
 
-    dconf reset -f /org/gnome/shell/extensions/gsconnect/
+To completely remove GSConnect, all files and settings first disable the extension. Then run following commands *in order* from the command-line:
+
+    rm -rf ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io
     rm -rf ~/.cache/gsconnect
     rm -rf ~/.config/gsconnect
+    dconf reset -f /org/gnome/shell/extensions/gsconnect/
 
 ## Detected Problems
 
