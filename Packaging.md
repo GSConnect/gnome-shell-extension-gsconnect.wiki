@@ -46,6 +46,14 @@ The only true dependency of GSConnect is `gnome-shell >= 3.28`, so packagers can
   
   The **SFTP** plugin uses `sshfs` to access remote filesystems (currently Android only).
 
+* **Extended Keyboard Support (Caribou)**
+
+  **REQUIRES:** `Caribou-1.0.typelib`, `libcaribou.so.0`
+
+  GSConnect uses the Caribou text-entry library to deliver Unicode characters and extended keyboard input (e.g. modifier keys) to the user's desktop. While GSConnect will fall back to direct AT-SPI calls if Caribou is not available, keyboard input support will be far more limited (printable ASCII characters plus some additional keyboard keys).
+
+  The **Mousepad** plugin receives remote pointer movements and keyboard input from the Android devices's Remote Input feature, which are then delivered with Caribou (if available).
+
 ### Notes on `meson` Options
 
 If you need additional build options to package GSConnect for your distribution, consider opening a [New Issue](../issues/new) describing your requirements before maintaining a downstream patch. If the required changes don't break compatibility for another packager, they will probably be approved.
