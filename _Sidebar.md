@@ -9,6 +9,7 @@
   * [Files Integration](Preferences#files-integration)
   * [Web Browser Integration](Preferences#web-browser-integration)
 * **[Contributing](Contributing)**
-* **[Packaging](Packaging)**
-* **[Theming](Theming)**
-* **[Translating](Translating)**
+  * [Design](Design)
+  * [Packaging](Packaging)
+  * [Theming](Theming)
+  * [Translating](Translating)
