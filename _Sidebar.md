@@ -2,6 +2,7 @@
 * **[Installation](Installation)**
   * [Install from Zip](Installation#install-from-zip)
   * [Install from Git](Installation#install-from-git)
+  * [Optional Features](Installation#optional-features)
 * **[Help](Help)**
 * **[Preferences](Preferences)**
   * [Devices](Devices)
