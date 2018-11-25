@@ -3,7 +3,7 @@
 * **[Standard](#standard)**
 * **[Install from Zip](#install-from-zip)**
 * **[Install from Git](#install-from-git)**
-* **[Dependencies](#dependencies)**
+* **[Optional Features](#optional-features)**
 
 ## Standard
 
@@ -73,13 +73,17 @@ ninja -C _build install
 
 Please see the [Packaging](Packaging) page if you are interested in packaging GSConnect for a distribution. 
 
-## Dependencies
+<h2 id="dependencies">Optional Features</h2>
 
 **This extension does not depend on the KDE Connect desktop application**
 
-As of **v13** GSConnect requires `gnome-shell >= 3.28`. Some features require additional software that can be installed using PackageKit, if supported.
+As of **v13** GSConnect requires `gnome-shell >= 3.28`. Some *optional* features require additional software that must be installed by users.
 
-* **Remote Filesystems** require [sshfs][sshfs] to be mounted and accessed. This is required by the *SFTP* plugin.
+### Remote Filesystems
+
+[`sshfs`][sshfs] is ***REQUIRED*** to mount and access filesystems on your device. This is used by the [*SFTP*](Devices#sftp) plugin.
+
+This is ***NOT REQUIRED*** to send or receive files using the [*Share*](Devices#share) plugin.
   
   | Distribution  | Required Packages |
   |---------------|-------------------|
@@ -89,17 +93,13 @@ As of **v13** GSConnect requires `gnome-shell >= 3.28`. Some features require ad
   | Gentoo        | `sshfs`           |
   | openSUSE      | `sshfs`           |
 
-* **Sound Effects** require [libcanberra][libcanberra] and [GSound][gsound] can be used if available. This is required by the *Find My Phone* plugin.
-  
-  | Distribution  | Required Packages        | Optional Packages            |
-  |---------------|--------------------------|------------------------------|
-  | Arch          | `libcanberra`            | `gsound`                     |
-  | Debian/Ubuntu | `gnome-session-canberra` | `gir1.2-gsound-1.0`          |
-  | Fedora        | `libcanberra-gtk3`       | `gsound`                     |
-  | Gentoo        | `libcanberra`            | `gsound`                     |
-  | openSUSE      | `canberra-gtk-play`      | `typelib-1_0-GSound`         |
+### Extended Keyboard Support
 
-* **Extended Keyboard Support** requires [Caribou][caribou] for modifiers (<kbd>Alt</kbd>, <kbd>Ctrl</kbd>, <kbd>Super</kbd>, etc) and Unicode. This is used by the *Mousepad* plugin when simulating keyboard events locally and sending them to remote devices.
+[Caribou][caribou] is ***REQUIRED*** for modifiers (<kbd>Alt</kbd>, <kbd>Ctrl</kbd>, <kbd>Super</kbd>, etc) and Unicode characters.
+
+This is used by the [*Mousepad*](Devices#mousepad) plugin when simulating keyboard events locally and sending them to remote devices.
+
+This is ***NOT REQUIRED*** for standard ASCII characters or keyboard buttons.
 
   | Distribution  | Required Packages        |
   |---------------|--------------------------|
@@ -109,17 +109,11 @@ As of **v13** GSConnect requires `gnome-shell >= 3.28`. Some features require ad
   | Gentoo        | `caribou`                |
   | openSUSE      | `typelib-1_0-Caribou-1_0`|
 
-* **Desktop Contacts** requires [Folks][folks] to access desktop contacts (Gnome Online Accounts, Evolution, local address book). This can be used by the *Telephony* and *Notifications* plugins.
-  
-  | Distribution  | Required Packages                                      |
-  |---------------|--------------------------------------------------------|
-  | Arch          | `folks`                                                |
-  | Debian/Ubuntu | `libglib2.0-dev`, `gir1.2-folks-0.6`, `libfolks-eds25` |
-  | Fedora        | `folks`                                                |
-  | Gentoo        | `folks`                                                |
-  | openSUSE      | `typelib-1_0-FolksEds-0_6`                             |
+### File Integration
 
-* **Files Integration** requires [Nautilus Extensions][nautilus] to modify the context menu. This can be used to share files from Nautilus.
+[Nautilus Extensions][nautilus] is ***REQUIRED*** to share files from Nautilus.
+
+This is ***NOT REQUIRED*** to share files. Files can always be shared from the device menu.
   
   | Distribution  | Required Packages                                      |
   |---------------|--------------------------------------------------------|
@@ -129,6 +123,36 @@ As of **v13** GSConnect requires `gnome-shell >= 3.28`. Some features require ad
   | Fedora 29+    | `nautilus-python`, `nautilus-extensions`               |
   | Gentoo        | `nautilus-python`                                      |
   | openSUSE      | `python-nautilus`                                      |
+
+### Desktop contacts
+
+[Folks][folks] is required to access desktop contacts in GNOME Online Accounts, Evolution or the local address book.
+
+This may be used by the [*SMS*](Devices#sms), [*Telephony*](Devices#telephony) and [*Notifications*](Devices#notifications) plugins.
+
+This is ***NOT REQUIRED*** for the [*Contacts*](Devices#contacts) plugin to sync contacts from Android.
+  
+  | Distribution  | Required Packages                                      |
+  |---------------|--------------------------------------------------------|
+  | Arch          | `folks`                                                |
+  | Debian/Ubuntu | `libglib2.0-dev`, `gir1.2-folks-0.6`, `libfolks-eds25` |
+  | Fedora        | `folks`                                                |
+  | Gentoo        | `folks`                                                |
+  | openSUSE      | `typelib-1_0-FolksEds-0_6`                             |
+
+### Sound Effects
+
+[GSound][gsound] or [`canberra-gtk-play`][libcanberra] can be used to play sound effects if available.
+
+This may be used by the [*Find My Phone*](Devices#find-my-phone), but is ***NOT REQUIRED***.
+  
+  | Distribution  | Optional Packages        | Optional Packages            |
+  |---------------|--------------------------|------------------------------|
+  | Arch          | `libcanberra`            | `gsound`                     |
+  | Debian/Ubuntu | `gnome-session-canberra` | `gir1.2-gsound-1.0`          |
+  | Fedora        | `libcanberra-gtk3`       | `gsound`                     |
+  | Gentoo        | `libcanberra`            | `gsound`                     |
+  | openSUSE      | `canberra-gtk-play`      | `typelib-1_0-GSound`         |
 
 
 [ego-install]: https://extensions.gnome.org/extension/1319/gsconnect/
