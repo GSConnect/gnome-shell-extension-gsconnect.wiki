@@ -29,7 +29,7 @@
 
    <img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/device-request-pairing.png" width="300" />
    
-6. **Complete the pairing process by clicking <kbd>**Accept**</kbd> in the notification**
+6. **Click <kbd>**Accept**</kbd> in the notification**
 
    ![Pair Request][pair-notification]
 
@@ -64,18 +64,12 @@ meson gnome-shell-extension-gsconnect/ _build
 mkdir -p ~/.local/share/gnome-shell/extensions
 ninja -C _build install-zip
 ```
-It can be built for system installation using the default `install` target:
-
-```sh
-meson --prefix /usr --libdir lib/ gnome-shell-extension-gsconnect/ _build
-ninja -C _build install
-```
 
 Please see the [Packaging](Packaging) page if you are interested in packaging GSConnect for a distribution. 
 
 <h2 id="dependencies">Optional Features</h2>
 
-**This extension does not depend on the KDE Connect desktop application**
+**GSConnect does *NOT* depend on the KDE Connect desktop application**
 
 As of **v13** GSConnect requires `gnome-shell >= 3.28`. Some *optional* features require additional software that must be installed by users.
 
@@ -142,9 +136,9 @@ This is ***NOT REQUIRED*** for the [*Contacts*](Devices#contacts) plugin to sync
 
 ### Sound Effects
 
-[GSound][gsound] or [`canberra-gtk-play`][libcanberra] can be used to play sound effects if available.
+[GSound][gsound] or [`canberra-gtk-play`][libcanberra] will be used to play sound effects if available.
 
-This may be used by the [*Find My Phone*](Devices#find-my-phone) plugin, but is ***NOT REQUIRED***.
+This is ***NOT REQUIRED***, but may be used by the [*Find My Phone*](Devices#find-my-phone) plugin.
   
   | Distribution  | Optional Packages        | Optional Packages            |
   |---------------|--------------------------|------------------------------|
