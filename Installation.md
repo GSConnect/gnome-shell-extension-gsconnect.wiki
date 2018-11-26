@@ -79,7 +79,7 @@ Please see the [Packaging](Packaging) page if you are interested in packaging GS
 
 As of **v13** GSConnect requires `gnome-shell >= 3.28`. Some *optional* features require additional software that must be installed by users.
 
-### Remote Filesystems
+<h3 id="sshfs">Remote Filesystems</h3>
 
 [`sshfs`][sshfs] is ***REQUIRED*** to mount and access filesystems on your device. This is used by the [*SFTP*](Devices#sftp) plugin.
 
@@ -93,7 +93,7 @@ This is ***NOT REQUIRED*** to send or receive files using the [*Share*](Devices#
   | Gentoo        | `sshfs`           |
   | openSUSE      | `sshfs`           |
 
-### Extended Keyboard Support
+<h3 id="caribou">Extended Keyboard Support</h3>
 
 [Caribou][caribou] is ***REQUIRED*** for modifiers (<kbd>Alt</kbd>, <kbd>Ctrl</kbd>, <kbd>Super</kbd>, etc) and Unicode characters.
 
@@ -109,7 +109,7 @@ This is ***NOT REQUIRED*** for standard ASCII characters or keyboard buttons.
   | Gentoo        | `caribou`                |
   | openSUSE      | `typelib-1_0-Caribou-1_0`|
 
-### Files Integration
+<h3 id="nautilus">Files Integration</a>
 
 [Nautilus Extensions][nautilus] is ***REQUIRED*** to share files from Nautilus.
 
