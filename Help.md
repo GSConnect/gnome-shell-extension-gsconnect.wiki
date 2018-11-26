@@ -78,8 +78,9 @@ The service certificate and private key are stored at the path
 
 To completely remove a device and all it's settings, use the button in the **Advanced** page of the [device preferences](Devices#plugins).
 
-To completely remove GSConnect, all files and settings first disable the extension. Then run following commands *in order* from the command-line:
+To completely remove GSConnect, all files and settings run following commands *in order* from the command-line:
 
+    gnome-shell-extension-tool -d gsconnect@andyholmes.github.io
     rm -rf ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io
     rm -rf ~/.cache/gsconnect
     rm -rf ~/.config/gsconnect
@@ -87,7 +88,7 @@ To completely remove GSConnect, all files and settings first disable the extensi
 
 ## Detected Problems
 
-> **These problems are automatically detected. Please do not edit this section.**
+> **These problems are automatically detected. Do not edit this section.**
 
 <h3 id="LanError">Network Error</h3>
 
@@ -130,13 +131,9 @@ This error means a connection failed to connect or authenticate with the network
 
 GSConnect uses the PulseAudio bindings shipped with Gnome Shell for volume control features. This error means that GSConnect failed to find the required typelib (`Gvc-1.0.typelib`).
 
-If you installed GSConnect from a distribution package, please file a bug with the package maintainer and reference the [Packaging](Packaging) page. 
+If you installed GSConnect from https://extensions.gnome.org or Zip file, please open a [New Issue][new-issue] including your distribution and output of `locate Gvc-1.0.typelib`.
 
-If you installed GSConnect from https://extensions.gnome.org or another user install method, please open a [New Issue][new-issue] including your distribution and output of `locate Gvc-1.0.typelib`.
-
-<h3 id="SSHSignatureError">Incompatible SSH Library</h3>
-
-Some newer versions of OpenSSH seem to be incompatible with the Android app, which breaks remote file system (SFTP) support. The issue is known by developers and a fix is in progress. Please be patient.
+If you installed GSConnect from a distribution package, please file a bug with the package maintainer and reference the [Packaging](Packaging) page.
 
 <h3 id="WaylandNotSupported">Wayland Not Supported</h3>
 
