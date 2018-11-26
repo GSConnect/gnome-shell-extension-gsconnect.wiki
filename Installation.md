@@ -126,7 +126,7 @@ This is ***NOT REQUIRED*** to share files. Files can always be shared from the d
 
 ### Desktop contacts
 
-[Folks][folks] is required to access desktop contacts in GNOME Online Accounts, Evolution or the local address book.
+[Folks][folks] is ***REQUIRED*** to access contacts in GNOME Online Accounts, Evolution or local address book.
 
 This may be used by the [*SMS*](Devices#sms), [*Telephony*](Devices#telephony) and [*Notifications*](Devices#notifications) plugins.
 
