@@ -109,7 +109,7 @@ This is ***NOT REQUIRED*** for standard ASCII characters or keyboard buttons.
   | Gentoo        | `caribou`                |
   | openSUSE      | `typelib-1_0-Caribou-1_0`|
 
-### File Integration
+### Files Integration
 
 [Nautilus Extensions][nautilus] is ***REQUIRED*** to share files from Nautilus.
 
