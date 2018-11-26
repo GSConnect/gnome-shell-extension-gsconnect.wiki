@@ -144,7 +144,7 @@ This is ***NOT REQUIRED*** for the [*Contacts*](Devices#contacts) plugin to sync
 
 [GSound][gsound] or [`canberra-gtk-play`][libcanberra] can be used to play sound effects if available.
 
-This may be used by the [*Find My Phone*](Devices#find-my-phone), but is ***NOT REQUIRED***.
+This may be used by the [*Find My Phone*](Devices#find-my-phone) plugin, but is ***NOT REQUIRED***.
   
   | Distribution  | Optional Packages        | Optional Packages            |
   |---------------|--------------------------|------------------------------|
