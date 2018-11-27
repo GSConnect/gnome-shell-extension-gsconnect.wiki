@@ -8,11 +8,15 @@
 
 **[GSConnect][ego]** is a complete implementation of KDE Connect especially for GNOME Shell with Nautilus, Chrome and Firefox integration. It does not rely on the KDE Connect desktop application and will not work with it installed.
 
-**[KDE Connect Indicator][indicator-kdeconnect]** can support Gtk desktops other than GNOME Shell.
+**[KDE Connect Indicator][indicator-kdeconnect]** is available for Gtk desktops other than GNOME Shell.
 
 ### Latest News
 
-* [**v16**](../releases/tag/v16) has been reviewed and is available on [extensions.gnome.org][ego].
+* **2018-11-26 -** [**v17**](../releases/tag/v17) has been submitted for review and is available on the [Releases][releases] page.
+
+  This release includes the new Messaging UI, fixes for several hard to track bugs and removes PackageKit support. See the release notes for more details.
+
+* **2018-11-25 -** [**v16**](../releases/tag/v16) has been reviewed and is available on [extensions.gnome.org][ego].
 
   This release fixes a crash caused by sending Unicode characters from Android => GSConnect without Caribou installed.
 
@@ -37,7 +41,7 @@ Please see the **[Help][help]** page before opening a [New Issue][issue]. There 
 * **Matrix:** https://matrix.to/#/#gsconnect:matrix.org
 * **IRC:** <a href="irc://irc.gimp.org/#gsconnect">irc://irc.gimp.org/#gsconnect</a>
 
-**[KDE Connect][kdeconnect]** has resources available for their Linux, Android and Sailfish applications:
+**[KDE Connect][kdeconnect]** has resources available for their Linux/BSD, Android, Sailfish and Windows applications:
 
 * [Bug Tracker](https://bugs.kde.org/buglist.cgi?quicksearch=kdeconnect)
 * [Phabricator](https://phabricator.kde.org/project/view/159/)
@@ -55,6 +59,7 @@ Please see the **[Help][help]** page before opening a [New Issue][issue]. There 
 [indicator-kdeconnect]: https://github.com/Bajoja/indicator-kdeconnect
 
 [ego]: https://extensions.gnome.org/extension/1319/gsconnect/
+[releases]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases
 [help]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/Help
 [install]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/Installation#standard
 [install-zip]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/Installation#install-from-zip
