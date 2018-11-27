@@ -12,15 +12,11 @@
 
 ### Latest News
 
-* **2018-11-26 -** [**v17**](../releases/tag/v17) has been submitted for review and is available on the [Releases][releases] page.
+* **2018-11-26 -** [**v17**](../releases/tag/v17) has been reviewed and is available on [extensions.gnome.org][ego].
 
   This release includes the new Messaging UI, fixes for several hard to track bugs and removes PackageKit support. See the release notes for more details.
 
-* **2018-11-25 -** [**v16**](../releases/tag/v16) has been reviewed and is available on [extensions.gnome.org][ego].
-
-  This release fixes a crash caused by sending Unicode characters from Android => GSConnect without Caribou installed.
-
-  Users have reported Signal and Samsung Messages can not support SMS history. Report more in [#320](../issues/320).
+  *REMINDER:* Users have reported Signal and Samsung Messages can not support SMS history. More details in [#320](../issues/320).
 
 ### Getting Started
 
