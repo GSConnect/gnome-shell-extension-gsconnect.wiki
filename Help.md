@@ -1,6 +1,7 @@
 * [Connecting an Android Device](#connecting-an-android-device)
 * [Other problems](#other-problems)
-  * [Remote filesystems open in the wrong application](#remote-filesystems-open-in-the-wrong-application)
+  * [Remote Input Doesn't Work](#remote-input-doesnt-work)
+  * [Remote filesystems open in the wrong application](#file-and-directories-open-in-the-wrong-application)
 * [File Locations](#file-locations)
   * [Where are the cached files stored?](#where-are-cached-files-stored)
   * [Where are the settings stored?](#where-are-settings-stored)
@@ -9,8 +10,6 @@
   * [Network Error](#LanError)
   * [Proxy Error](#ProxyError)
   * [PulseAudio Error](#GvcError)
-  * [Incompatible SSH Library](#SSHSignatureError)
-  * [Wayland Not Supported](#WaylandNotSupported)
 
 
 ## Connecting an Android device
@@ -44,6 +43,10 @@
 7. **Open a [New Issue][new-issue]**
 
 ## Other Problems
+### Remote Input Doesn't Work
+
+It has been reported that [*Remote Input*](Device#mousepad) will not work if GNOME Shell is not started by GDM. A common case of this is starting GNOME Shell using `startx`. In this case, your logs may contain messages such as `Keystring synthesis failure, string=a`.
+
 ### Files and directories open in the wrong application
 
 Sometimes the wrong application is registered as the default handler for the `inode/directory` mime-type. You can set the correct handler by running the following command in a terminal as a regular user:
@@ -56,11 +59,16 @@ Sometimes the wrong application is registered as the default handler for the `in
 
 ### Where are the cached files stored?
 
-Cached files are stored in the user cache directory under gsconnect. Each device has it's own sub-directory, while the remaining files and folders are cached by the service:
+Cached files are stored in the user cache directory under `gsconnect`. For most users this directory will be `~/.cache/gsconnect/`. It may contain cached icons, desktop contacts or other cached data.
 
-    ~/.cache/gsconnect/<device-id>/battery.json
     ~/.cache/gsconnect/contacts.json
     ~/.cache/gsconnect/7b2c8d552e9043232d1466e28af55367
+
+ Each device also has it's own sub-directory. It may also contain cached icons, contact avatars and other files such as `contacts.json` and `sms.json`. Contacts and SMS history are also stored in memory when in use, so you should disabled these plugins before deleting their cache files.
+
+    ~/.cache/gsconnect/<device-id>/8ae5f579bd08e1167274e88aa79b37ea
+    ~/.cache/gsconnect/<device-id>/contacts.json
+    ~/.cache/gsconnect/<device-id>/sms.json
 
 ### Where are the settings stored?
 
@@ -125,7 +133,9 @@ GSConnect requires ports **1716-1764** for **TCP and UDP**. This error means ano
 
 <h3 id="ProxyError">Proxy Error</h3>
 
-This error means a connection failed to connect or authenticate with the network proxy. No further help yet, sorry.
+This error means a connection failed to connect or authenticate with the network proxy. As a rule, neither GSConnect nor KDE Connect ([#376187](https://bugs.kde.org/show_bug.cgi?id=376187)) will use the system proxy.
+
+If you require GSConnect to open connections through the system proxy, please open a [New Issue][new-issue] and be prepared to help test.
 
 <h3 id="GvcError">PulseAudio Error</h3>
 
@@ -134,10 +144,6 @@ GSConnect uses the PulseAudio bindings shipped with Gnome Shell for volume contr
 If you installed GSConnect from https://extensions.gnome.org or Zip file, please open a [New Issue][new-issue] including your distribution and output of `locate Gvc-1.0.typelib`.
 
 If you installed GSConnect from a distribution package, please file a bug with the package maintainer and reference the [Packaging](Packaging) page.
-
-<h3 id="WaylandNotSupported">Wayland Not Supported</h3>
-
-Some features require functionality not yet available in Gnome on Wayland. Currently **Remote Input features are disabled** (see [Accessibility + Wayland](https://wiki.gnome.org/Accessibility/Wayland) for more information). Clipboard features are enabled using a workaround, but **may be disabled in future**.
 
 
 [add-devices-by-ip]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/add-devices-by-ip.png
