@@ -37,12 +37,7 @@ Please see the **[Help][help]** page before opening a [New Issue][issue]. There 
 * **Matrix:** https://matrix.to/#/#gsconnect:matrix.org
 * **IRC:** <a href="irc://irc.gimp.org/#gsconnect">irc://irc.gimp.org/#gsconnect</a>
 
-**[KDE Connect][kdeconnect]** has resources available for their Linux/BSD, Android, Sailfish and Windows applications:
-
-* [Bug Tracker](https://bugs.kde.org/buglist.cgi?quicksearch=kdeconnect)
-* [Phabricator](https://phabricator.kde.org/project/view/159/)
-* [Mailing List](https://mail.kde.org/mailman/listinfo/kdeconnect)
-* [Telegram (Development)](https://t.me/joinchat/AOS6gA37orb2dZCLhqbZjg)
+**[KDE Connect][kdeconnect]** has a project on [Phabricator](https://phabricator.kde.org/project/view/159/) where you can report bugs and get involved as a contributor.
 
 
 [screenshot]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/screenshot.png
