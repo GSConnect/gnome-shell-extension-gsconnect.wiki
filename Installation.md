@@ -107,7 +107,7 @@ This is ***NOT REQUIRED*** for standard ASCII characters or keyboard buttons.
 
 [Nautilus Extensions][nautilus] is ***REQUIRED*** to share files from Nautilus.
 
-This is ***NOT REQUIRED*** to share files. Files can always be shared from the device menu.
+This is ***NOT REQUIRED*** to share files or browse remote filesystems.
   
   | Distribution  | Required Packages                                      |
   |---------------|--------------------------------------------------------|
