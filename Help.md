@@ -45,7 +45,9 @@
 ## Other Problems
 ### Remote Input Doesn't Work
 
-It has been reported that [*Remote Input*](Device#mousepad) will not work if GNOME Shell is not started by GDM. A common case of this is starting GNOME Shell using `startx`. In this case, your logs may contain messages such as `Keystring synthesis failure, string=a`.
+Remote mouse and keyboard is only available for X11/Xorg sessions and will not function in Wayland (see [Wayland + Accessibility][wayland-atspi]). You must install [Caribou](Installation#caribou) to support Unicode characters and keyboard modifiers (<kbd>Alt</kbd>, <kbd>Shift</kbd>, etc).
+
+It has been reported that [*Remote Input*](Device#mousepad) will not work if GNOME Shell is not started by GDM. A common example is starting GNOME Shell using `startx`. In this case, your logs may contain messages such as `Keystring synthesis failure, string=a`.
 
 ### Files and directories open in the wrong application
 
@@ -153,6 +155,8 @@ If you installed GSConnect from a distribution package, please file a bug with t
 [preferences-service-restart]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-service-restart.png
 [preferences-shell]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-shell.png
 [gsconnect-android]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/gsconnect-android.png
+
+[wayland-atspi]: https://wiki.gnome.org/Accessibility/Wayland
 
 [new-issue]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/new
 [design]: https://wiki.gnome.org/Projects/GnomeShell/Design/Principles
