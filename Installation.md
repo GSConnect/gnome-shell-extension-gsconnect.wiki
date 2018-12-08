@@ -11,7 +11,7 @@
 
    ![ego][ego]
 
-2. **Install [KDE Connect][kdeconnect] Android from [Google Play][google-play] or [F-droid][f-droid]**
+2. **Install [KDE Connect][kdeconnect] Android from [Google Play][google-play] or [F-Droid][f-droid]**
 
    [<img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' height='80'/>][google-play][<img src="https://f-droid.org/badge/get-it-on.png"
       alt="Get it on F-Droid"
@@ -33,7 +33,7 @@
 
    ![Pair Request][pair-notification]
 
-If you are having trouble connecting a device, please see the **[Help](Help)** page before opening a [New Issue](../issues/new).
+If you are having trouble connecting a device, please see the **[Help](Help)** page.
 
 ## Install from Zip
 
