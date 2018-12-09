@@ -1,11 +1,12 @@
 * [Connecting an Android Device](#connecting-an-android-device)
-* [Other problems](#other-problems)
+* [Common Problems](#common-problems)
+  * [Contacts Don't Sync](#contacts-dont-sync)
+  * [SMS Messages Don't Sync](#sms-messages-dont-sync)
   * [Remote Input Doesn't Work](#remote-input-doesnt-work)
   * [Remote filesystems open in the wrong application](#file-and-directories-open-in-the-wrong-application)
-* [File Locations](#file-locations)
-  * [Where are the cached files stored?](#where-are-cached-files-stored)
-  * [Where are the settings stored?](#where-are-settings-stored)
-  * [How can I reset all settings?](#how-can-i-reset-all-settings)
+* [Files and Settings](#file-and-settings)
+  * [Where are the files and settings?](#where-are-the-files-and-settings)
+  * [How can I reset the settings?](#how-can-i-reset-the-settings)
 * [Detected Problems](#detected-problems)
   * [Network Error](#LanError)
   * [Proxy Error](#ProxyError)
@@ -16,9 +17,7 @@
 
 1. **Install [KDE Connect][kdeconnect] Android from [Google Play][google-play] or [F-droid][f-droid]**
 
-   [<img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' height='80'/>][google-play][<img src="https://f-droid.org/badge/get-it-on.png"
-      alt="Get it on F-Droid"
-      height="80">][f-droid]
+   [<img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' height='80'/>][google-play][<img src="https://f-droid.org/badge/get-it-on.png" alt="Get it on F-Droid" height="80">][f-droid]
 
 2. **Open the Android App and GSConnect Preferences**
 
@@ -42,7 +41,15 @@
 
 7. **Open a [New Issue][new-issue]**
 
-## Other Problems
+## Common Problems
+### Contacts Don't Sync
+
+Some phone models or apps seem to have trouble exporting contacts. Please see [Issue #277](../issues/277) for more information.
+
+### SMS Messages Don't Sync
+
+Some phone models (especially Samsung) and SMS apps (especially Signal) either don't use the standard Android database, encrypt messages or use proprietary methods for storage and access. Please see [Issue #320](../issues/320) and KDE Connect [Bug #401677](https://bugs.kde.org/show_bug.cgi?id=401677) for more information.
+
 ### Remote Input Doesn't Work
 
 Remote mouse and keyboard is only available for X11/Xorg sessions and will not function in Wayland (see [Wayland + Accessibility][wayland-atspi]). You must install [Caribou](Installation#caribou) to support Unicode characters and keyboard modifiers (<kbd>Alt</kbd>, <kbd>Shift</kbd>, etc).
@@ -57,26 +64,21 @@ Sometimes the wrong application is registered as the default handler for the `in
 
 `org.gnome.Nautilus.desktop` can be replaced with another file manager or application if desired.
 
-## File Locations
+## File and Settings
 
-### Where are the cached files stored?
+### Where are the files and settings?
 
-Cached files are stored in the user cache directory under `gsconnect`. For most users this directory will be `~/.cache/gsconnect/`. It may contain cached icons, desktop contacts or other cached data.
+Cached data is stored in the user cache directory under `gsconnect`; usually `~/.cache/gsconnect/`.
 
     ~/.cache/gsconnect/contacts.json
     ~/.cache/gsconnect/7b2c8d552e9043232d1466e28af55367
 
- Each device also has it's own sub-directory. It may also contain cached icons, contact avatars and other files such as `contacts.json` and `sms.json`. Contacts and SMS history are also stored in memory when in use, so you should disabled these plugins before deleting their cache files.
+Cached data specific to a device is stored in a sub-directory. Plugin data is also stored in memory when in use, so you must disable a plugin before deleting its cache.
 
+    ~/.cache/gsconnect/<device-id>/<plugin-name>.json
     ~/.cache/gsconnect/<device-id>/8ae5f579bd08e1167274e88aa79b37ea
-    ~/.cache/gsconnect/<device-id>/contacts.json
-    ~/.cache/gsconnect/<device-id>/sms.json
 
-### Where are the settings stored?
-
-> ***WARNING:** Do not remove these settings while the service is running.*
-
-Most settings are stored in dconf using GSettings. You can access the settings using [dconf-editor][dconf-editor] at the path:
+Most settings are stored using GSettings and you can access it with [dconf-editor][dconf-editor] at the path:
 
     /org/gnome/shell/extensions/gsconnect/
 
@@ -84,7 +86,7 @@ The service certificate and private key are stored at the path
 
     ~/.config/gsconnect
 
-### How can I reset all settings?
+### How can I reset the settings?
 
 To completely remove a device and all it's settings, use the button in the **Advanced** page of the [device preferences](Devices#plugins).
 
@@ -127,7 +129,6 @@ GSConnect requires ports **1716-1764** for **TCP and UDP**. This error means ano
 3. **Restart GSConnect in the Service Preferences**
 
     ![Restart the service][preferences-service-restart]
-   
 
 4. **Open a New Issue**
    
@@ -159,8 +160,6 @@ If you installed GSConnect from a distribution package, please file a bug with t
 [wayland-atspi]: https://wiki.gnome.org/Accessibility/Wayland
 
 [new-issue]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/new
-[design]: https://wiki.gnome.org/Projects/GnomeShell/Design/Principles
-[hig]: https://developer.gnome.org/hig/stable/
 [dconf-editor]: https://wiki.gnome.org/Projects/dconf#GUI_editor
 [kdeconnect]: https://community.kde.org/KDEConnect
 [google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
