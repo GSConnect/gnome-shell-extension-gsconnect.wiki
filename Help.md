@@ -46,6 +46,10 @@
 
 Some phone models or apps seem to have trouble exporting contacts. Please see [Issue #277](../issues/277) for more information.
 
+There are two ways to sync your contacts, but neither are required. If you would like to sync your contacts from Gnome Online Accounts or Evolution, please see [Desktop Contacts](Installation#desktop-contacts) in the *Optional Dependencies* section. You should disable the [*Contacts*](Device#contacts) plugin for any devices that you want to fallback to desktop contacts.
+
+If either of these methods fail, GSConnect will try to gather contact information from incoming phone calls and messages.
+
 ### SMS Messages Don't Sync
 
 Some phone models (especially Samsung) and SMS apps (especially Signal) either don't use the standard Android database, encrypt messages or use proprietary methods for storage and access. Please see [Issue #320](../issues/320) and KDE Connect [Bug #401677](https://bugs.kde.org/show_bug.cgi?id=401677) for more information.
