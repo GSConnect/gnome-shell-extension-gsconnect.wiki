@@ -4,6 +4,7 @@
   * [Install from Git](Installation#install-from-git)
   * [Optional Features](Installation#optional-features)
 * **[Help](Help)**
+  * [Debugging](Debugging)
 * **[Preferences](Preferences)**
   * [Devices](Devices)
   * [Plugins](Devices#plugins)
