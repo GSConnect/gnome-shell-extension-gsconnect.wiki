@@ -7,7 +7,6 @@
   * [Connecting an Android Device](Help#connecting-an-android-device)
   * [Common Problems](Help#common-problems)
   * [Generate Support Log](Help#generate-support-log)
-  * [Debugging](Debugging)
 * **[Preferences](Preferences)**
   * [Devices](Devices)
   * [Plugins](Devices#plugins)
