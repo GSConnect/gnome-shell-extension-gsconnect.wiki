@@ -1,3 +1,7 @@
+> **ATTENTION**
+>
+> ***These Instructions are deprecated as of v18 and are due to be removed. Please see [Generate Support Log](Help#generate-support-log) instead.***
+
 ### General Debugging
 
 Sometimes it may be necessary to access debug messages to help solve an issue. To enable GSConnect debugging and display the debug output, follow these steps:
