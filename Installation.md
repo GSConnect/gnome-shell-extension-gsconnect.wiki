@@ -150,7 +150,7 @@ This is ***NOT REQUIRED***, but may be used by the [*Find My Phone*](Devices#fin
 
 
 [ego-install]: https://extensions.gnome.org/extension/1319/gsconnect/
-[ego]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/ego-service-icon.png
+[ego]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/ego.png
 [gsconnect-android]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/gsconnect-android.png
 [pair-notification]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/pair-notification.png
 
