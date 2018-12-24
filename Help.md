@@ -4,6 +4,7 @@
   * [SMS Messages Don't Sync](#sms-messages-dont-sync)
   * [Remote Input Doesn't Work](#remote-input-doesnt-work)
   * [Remote filesystems open in the wrong application](#file-and-directories-open-in-the-wrong-application)
+* [Generate Support Log](#generate-support-log)
 * [Files and Settings](#file-and-settings)
   * [Where are the files and settings?](#where-are-the-files-and-settings)
   * [How can I reset the settings?](#how-can-i-reset-the-settings)
@@ -68,6 +69,16 @@ Sometimes the wrong application is registered as the default handler for the `in
 
 `org.gnome.Nautilus.desktop` can be replaced with another file manager or application if desired.
 
+## Generate Support Log
+
+When a problem requires detailed information to debug, you may use the built-in function for generating a support log. The log will contain information about your desktop, GSConnect and detailed debugging messages.
+
+![Generate Support Log][settings-log]
+
+Once the dialog opens, you should take any steps necessary to reproduce the problem. You may leave the dialog open as long as necessary to gather the required information.
+
+When you click **Review Log** the contents will be opened in the default text editor. Before you submit this log you should remove or censor any information you consider private.
+
 ## File and Settings
 
 ### Where are the files and settings?
@@ -130,14 +141,6 @@ GSConnect requires ports **1716-1764** for **TCP and UDP**. This error means ano
     $ killall -9 kdeconnectd
     ```
 
-3. **Restart GSConnect in the Service Preferences**
-
-    ![Restart the service][preferences-service-restart]
-
-4. **Open a New Issue**
-   
-   If you are still getting this error notification, please open a [New Issue][new-issue].
-
 <h3 id="ProxyError">Proxy Error</h3>
 
 This error means a connection failed to connect or authenticate with the network proxy. As a rule, neither GSConnect nor KDE Connect ([#376187](https://bugs.kde.org/show_bug.cgi?id=376187)) will use the system proxy.
@@ -158,6 +161,7 @@ If you installed GSConnect from a distribution package, please file a bug with t
 [settings-refresh]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/settings-refresh.png
 [settings]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/settings.png
 [gsconnect-android]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/gsconnect-android.png
+[settings-log]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/settings-generate-support-log.png
 
 [wayland-atspi]: https://wiki.gnome.org/Accessibility/Wayland
 
