@@ -25,7 +25,7 @@
 
 3. **Click <kbd>Refresh</kbd> in GSConnect preferences or the Android app**
 
-   ![Service Preferences][preferences-refresh]
+   ![Service Preferences][settings-refresh]
 
 4. **Connect to GSConnect by IP**
 
@@ -33,7 +33,7 @@
 
 5. **Connect to Android by IP**
 
-    ![Connect to...][preferences-connect-to]
+    ![Connect to...][settings-connect-to]
 
 6. **Check your Firewall, Proxy, Router and VPN**
 
@@ -154,11 +154,9 @@ If you installed GSConnect from a distribution package, please file a bug with t
 
 
 [add-devices-by-ip]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/add-devices-by-ip.png
-[preferences-connect-to]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-connect-to.png
-[preferences-refresh]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-refresh.png
-[preferences-service]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-service.png
-[preferences-service-restart]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-service-restart.png
-[preferences-shell]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/preferences-shell.png
+[settings-connect-to]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/settings-connect-to.png
+[settings-refresh]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/settings-refresh.png
+[settings]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/settings.png
 [gsconnect-android]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/gsconnect-android.png
 
 [wayland-atspi]: https://wiki.gnome.org/Accessibility/Wayland
