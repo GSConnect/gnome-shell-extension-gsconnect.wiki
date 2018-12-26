@@ -1,8 +1,10 @@
-Thank you for considering contributing a translation to this project. I know it takes a lot of time and effort and I try to make it as easy as possible. The WebExtension translations are now handled automatically, so you only need to translate the standard POT file.
+Thank you for considering contributing a translation to this project. Consider subscribing to the [Translation Thread](../issues/1) to be notified of changes and updates. I usually give notice before the next release, and you can ask for more time to get your translation into the next release.
 
-Consider subscribing to the [Translation Thread](../issues/1) to be notified of changes and updates. I usually give notice before the next release, and you can ask for more time to get your translation into the next release.
+## Option 1: Crowdin [![Crowdin](https://d322cqt584bo4o.cloudfront.net/gsconnect/localized.svg)](https://crowdin.com/project/gsconnect)
 
-### Getting setup
+Crowdin works well for most languages and can be translated from the web interface or setup with [POEdit][poedit]. If you would like to translate with Crowdin, request your language in the [Translation Thread](../issues/1) and join at https://crwd.in/gsconnect.
+
+## Option 2: POEdit and `git`
 
 To contribute a translation you'll need a [GitHub account](https://github.com/join), `git`, [`meson`](http://mesonbuild.com) and a translation program like [POEdit][poedit]. Once you have everything, create a fork on Github:
 
