@@ -12,6 +12,20 @@
 
 ### Latest News
 
+* **2018-12-26 -** [**v19**](../releases/tag/v19) has been released and submitted for review on [extensions.gnome.org][ego].
+
+  Translations can now be submitted using [Crowdin (https://crwd.in/gsconnect)](https://crwd.in/gsconnect). Please request to have your language added in the [Translation Thread](../issues/1).
+
+  For users with [devices that still don't support SMS history](../issues/320), there is an experimental legacy-mode available that must be enabled manually:
+  
+  ```
+  # List device id's
+  dconf read /org/gnome/shell/extensions/gsconnect/devices
+
+  # Enable legacy mode
+  dconf write /org/gnome/shell/extensions/gsconnect/device/<device-id>/plugin/sms/legacy true
+  ```
+
 * **2018-11-26 -** [**v17**](../releases/tag/v17) has been reviewed and is available on [extensions.gnome.org][ego].
 
   This release includes the new Messaging UI, fixes for several hard to track bugs and removes PackageKit support. See the release notes for more details.
