@@ -1,3 +1,5 @@
+# Contributing
+
 Thank you for considering contributing to this project. It means that you not
 only find it useful, but that you think there's something that could be done to
 make it more useful, or useful to more people.
@@ -28,7 +30,7 @@ and it will be reviewed.
 * Code MUST NOT be written in a pre-compiled language
 
   The extension is distributed as-is to users via the GNOME Shell Extensions
-  website and must not include architecture dependent code or binaries.
+  website and must not include architecture dependant code or binaries.
   
 * Code MUST run anywhere GNOME Shell runs
 
@@ -44,10 +46,56 @@ and it will be reviewed.
   
 ### Code Style
 
-JavaScript doesn't follow a formal style guide; the existing code is the guide.
-Prefer ES6 syntax, `if () {` long-form code blocks `}`, camelCase naming,
-_private and __implementation prefixes, 4-space indents and 80 character lines.
-Python can either imitate the same style or use PEP-8.
+GSConnect ships with an ESLint file, which run on any committed code by the CI
+and can be run on code simply with `eslint src/`. When in doubt, copy existing
+style. A short example:
+
+```js
+// ES6 Syntax and Classes
+class Foo extends Bar {
+
+    // 4-space indents and 80-character lines
+    constructor() {
+    }
+
+    // Properties first, only use GProperties when necessary
+    get baz() {
+        // _private and __implementation prefixes
+        return this._baz;
+    }
+
+    // Spaces between assigments and use %null instead of %undefined
+    qux(quz = null) {
+        // Guard clauses can be single-line
+        if (!quz) return;
+
+        // Otherwise, even single statements should be in blocks
+        if (some_conditional) {
+            // camelCase naming, unless sublcassing a GObject
+            doSomething();
+        }
+    }
+
+    // Prefer async functions over Promises, if possible
+    async doSomething() {
+        try {
+            throw new Error();
+        } catch (e) {
+            // Always catch and call `logError()` or manually reject the error
+            return Promise.reject(e);
+        }
+    }
+}
+// End files with a newline (\n)
+```
+
+### Developer Tool
+
+GSConnect ships with a development tool, although it is now hidden from users
+due to the confusion it caused. This is not guaranteed to ever work and should
+not be marked for translation. It can be started with `gapplication`:
+
+    $ gapplication action org.gnome.Shell.Extensions.GSConnect devel
   
 ### A Note About Template Strings
 
@@ -63,7 +111,7 @@ src/extension.js:396: warning: RegExp literal terminated too early
 ```
 
 Note that error messages might be incorrect and the line number earlier in the
-file than is claimed. Adjust the code to use concatenation with `+` or `join()`
+file than is claimed. Adjust the code to use concatentation with `+` or `join()`
 until it succeeds. Then discard the POT file changes and amend your commit:
 
 ```sh
@@ -73,10 +121,10 @@ git commit --amend --no-edit
 
 ## Questions
 
-For general discussion, there is an IRC/Matrix channel available:
+For general discussion, there is an IRC/Matrix channel for GSConnect:
 
-* **Matrix:** https://matrix.to/#/#_gimpnet_#gsconnect:matrix.org
-* **IRC:** <a href="irc://irc.gimp.org/#gsconnect">irc://irc.gimp.org/#gsconnect</a>
+* Matrix: https://matrix.to/#/#_gimpnet_#gsconnect:matrix.org
+* IRC: irc://irc.gimp.org/#gsconnect
 
 If that's not convenient, discussion can happen in the comments to your
 [Pull Request][pr] or you can open a [New Issue][issue] for more public
