@@ -1,4 +1,4 @@
-![Extension Preferences][preferences-shell]
+![Extension Preferences][settings-menu]
 
 ## Shell
 
@@ -28,12 +28,15 @@ If supported, a list of devices that can receive files will be added to the File
 
 ## Web Browser Integration
 
-The [Chrome/Chromium Extension][chrome] and [Firefox Add-on][firefox] allow you to share links either directly in your device's browser or share with a contact by SMS.
+The WebExtension allows you to either open links directly in your device's browser or share with a contact by SMS.
+
+[<img alt="Available in the Chrome Web Store" src="https://developer.chrome.com/webstore/images/ChromeWebStore_BadgeWBorder_v2_206x58.png" align="middle" hspace="12"/>][chrome] [<img src="https://addons.cdn.mozilla.net/static/img/addons-buttons/AMO-button_1.png" alt="Get the Add-On" align="middle">][firefox]
+
+**Preview**
 
 ![Web Browser Integration][webextension-screenshot]
 
-
-[preferences-shell]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/preferences-shell.png
+[settings-menu]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/settings-menu.png
 [gsconnect-user-menu]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect-user-menu.png
 [device-indicator-menu]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/device-indicator-menu.png
 [device-user-menu-menu]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/device-user-menu-menu.png
