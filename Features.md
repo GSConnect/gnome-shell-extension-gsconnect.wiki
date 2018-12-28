@@ -1,28 +1,8 @@
-## Desktop Integration
+## Contents
 
-### Desktop Contacts
-
-* GNOME Contacts (libfolks/GNOME Online Accounts)
-
-### Laptop Battery
-
-UPower for laptop batteries and UPS devices.
-
-### Media Players
-
-Not yet supported. In future remote Media Players will be integrated into the desktop environment.
-
-### Notifications
-
-* Notification Forwarding
-
-* Repliable Notifications
-
-### URI Handlers
-
-* `file:` URI's
-* `sms:` URI's
-* `tel:` URI's
+* **[Device Features](#device-features)**
+* **[Desktop Integration](#desktop-integration)**
+* **[Extensions](#extensions)**
 
 ## Device Features
 
@@ -32,7 +12,13 @@ Allows you to monitor the battery level and charging state of a remote device, a
 
 ### Contacts
 
-Allows you to use the remote device as a source for contacts. Desktop contacts (libfolks) will only be used as a source for this device if this plugin is disabled.
+Supporting devices (currently only KDE Connect Android) can provide contacts in [VCard 2.1 format](https://tools.ietf.org/html/rfc6350), which are cached by GSConnect in JSON format in the file `$XDG_CACHE_HOME/gsconnect/<device-id>/contacts.json`. Phone numbers are used by GSConnect exactly as reported by the device.
+
+Contacts are used by the [Telephony](#telephony) plugin when receiving calls and the [SMS](#sms) plugin when using the messaging app.
+
+![Messaging - Contacts List][messaging-contacts]
+
+If a device has the [Contacts](#contacts) plugin enabled it will take precedence over [Desktop Contacts](#desktop-contacts). Therefore this plugin should be disabled if you wish to use contacts from GNOME Online Accounts or Evolution.
 
 ### Clipboard
 
@@ -70,7 +56,9 @@ Allows you define local commands that can be executed by remote devices and exec
 
 ### SFTP
 
-Allows you to mount device filesystems and browse the files. Usually the filesystem will delay connecting until the directory is accessed. It can be mounted using the menu action otherwise.
+Supporting devices (currently only KDE Connect Android) can expose their file systems for access over SFTP. As of v19 GSConnect supports mounting file systems with either `sshfs` or GVFS (experimental). `sshfs` will first be checked and if not available GSConnect will fall back to using GVFS.
+
+GSConnect will attempt to mount remote file systems automatically if the [SFTP](#sftp) plugin is enabled and the remote device supports it. It can be mounted using the menu action otherwise.
 
 There are a number of known issues with SFTP/SSHFS on Android; See the [bugs posted on the KDE Connect bug tracker](https://bugs.kde.org/buglist.cgi?quicksearch=kdeconnect%20sftp) before opening an issue.
 
@@ -96,7 +84,41 @@ Notifies you of incoming and in progress phone calls. Notifications for incoming
 
 ![Telephony Settings][settings-device-telephony]
 
-## Application Extensions
+## Desktop Integration
+
+### Desktop Contacts
+**[Depends on libfolks](Installation#desktop-contacts)**
+
+* GNOME Contacts (libfolks/GNOME Online Accounts)
+
+### Media Players
+
+Not yet supported.
+
+### Notifications
+
+* Notification Forwarding
+* Repliable Notifications
+
+### System Battery
+
+UPower for laptop batteries and UPS devices.
+
+### URI Handlers
+
+GSConnect can serve as a handler to open several types of URIs. The behaviour is dependent on both the URI type and the target device.
+
+* `file:` URIs
+
+  Local `file://` URIs are accepted as an indication the file is to be shared and present a dialog for choosing a target device.
+* `sms:` URIs
+
+   `sms:` URIs are accepted in the form `sms:555-555-5555`, optionally with a message body in the form `sms:555-555-5555?body=A message`.
+* `tel:` URIs
+
+  `tel:` URIs are accepted in the form `tel:555-555-5555` as an indication that a call will be placed on the device. KDE Connect Android will open the default dialer and fill the phone number entry, but will not dial.
+
+## Extensions
 
 ### Files Extension (Nautilus)
     
