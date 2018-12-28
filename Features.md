@@ -36,9 +36,9 @@ Allows you to sync the desktop and remote device clipboard content (**text** onl
 
 ### Contacts
 
-Supporting devices (currently only KDE Connect Android) can provide contacts in [VCard 2.1 format](https://tools.ietf.org/html/rfc6350), which are cached by GSConnect in JSON format in the file `$XDG_CACHE_HOME/gsconnect/<device-id>/contacts.json`. Phone numbers are used by GSConnect exactly as reported by the device.
+Supporting devices (currently only KDE Connect Android) can provide contacts in [VCard 2.1 format](https://tools.ietf.org/html/rfc6350), which are cached by GSConnect in JSON format in the file `$XDG_CACHE_HOME/gsconnect/<device-id>/contacts.json`.
 
-Contacts are used by the [Telephony](#telephony) plugin when receiving calls and the [SMS](#sms) plugin when using the messaging app.
+Contacts are used by the [Telephony](#telephony) plugin when receiving calls and the [SMS](#sms) plugin when using the messaging app. Phone numbers are used exactly as reported by the device, which may not be in a locale appropriate format (See [#342](../issues/342) and [#380](../issues/380)).
 
 ![Messaging - Contacts List][messaging-contacts]
 
@@ -94,11 +94,27 @@ If you have Nautilus Integration enabled, you may also send files (but not direc
 
 ### SMS
 
-Allows you to send and receive SMS messages using the Messaging window. This will only work for Android apps which use the standard database for storing messages. Both Signal and Samsung Messages are known *not* to work with this plugin.
+If the [SMS](#sms) plugin is enabled you will be to send and receive SMS messages from supporting devices using the Messaging window.
+
+![Messaging - Conversation][messaging-conversation]
+
+The Messaging window may use contacts from either the [Contacts](#contacts) plugin or [Desktop Contacts](#desktop-contacts) for avatars, names and phone numbers:
 
 ![Messaging - Contacts List][messaging-contacts]
 
-![Messaging - Conversation][messaging-conversation]
+For users with [devices that still don't support SMS history](../issues/320), there is an experimental legacy-mode available:
+
+![Messaging - Contacts (Legacy)][messaging-legacy-contacts] ![Messaging - Conversation (Legacy)][messaging-legacy-conversation]
+
+Currently, you must enable the legacy interface manually for each device:
+  
+```
+# List device id's
+dconf read /org/gnome/shell/extensions/gsconnect/devices
+
+# Enable legacy mode
+dconf write /org/gnome/shell/extensions/gsconnect/device/<device-id>/plugin/sms/legacy true
+```
 
 ### Telephony
 
@@ -169,6 +185,8 @@ The WebExtension allows you to either open links directly in your device's brows
 
 [messaging-contacts]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/messaging-contacts.png
 [messaging-conversation]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/messaging-conversation.png
+[messaging-legacy-contacts]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/messaging-legacy-contacts.png
+[messaging-legacy-conversation]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/messaging-legacy-conversation.png
 
 [files-integration]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/nautilus-integration.png
 
