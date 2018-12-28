@@ -1,14 +1,38 @@
-## Contents
+This page contains an extensive list of features available in GSConnect. However, this content and screenshots are not guaranteed to be up to date, not all features are available for all devices or desktop sessions and some features are dependant on the remote device supporting them.
+
+### Contents
 
 * **[Device Features](#device-features)**
+  * [Battery](#battery)
+  * [Clipboard](#clipboard)
+  * [Contacts](#contacts)
+  * [Find My Phone](#findy-my-phone)
+  * [Mousepad](#mousepad)
+  * [MPRIS](#mpris)
+  * [Notification](#notification)
+  * [Ping](#ping)
+  * [Run Commands](#run-commands)
+  * [SFTP](#sftp)
+  * [Share](#share)
+  * [SMS](#sms)
+  * [Telephony](#telephony)
 * **[Desktop Integration](#desktop-integration)**
+  * [Desktop Contacts](#desktop-contacts)
+  * [System Battery](#system-battery)
+  * [URI Handlers](#uri-handlers)
 * **[Extensions](#extensions)**
+  * [Files Extension (Nautilus)](#files-extension-nautilus)
+  * [WebExtension (Chrome & Firefox)](#webextension-chrome---firefox)
 
 ## Device Features
 
 ### Battery
 
 Allows you to monitor the battery level and charging state of a remote device, as well as report local power statistics. A low battery notification will be shown if the device requests it, which may have a button allowing you to ring the device.
+
+### Clipboard
+
+Allows you to sync the desktop and remote device clipboard content (**text** only). You can choose the direction of automatic sync and assign keyboard shortcuts to "push" and "pull" the current clipboard content.
 
 ### Contacts
 
@@ -19,10 +43,6 @@ Contacts are used by the [Telephony](#telephony) plugin when receiving calls and
 ![Messaging - Contacts List][messaging-contacts]
 
 If a device has the [Contacts](#contacts) plugin enabled it will take precedence over [Desktop Contacts](#desktop-contacts). Therefore this plugin should be disabled if you wish to use contacts from GNOME Online Accounts or Evolution.
-
-### Clipboard
-
-Allows you to sync the desktop and remote device clipboard content (**text** only). You can choose the direction of automatic sync and assign keyboard shortcuts to "push" and "pull" the current clipboard content.
 
 ### Find My Phone
 
@@ -59,6 +79,8 @@ Allows you define local commands that can be executed by remote devices and exec
 Supporting devices (currently only KDE Connect Android) can expose their file systems for access over SFTP. As of v19 GSConnect supports mounting file systems with either `sshfs` or GVFS (experimental). `sshfs` will first be checked and if not available GSConnect will fall back to using GVFS.
 
 GSConnect will attempt to mount remote file systems automatically if the [SFTP](#sftp) plugin is enabled and the remote device supports it. It can be mounted using the menu action otherwise.
+
+![Device - User Menu][shell-user-menu-device]
 
 There are a number of known issues with SFTP/SSHFS on Android; See the [bugs posted on the KDE Connect bug tracker](https://bugs.kde.org/buglist.cgi?quicksearch=kdeconnect%20sftp) before opening an issue.
 
@@ -110,7 +132,7 @@ GSConnect can serve as a handler to open several types of URIs. The behaviour is
 
 * `file:` URIs
 
-  Local `file://` URIs are accepted as an indication the file is to be shared and present a dialog for choosing a target device.
+  `file://` URIs for local files are accepted as an indication the file is to be shared and present a dialog for choosing a target device.
 * `sms:` URIs
 
    `sms:` URIs are accepted in the form `sms:555-555-5555`, optionally with a message body in the form `sms:555-555-5555?body=A message`.
@@ -142,6 +164,8 @@ The WebExtension allows you to either open links directly in your device's brows
 [settings-device-telephony]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/settings-device-telephony.png
 [settings-device-keyboard-shortcuts]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/settings-device-keyboard-shortcuts.png
 [settings-device-advanced]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/settings-device-advanced.png
+
+[shell-user-menu-device]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/shell-user-menu-device.png
 
 [messaging-contacts]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/messaging-contacts.png
 [messaging-conversation]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/messaging-conversation.png
