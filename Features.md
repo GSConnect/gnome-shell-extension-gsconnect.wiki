@@ -64,6 +64,20 @@ Allows you to sync notifications between two devices, with options for what noti
 
 ![Notifications Settings][settings-device-notifications]
 
+Supporting devices may send notifications that allow replying, such as WhatsApp or SMS apps. The notifications will have a *Reply* button:
+
+![Notification - Repliable][notification-repliable]
+
+Clicking on the *Reply* button will allow you to type a response directly in the notification:
+
+![Notification - Quick Reply][notification-repliable-quickreply]
+
+Clicking on the body of the notification will open a simple dialog you can use to type a response:
+
+![Notification - Dialog][notification-repliable-dialog]
+
+Since kdeconnect-android-1.10.1 some users have reported repliable notifications are currently not working (See [#410](../issues/410)).
+
 ### Ping
 
 Allows you to send and receive pings to/from remote devices, with an optional message. Currently there is no user interface for sending pings.
@@ -90,7 +104,7 @@ The Share Plugin allows you send and receive files or links. Received files will
 
 ![Share Dialog](https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/share-window.png)
 
-If you have Nautilus Integration enabled, you may also send files (but not directories) from the file browser context menu.
+If you have support for the [Files Extension (Nautilus)](#files-extension-nautilis), you may also send files (but not directories) from the file browser context menu.
 
 ### SMS
 
@@ -164,6 +178,8 @@ If supported, a list of devices that can receive files will be added to the File
 
 ![Files Integration][files-integration]
 
+In order for the extension to work, you must have [`nautilus-python`](Installation#files-integration) installed.
+
 ### WebExtension (Chrome & Firefox)
 
 The WebExtension allows you to either open links directly in your device's browser or share with a contact by SMS.
@@ -187,6 +203,10 @@ The WebExtension allows you to either open links directly in your device's brows
 [messaging-conversation]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/messaging-conversation.png
 [messaging-legacy-contacts]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/messaging-legacy-contacts.png
 [messaging-legacy-conversation]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/messaging-legacy-conversation.png
+
+[notification-repliable]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/notification-repliable.png
+[notification-repliable-dialog]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/notification-repliable-dialog.png
+[notification-repliable-quickreply]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/notification-repliable-quickreply.png
 
 [files-integration]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/nautilus-integration.png
 
