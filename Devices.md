@@ -2,13 +2,13 @@
 
 Each device has a menu with items for pairing, connecting and device actions if connected. The Sharing page contains the most commonly configured options, determining what information and actions the remote device can access.
 
-![Devices Page][preferences-device-menu]
+![Device Settings - Sharing][settings-device-sharing]
 
 ### Plugins
 
 All supported plugins are enabled by default and can be disabled in the **Advanced** page. Below is a brief overview of each plugin's purpose.
 
-![Devices Page][preferences-device-advanced]
+![Device Settings - Advanced][settings-device-advanced]
 
 #### Battery
 
@@ -77,6 +77,5 @@ The extension allows you to assign keyboard shortcuts to device actions.
 * A keyboard shortcut set in Gnome Control Center will override an extension shortcut **without warning**
 * Extension shortcuts are bound to the *global* Gnome Shell area and will override *local* window shortcuts **without warning**
 
-[preferences-device-advanced]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/preferences-device-advanced.png
-[preferences-device-menu]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/preferences-device-menu.png
-[preferences-device-sharing]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/preferences-device-sharing.png
+[settings-device-advanced]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/settings-device-advanced.png
+[settings-device-sharing]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/settings-device-sharing.png
