@@ -73,20 +73,6 @@ Please see the [Packaging](Packaging) page if you are interested in packaging GS
 
 As of **v13** GSConnect requires `gnome-shell >= 3.28`. Some *optional* features require additional software that must be installed by users.
 
-<h3 id="sshfs">Remote Filesystems</h3>
-
-[`sshfs`][sshfs] is ***REQUIRED*** to mount and access filesystems on your device. This is used by the [*SFTP*](Devices#sftp) plugin.
-
-This is ***NOT REQUIRED*** to send or receive files using the [*Share*](Devices#share) plugin.
-  
-  | Distribution  | Required Packages |
-  |---------------|-------------------|
-  | Arch          | `sshfs`           |
-  | Debian/Ubuntu | `sshfs`           |
-  | Fedora        | `fuse-sshfs`      |
-  | Gentoo        | `sshfs`           |
-  | openSUSE      | `sshfs`           |
-
 <h3 id="caribou">Extended Keyboard Support</h3>
 
 [Caribou][caribou] is ***REQUIRED*** for modifiers (<kbd>Alt</kbd>, <kbd>Ctrl</kbd>, <kbd>Super</kbd>, etc) and Unicode characters.
@@ -133,6 +119,20 @@ This is ***NOT REQUIRED*** for the [*Contacts*](Devices#contacts) plugin to sync
   | Fedora        | `folks`                                                |
   | Gentoo        | `folks`                                                |
   | openSUSE      | `typelib-1_0-FolksEds-0_6`                             |
+
+<h3 id="sshfs">Remote Filesystems</h3>
+
+[`sshfs`][sshfs] will be used to mount and access remote file systems if available.
+
+As of v19 this is ***NOT REQUIRED***, but may used by the [*SFTP*](Devices#sftp) plugin.
+  
+  | Distribution  | Required Packages |
+  |---------------|-------------------|
+  | Arch          | `sshfs`           |
+  | Debian/Ubuntu | `sshfs`           |
+  | Fedora        | `fuse-sshfs`      |
+  | Gentoo        | `sshfs`           |
+  | openSUSE      | `sshfs`           |
 
 ### Sound Effects
 
