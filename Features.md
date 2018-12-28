@@ -60,15 +60,15 @@ The Media Player Control plugin allows remote devices to control local MPRIS2 ca
 
 ### Notification
 
-Allows you to sync notifications between two devices, with options for what notifications to forward. Some Android apps allow you to "quick reply", such as Telegram and most SMS apps.
+Allows you to sync notifications between two devices, with options for what notifications to forward. Notification setting in GNOME Control Center will take precedence when deciding whether to forward notifications.
 
 ![Notifications Settings][settings-device-notifications]
 
-Supporting devices may send notifications that allow replying, such as WhatsApp or SMS apps. The notifications will have a *Reply* button:
+Supporting devices may send notifications that allow replying, such as Telegram and most SMS apps. These notifications will have a <kbd>Reply</kbd> button:
 
 ![Notification - Repliable][notification-repliable]
 
-Clicking on the *Reply* button will allow you to type a response directly in the notification:
+Clicking on the <kbd>Reply</kbd> button will allow you to type a response directly in the notification:
 
 ![Notification - Quick Reply][notification-repliable-quickreply]
 
