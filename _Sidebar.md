@@ -12,8 +12,8 @@
   * [Plugins](Devices#plugins)
   * [Files Integration](Preferences#files-integration)
   * [Web Browser Integration](Preferences#web-browser-integration)
+* **[Translating](Translating)**
 * **[Contributing](Contributing)**
   * [Design](Design)
   * [Packaging](Packaging)
   * [Theming](Theming)
-  * [Translating](Translating)
