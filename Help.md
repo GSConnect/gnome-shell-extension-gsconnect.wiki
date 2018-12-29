@@ -18,11 +18,11 @@
 
 1. **Install [KDE Connect][kdeconnect] Android from [Google Play][google-play] or [F-droid][f-droid]**
 
-   [<img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' height='80'/>][google-play][<img src="https://f-droid.org/badge/get-it-on.png" alt="Get it on F-Droid" height="80">][f-droid]
+   [<img src="images/other/google-play-store.png" height="80">][google-play][<img src="images/other/fdroid-store.png" height="80">][f-droid]
 
 2. **Open the Android App and GSConnect Preferences**
 
-    ![GSConnect & KDE Connect Android][gsconnect-android]
+   ![GSConnect & KDE Connect Android][gsconnect-android]
 
 3. **Click <kbd>Refresh</kbd> in GSConnect preferences or the Android app**
 
@@ -30,7 +30,7 @@
 
 4. **Connect to GSConnect by IP**
 
-   <img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/add-devices-by-ip.png" width="640">
+   <img src="images/kdeconnect-android/add-devices-by-ip.png" width="640">
 
 5. **Connect to Android by IP**
 
@@ -156,12 +156,12 @@ If you installed GSConnect from https://extensions.gnome.org or Zip file, please
 If you installed GSConnect from a distribution package, please file a bug with the package maintainer and reference the [Packaging](Packaging) page.
 
 
-[add-devices-by-ip]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/add-devices-by-ip.png
-[settings-connect-to]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/settings-connect-to.png
-[settings-refresh]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/settings-refresh.png
-[settings]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/settings.png
-[gsconnect-android]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/gsconnect-android.png
-[settings-log]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/settings-generate-support-log.png
+[add-devices-by-ip]: images/kdeconnect-android/add-devices-by-ip.png
+[settings-connect-to]: images/gsconnect/settings-connect-to.png
+[settings-refresh]: images/gsconnect/settings-refresh.png
+[settings]: images/gsconnect/settings.png
+[gsconnect-android]: images/gsconnect/gsconnect-android.png
+[settings-log]: images/gsconnect/settings-generate-support-log.png
 
 [wayland-atspi]: https://wiki.gnome.org/Accessibility/Wayland
 

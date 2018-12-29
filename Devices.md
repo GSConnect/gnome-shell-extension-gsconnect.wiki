@@ -58,7 +58,7 @@ There are a number of known issues with SFTP/SSHFS on Android; See the [bugs pos
 
 The Share Plugin allows you send and receive files or links. Received files will be saved in Downloads.
 
-![Share Dialog](https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/share-window.png)
+![Share Dialog][share-chooser-dialog]
 
 If you have Nautilus Integration enabled, you may also send files (but not directories) from the file browser context menu.
 
@@ -77,5 +77,7 @@ The extension allows you to assign keyboard shortcuts to device actions.
 * A keyboard shortcut set in Gnome Control Center will override an extension shortcut **without warning**
 * Extension shortcuts are bound to the *global* Gnome Shell area and will override *local* window shortcuts **without warning**
 
-[settings-device-advanced]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/settings-device-advanced.png
-[settings-device-sharing]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/settings-device-sharing.png
+[settings-device-advanced]: images/gsconnect/settings-device-advanced.png
+[settings-device-sharing]: images/gsconnect/settings-device-sharing.png
+
+[share-chooser-dialog]: images/gsconnect/share-chooser-dialog.png

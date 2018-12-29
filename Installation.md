@@ -19,7 +19,7 @@
 
 3. **Open the App and tap <kbd>**⊕ Pair new device**</kbd> in the sidebar**
 
-   <img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/main-sidebar.png" width="300" />
+   <img src="images/kdeconnect-android/main-sidebar.png" width="300" />
 
 4. **Swipe down to refresh and you should see your device**
 
@@ -27,7 +27,7 @@
    
 5. **Tap on <kbd>**GSConnect**</kbd> and then tap <kbd>**REQUEST PAIRING**</kbd>**
 
-   <img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/kdeconnect-android/device-request-pairing.png" width="300" />
+   <img src="images/kdeconnect-android/device-request-pairing.png" width="300" />
    
 6. **Click <kbd>**Accept**</kbd> in the notification**
 
@@ -150,9 +150,9 @@ This is ***NOT REQUIRED***, but may be used by the [*Find My Phone*](Devices#fin
 
 
 [ego-install]: https://extensions.gnome.org/extension/1319/gsconnect/
-[ego]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/ego.png
-[gsconnect-android]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/gsconnect-android.png
-[pair-notification]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/extra/gsconnect/pair-notification.png
+[ego]: images/gsconnect/ego.png
+[gsconnect-android]: images/gsconnect/gsconnect-android.png
+[pair-notification]: images/gsconnect/pair-notification.png
 
 [kdeconnect]: https://community.kde.org/KDEConnect
 [google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
