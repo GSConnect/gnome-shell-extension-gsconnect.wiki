@@ -4,12 +4,6 @@
 
 GSConnect uses a complete meson build that can produce a user Zip or system package.
 
-### PackageKit
-
-As of v13 GSConnect includes support for installing dependencies with PackageKit. [`service/ui/packagekit.js`][packagekit-js] contains a `PackageGroup` dictionary containing the possible package names for each distribution to meet a feature's dependencies. This makes it easy for your users to install dependencies, even when they get GSConnect from [extensions.gnome.org](https://extensions.gnome.org/).
-
-You may submit a [Pull Request](../pulls) to add package names for your distribution and there are tables in the [Installation](Installation#dependencies) page that you can add them to. Please don't add package names that are not required for a feature to function even if they seem closely related.
-
 ### Dependencies
 
 The only true dependency of GSConnect is `gnome-shell >= 3.28`, so packagers can decide what they consider required or optional dependencies. Each feature below lists the precise shared objects (`.so`), typelibs (`.typelib`) or binaries required, and briefly describes what plugin or functionality requires it.
@@ -35,6 +29,8 @@ The only true dependency of GSConnect is `gnome-shell >= 3.28`, so packagers can
   **REQUIRES:** `canberra-gtk-play`
   
   GSConnect plays sounds from the sound-theme-spec and most Gnome Shell users will have libcanberra and `canberra-gtk-play` installed as a dependency of the desktop. GSConnect can also use the GSound API if available, but this is optional.
+
+  If neither are available, GSConnect will attempt to fallback to using [`gdk_display_beep()`](https://developer.gnome.org/gdk3/stable/GdkDisplay.html#gdk-display-beep).
   
   The **Find My Phone** plugin loops a sound effect when receiving a location request.
 
@@ -42,7 +38,9 @@ The only true dependency of GSConnect is `gnome-shell >= 3.28`, so packagers can
 
   **REQUIRES:** `sshfs`
 
-  Due to limitations with Android remote file systems can not be mounted using GVfs, Nautilus or any other higher level interface (See [Issue #84](../issues/83)). The `sshfs` binary is used by KDE Connect and GSConnect in nearly identical ways.
+  By default, GSConnect will attempt to use `sshfs` to mount remote filesystems. The `sshfs` binary is used by KDE Connect and GSConnect in nearly identical ways.
+
+  As of v19, GSConnect also includes experimental support for mounting with GVFS, but this will only be attempted in the absence of `sshfs`.
   
   The **SFTP** plugin uses `sshfs` to access remote filesystems (currently Android only).
 
