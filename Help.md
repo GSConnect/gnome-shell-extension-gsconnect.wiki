@@ -1,13 +1,15 @@
 * [Connecting an Android Device](#connecting-an-android-device)
+* [Generate Support Log](#generate-support-log)
+* [Files and Settings](#file-and-settings)
+  * [Where are the files and settings?](#where-are-the-files-and-settings)
+  * [How can I reset the settings?](#how-can-i-reset-the-settings)
 * [Common Problems](#common-problems)
   * [Contacts Don't Sync](#contacts-dont-sync)
   * [SMS Messages Don't Sync](#sms-messages-dont-sync)
   * [Remote Input Doesn't Work](#remote-input-doesnt-work)
   * [Remote filesystems open in the wrong application](#file-and-directories-open-in-the-wrong-application)
-* [Generate Support Log](#generate-support-log)
-* [Files and Settings](#file-and-settings)
-  * [Where are the files and settings?](#where-are-the-files-and-settings)
-  * [How can I reset the settings?](#how-can-i-reset-the-settings)
+* [Uncommon Problems](#uncommon-problems)
+  * [Interference with Other Equipment](#interference-with-other-equipment)
 * [Detected Problems](#detected-problems)
   * [Network Error](#LanError)
   * [Proxy Error](#ProxyError)
@@ -41,33 +43,6 @@
    Open ports **1716-1764** for **TCP and UDP** and **allow broadcasts**.
 
 7. **Open a [New Issue][new-issue]**
-
-## Common Problems
-### Contacts Don't Sync
-
-Some phone models or apps seem to have trouble exporting contacts. Please see [Issue #277](../issues/277) for more information.
-
-There are two ways to sync your contacts, but neither are required. If you would like to sync your contacts from Gnome Online Accounts or Evolution, please see [Desktop Contacts](Installation#desktop-contacts) in the *Optional Dependencies* section. You should disable the [*Contacts*](Device#contacts) plugin for any devices that you want to fallback to desktop contacts.
-
-If either of these methods fail, GSConnect will try to gather contact information from incoming phone calls and messages.
-
-### SMS Messages Don't Sync
-
-Some phone models (especially Samsung) and SMS apps (especially Signal) either don't use the standard Android database, encrypt messages or use proprietary methods for storage and access. Please see [Issue #320](../issues/320) and KDE Connect [Bug #401677](https://bugs.kde.org/show_bug.cgi?id=401677) for more information.
-
-### Remote Input Doesn't Work
-
-Remote mouse and keyboard is only available for X11/Xorg sessions and will not function in Wayland (see [Wayland + Accessibility][wayland-atspi]). You must install [Caribou](Installation#caribou) to support Unicode characters and keyboard modifiers (<kbd>Alt</kbd>, <kbd>Shift</kbd>, etc).
-
-It has been reported that [*Remote Input*](Device#mousepad) will not work if GNOME Shell is not started by GDM. A common example is starting GNOME Shell using `startx`. In this case, your logs may contain messages such as `Keystring synthesis failure, string=a`.
-
-### Files and directories open in the wrong application
-
-Sometimes the wrong application is registered as the default handler for the `inode/directory` mime-type. You can set the correct handler by running the following command in a terminal as a regular user:
-
-    $ xdg-mime default org.gnome.Nautilus.desktop inode/directory
-
-`org.gnome.Nautilus.desktop` can be replaced with another file manager or application if desired.
 
 ## Generate Support Log
 
@@ -112,6 +87,42 @@ To completely remove GSConnect, all files and settings run following commands *i
     rm -rf ~/.cache/gsconnect
     rm -rf ~/.config/gsconnect
     dconf reset -f /org/gnome/shell/extensions/gsconnect/
+
+## Common Problems
+### Contacts Don't Sync
+
+Some phone models or apps seem to have trouble exporting contacts. Please see [Issue #277](../issues/277) for more information.
+
+There are two ways to sync your contacts, but neither are required. If you would like to sync your contacts from Gnome Online Accounts or Evolution, please see [Desktop Contacts](Installation#desktop-contacts) in the *Optional Dependencies* section. You should disable the [*Contacts*](Device#contacts) plugin for any devices that you want to fallback to desktop contacts.
+
+If either of these methods fail, GSConnect will try to gather contact information from incoming phone calls and messages.
+
+### SMS Messages Don't Sync
+
+Some phone models (especially Samsung) and SMS apps (especially Signal) either don't use the standard Android database, encrypt messages or use proprietary methods for storage and access. Please see [Issue #320](../issues/320) and KDE Connect [Bug #401677](https://bugs.kde.org/show_bug.cgi?id=401677) for more information.
+
+### Remote Input Doesn't Work
+
+Remote mouse and keyboard is only available for X11/Xorg sessions and will not function in Wayland (see [Wayland + Accessibility][wayland-atspi]). You must install [Caribou](Installation#caribou) to support Unicode characters and keyboard modifiers (<kbd>Alt</kbd>, <kbd>Shift</kbd>, etc).
+
+It has been reported that [*Remote Input*](Device#mousepad) will not work if GNOME Shell is not started by GDM. A common example is starting GNOME Shell using `startx`. In this case, your logs may contain messages such as `Keystring synthesis failure, string=a`.
+
+### Files and directories open in the wrong application
+
+Sometimes the wrong application is registered as the default handler for the `inode/directory` mime-type. You can set the correct handler by running the following command in a terminal as a regular user:
+
+    $ xdg-mime default org.gnome.Nautilus.desktop inode/directory
+
+`org.gnome.Nautilus.desktop` can be replaced with another file manager or application if desired.
+
+## Uncommon Problems
+### Interference with Other Equipment
+
+Some users have reported that KDE Connect broadcasts (UDP Port 1716) can interfere with some equipment. The cause is unknown, but seems to only affect very very network connected devices such as PLCs and WiFi repeaters.
+
+* [#392 Odd interference issue with other equipment](../issues/314)
+* [#389 Devices invisible. Cannot connect anymore, suddenly. (comment)](https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/389#issuecomment-447631588)
+* [KDE Connect Bug #399694](https://bugs.kde.org/show_bug.cgi?id=399694)
 
 ## Detected Problems
 
