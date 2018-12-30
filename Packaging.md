@@ -88,6 +88,8 @@ If you need additional build options to package GSConnect for your distribution,
 
 * **`-Dfusermount_path=fusermount`**
 * **`-Dopenssl_path=openssl`**
+* **`-Dsshadd_path=ssh-add`**
+* **`-Dsshkeygen_path=ssh-keygen`**
 * **`-Dsshfs_path=sshfs`**
 
    When building as a system package, each option will override the default behaviour of searching `PATH` when spawning an external process. In other words, the default is the executable name (eg. `sshfs`), but may be overriden with an absolute path to the executable (eg. `/usr/bin/sshfs`).
