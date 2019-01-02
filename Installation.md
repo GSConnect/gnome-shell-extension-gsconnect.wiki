@@ -60,8 +60,8 @@ You can build or install from git with [Meson](http://mesonbuild.com):
 
 ```sh
 git clone https://github.com/andyholmes/gnome-shell-extension-gsconnect.git
-meson gnome-shell-extension-gsconnect/ _build
-mkdir -p ~/.local/share/gnome-shell/extensions
+cd gnome-shell-extension-gsconnect/
+meson _build .
 ninja -C _build install-zip
 ```
 
