@@ -12,7 +12,7 @@
 
 ### Latest News
 
-* **2018-12-29 -** [**v20-rc1**](../releases/tag/v20-rc1) is now available for testing.
+* **2019-01-02 -** [**v20-rc1**](../releases/tag/v20-rc1) is now available for testing.
 
   This includes fixes for a number of problematic issues from v19 such as GVFS support causing problems with GNOME Keyring, *Messaging* not working in GNOME 3.28 (esp. Ubuntu 18.04), a new setting for *Legacy SMS Support* and repliable notifications. More details in [release notes](../releases/tag/v20-rc1).
 
