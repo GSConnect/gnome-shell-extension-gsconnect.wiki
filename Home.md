@@ -12,9 +12,15 @@
 
 ### Latest News
 
-* **2018-12-26 -** [**v19**](../releases/tag/v19) has been released and submitted for review on [extensions.gnome.org][ego].
+* **2018-12-29 -** [**v20-rc1**](../releases/tag/v20-rc1) is now available for testing.
 
-  Translations can now be submitted using [Crowdin (https://crwd.in/gsconnect)](https://crwd.in/gsconnect). Please request to have your language added in the [Translation Thread](../issues/1).
+  This includes fixes for a number of problematic issues from v19 such as GVFS support causing problems with GNOME Keyring, *Messaging* not working in GNOME 3.28 (esp. Ubuntu 18.04), a new setting for *Legacy SMS Support* and repliable notifications. More details in [release notes](../releases/tag/v20-rc1).
+
+* **2018-12-29 -** [**v19**](../releases/tag/v19) has been reviewed and is available on [extensions.gnome.org][ego].
+
+  ***Reminders:***
+
+  Translations can now be submitted using [Crowdin (https://crwd.in/gsconnect)](https://crwd.in/gsconnect). Please request to have your language added in the [Translation Thread](../issues/1) or on Crowdin.
 
   For users with [devices that still don't support SMS history](../issues/320), there is an experimental legacy-mode available that must be enabled manually:
   
@@ -25,12 +31,6 @@
   # Enable legacy mode
   dconf write /org/gnome/shell/extensions/gsconnect/device/<device-id>/plugin/sms/legacy true
   ```
-
-* **2018-11-26 -** [**v17**](../releases/tag/v17) has been reviewed and is available on [extensions.gnome.org][ego].
-
-  This release includes the new Messaging UI, fixes for several hard to track bugs and removes PackageKit support. See the release notes for more details.
-
-  *REMINDER:* Users have reported Signal and Samsung Messages can not support SMS history. More details in [#320](../issues/320).
 
 ### Getting Started
 
