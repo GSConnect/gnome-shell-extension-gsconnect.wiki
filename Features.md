@@ -102,7 +102,7 @@ There are a number of known issues with SFTP/SSHFS on Android; See the [bugs pos
 
 The Share Plugin allows you send and receive files or links. Received files will be saved in Downloads.
 
-![Share Dialog](https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/share-window.png)
+![Share Dialog](https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/share-window.png)
 
 If you have support for the [Files Extension (Nautilus)](#files-extension-nautilis), you may also send files (but not directories) from the file browser context menu.
 
@@ -190,26 +190,26 @@ The WebExtension allows you to either open links directly in your device's brows
 
 ![Web Browser Integration][webextension-screenshot]
 
-[settings-device-sharing]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/settings-device-sharing.png
-[settings-device-commands]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/settings-device-commands.png
-[settings-device-notifications]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/settings-device-notifications.png
-[settings-device-telephony]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/settings-device-telephony.png
-[settings-device-keyboard-shortcuts]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/settings-device-keyboard-shortcuts.png
-[settings-device-advanced]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/settings-device-advanced.png
+[settings-device-sharing]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-sharing.png
+[settings-device-commands]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-commands.png
+[settings-device-notifications]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-notifications.png
+[settings-device-telephony]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-telephony.png
+[settings-device-keyboard-shortcuts]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-keyboard-shortcuts.png
+[settings-device-advanced]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-advanced.png
 
-[shell-user-menu-device]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/shell-user-menu-device.png
+[shell-user-menu-device]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/shell-user-menu-device.png
 
-[messaging-contacts]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/messaging-contacts.png
-[messaging-conversation]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/messaging-conversation.png
-[messaging-legacy-contacts]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/messaging-legacy-contacts.png
-[messaging-legacy-conversation]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/messaging-legacy-conversation.png
+[messaging-contacts]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/messaging-contacts.png
+[messaging-conversation]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/messaging-conversation.png
+[messaging-legacy-contacts]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/messaging-legacy-contacts.png
+[messaging-legacy-conversation]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/messaging-legacy-conversation.png
 
-[notification-repliable]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/notification-repliable.png
-[notification-repliable-dialog]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/notification-repliable-dialog.png
-[notification-repliable-quickreply]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/gsconnect/notification-repliable-quickreply.png
+[notification-repliable]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/notification-repliable.png
+[notification-repliable-dialog]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/notification-repliable-dialog.png
+[notification-repliable-quickreply]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/notification-repliable-quickreply.png
 
-[files-integration]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/nautilus-integration.png
+[files-integration]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/nautilus-integration.png
 
 [chrome]: https://chrome.google.com/webstore/detail/gsconnect/jfnifeihccihocjbfcfhicmmgpjicaec
 [firefox]: https://addons.mozilla.org/en-US/firefox/addon/gsconnect/
-[webextension-screenshot]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/extra/webextension-screenshot.png
+[webextension-screenshot]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/webextension-screenshot.png
