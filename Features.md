@@ -102,7 +102,7 @@ There are a number of known issues with SFTP/SSHFS on Android; See the [bugs pos
 
 The Share Plugin allows you send and receive files or links. Received files will be saved in Downloads.
 
-![Share Dialog](https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/share-window.png)
+![Share Dialog][share-chooser-dialog]
 
 If you have support for the [Files Extension (Nautilus)](#files-extension-nautilis), you may also send files (but not directories) from the file browser context menu.
 
@@ -207,6 +207,8 @@ The WebExtension allows you to either open links directly in your device's brows
 [notification-repliable]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/notification-repliable.png
 [notification-repliable-dialog]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/notification-repliable-dialog.png
 [notification-repliable-quickreply]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/notification-repliable-quickreply.png
+
+[share-chooser-dialog]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/share-chooser-dialog.png
 
 [files-integration]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/nautilus-integration.png
 
