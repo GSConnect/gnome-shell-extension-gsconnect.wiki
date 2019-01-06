@@ -101,6 +101,18 @@ If either of these methods fail, GSConnect will try to gather contact informatio
 
 Some phone models (especially Samsung) and SMS apps (especially Signal) either don't use the standard Android database, encrypt messages or use proprietary methods for storage and access. Please see [Issue #320](../issues/320) and KDE Connect [Bug #401677](https://bugs.kde.org/show_bug.cgi?id=401677) for more information.
 
+**Phones Reported**
+
+* Samsung S8
+* Motorola G6
+* Nokia 7 Plus
+* Huawei P10 Lite
+
+**Apps Reported**
+
+* Samsung Messages
+* Signal
+
 ### Remote Input Doesn't Work
 
 Remote mouse and keyboard is only available for X11/Xorg sessions and will not function in Wayland (see [Wayland + Accessibility][wayland-atspi]). You must install [Caribou](Installation#caribou) to support Unicode characters and keyboard modifiers (<kbd>Alt</kbd>, <kbd>Shift</kbd>, etc).
