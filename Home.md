@@ -24,7 +24,7 @@
   * Better repliable notifications
   * Many Contacts fixes and optimizations
 
-  More details in [release notes](../releases/tag/v20-rc1).
+  More details in [release notes](../releases).
 
 * **2018-12-29 -** [**v19**](../releases/tag/v19) has been reviewed and is available on [extensions.gnome.org][ego].
 
