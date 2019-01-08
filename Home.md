@@ -12,9 +12,19 @@
 
 ### Latest News
 
-* **2019-01-02 -** [**v20-rc1**](../releases/tag/v20-rc1) is now available for testing.
+* **2019-01-07 -** [**v20-rc4**](../releases/tag/v20-rc4) is now available for testing.
 
-  This includes fixes for a number of problematic issues from v19 such as GVFS support causing problems with GNOME Keyring, *Messaging* not working in GNOME 3.28 (esp. Ubuntu 18.04), a new setting for *Legacy SMS Support* and repliable notifications. More details in [release notes](../releases/tag/v20-rc1).
+  This includes fixes for a number of problematic issues from v19 such as...
+
+  * GVFS support causing problems with GNOME Keyring
+  * *Messaging* not working in GNOME 3.28 (esp. Ubuntu 18.04)
+  * Fixed presentation remote
+  * New setting for *Legacy SMS Support*
+  * Advanced settings for clearing cached plugin data
+  * Better repliable notifications
+  * Many Contacts fixes and optimizations
+
+  More details in [release notes](../releases/tag/v20-rc1).
 
 * **2018-12-29 -** [**v19**](../releases/tag/v19) has been reviewed and is available on [extensions.gnome.org][ego].
 
