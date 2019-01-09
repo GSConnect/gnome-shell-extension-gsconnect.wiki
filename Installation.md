@@ -158,7 +158,7 @@ This is ***NOT REQUIRED***, but may be used by the [*Find My Phone*](Devices#fin
 [google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
 [f-droid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
 
-[pair-new-device]: ../extra/kdeconnect-android/pair-new-device.png
+[pair-new-device]: images/kdeconnect-android/pair-new-device.png
 
 [latest-release]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases/latest
 
