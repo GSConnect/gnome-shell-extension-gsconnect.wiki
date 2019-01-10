@@ -12,35 +12,13 @@
 
 ### Latest News
 
-* **2019-01-07 -** [**v20-rc4**](../releases/tag/v20-rc4) is now available for testing.
+* **2019-01-09 -** [**v20**](../releases/tag/v20) has been released and submitted for review on extensions.gnome.org
 
-  This includes fixes for a number of problematic issues from v19 such as...
+  This includes many improvments and fixes for issues from v19 such as *Messaging* in Ubuntu 18.04, Contacts sync, Presentation Remote, *Legacy SMS Support*, Repliable Notifications and more. More details in the [release notes](../releases).
 
-  * GVFS support causing problems with GNOME Keyring
-  * *Messaging* not working in GNOME 3.28 (esp. Ubuntu 18.04)
-  * Fixed presentation remote
-  * New setting for *Legacy SMS Support*
-  * Advanced settings for clearing cached plugin data
-  * Better repliable notifications
-  * Many Contacts fixes and optimizations
-
-  More details in [release notes](../releases).
-
-* **2018-12-29 -** [**v19**](../releases/tag/v19) has been reviewed and is available on [extensions.gnome.org][ego].
-
-  ***Reminders:***
+  ***Reminder:***
 
   Translations can now be submitted using [Crowdin (https://crwd.in/gsconnect)](https://crwd.in/gsconnect). Please request to have your language added in the [Translation Thread](../issues/1) or on Crowdin.
-
-  For users with [devices that still don't support SMS history](../issues/320), there is an experimental legacy-mode available that must be enabled manually:
-  
-  ```
-  # List device id's
-  dconf read /org/gnome/shell/extensions/gsconnect/devices
-
-  # Enable legacy mode
-  dconf write /org/gnome/shell/extensions/gsconnect/device/<device-id>/plugin/sms/legacy true
-  ```
 
 ### Getting Started
 
