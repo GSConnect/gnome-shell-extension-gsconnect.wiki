@@ -37,7 +37,10 @@ Please see the **[Help][help]** page before opening a [New Issue][issue]. There 
 * **Matrix:** https://matrix.to/#/#gsconnect:matrix.org
 * **IRC:** <a href="irc://irc.gimp.org/#gsconnect">irc://irc.gimp.org/#gsconnect</a>
 
-**[KDE Connect][kdeconnect]** has a project on [Phabricator](https://phabricator.kde.org/project/view/159/) where you can report bugs and get involved as a contributor.
+**[KDE Connect][kdeconnect]** has GitLab repositories where you can report bugs and get involved as a contributor:
+
+* **[Android App](https://invent.kde.org/kde/kdeconnect-android)**
+* **[Multi-platform app](https://invent.kde.org/kde/kdeconnect-kde)**
 
 
 [screenshot]: images/screenshot.png
