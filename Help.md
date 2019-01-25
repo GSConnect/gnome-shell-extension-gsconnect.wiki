@@ -7,7 +7,7 @@
   * [Contacts Don't Sync](#contacts-dont-sync)
   * [SMS Messages Don't Sync](#sms-messages-dont-sync)
   * [Remote Input Doesn't Work](#remote-input-doesnt-work)
-  * [Remote filesystems open in the wrong application](#file-and-directories-open-in-the-wrong-application)
+  * [Remote filesystems open in the wrong application](#files-and-directories-open-in-the-wrong-application)
 * [Uncommon Problems](#uncommon-problems)
   * [Interference with Other Equipment](#interference-with-other-equipment)
 * [Detected Problems](#detected-problems)
