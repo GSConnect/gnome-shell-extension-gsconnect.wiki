@@ -12,6 +12,10 @@
 
 ### Latest News
 
+* **2019-02-18 -** [**v21-rc1**](../releases/tag/v21-rc1) been released for testing purposes.
+
+  This includes several changes affecting Wayland, remote keyboard input, remote filesystems, LAN connections and more. More details in the [release notes](../releases).
+
 * **2019-01-09 -** [**v20**](../releases/tag/v20) has been released and submitted for review on extensions.gnome.org
 
   This includes many improvments and fixes for issues from v19 such as *Messaging* in Ubuntu 18.04, Contacts sync, Presentation Remote, *Legacy SMS Support*, Repliable Notifications and more. More details in the [release notes](../releases).
