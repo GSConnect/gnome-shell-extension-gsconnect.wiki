@@ -12,9 +12,13 @@
 
 ### Latest News
 
-* **2019-02-18 -** [**v21-rc1**](../releases/tag/v21-rc1) been released for testing purposes.
+* **2019-03-14 -** [**v21-rc2**](../releases/tag/v21-rc2) been released for testing purposes.
 
-  This includes several changes affecting Wayland, remote keyboard input, remote filesystems, LAN connections and more. More details in the [release notes](../releases).
+  Changes since v20 include the new *Photo* plugin, memory and CPU usage fixes, several changes affecting Wayland (including the removal of Clipboard support), remote keyboard input, remote filesystems, LAN connections and more. More details in the [release notes](../releases).
+
+  ***Please Note:***
+
+  Support for GNOME 3.32 is largely untested and not considered officially supported yet. Please be patient and report any bugs while we work towards v21.
 
 * **2019-01-09 -** [**v20**](../releases/tag/v20) has been released and submitted for review on extensions.gnome.org
 
