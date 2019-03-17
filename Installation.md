@@ -46,7 +46,7 @@ If you are having trouble connecting a device, please see the **[Help](Help)** p
    ```sh
    mkdir -p ~/.local/share/gnome-shell/extensions
    rm -rf ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io
-   unzip -o gsconnect.andyholmes.github.io.zip -d ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io
+   unzip -o gsconnect@andyholmes.github.io.zip -d ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io
    ```
 
 3. **Restart Gnome Shell**
@@ -73,22 +73,6 @@ Please see the [Packaging](Packaging) page if you are interested in packaging GS
 
 As of **v13** GSConnect requires `gnome-shell >= 3.28`. Some *optional* features require additional software that must be installed by users.
 
-<h3 id="caribou">Extended Keyboard Support</h3>
-
-[Caribou][caribou] is ***REQUIRED*** for modifiers (<kbd>Alt</kbd>, <kbd>Ctrl</kbd>, <kbd>Super</kbd>, etc) and Unicode characters.
-
-This is used by the [*Mousepad*](Devices#mousepad) plugin when simulating keyboard events locally and sending them to remote devices.
-
-This is ***NOT REQUIRED*** for standard ASCII characters or keyboard buttons.
-
-  | Distribution  | Required Packages        |
-  |---------------|--------------------------|
-  | Arch          | `caribou`                |
-  | Debian/Ubuntu | `gir1.2-caribou-1.0`     |
-  | Fedora        | `caribou`                |
-  | Gentoo        | `caribou`                |
-  | openSUSE      | `typelib-1_0-Caribou-1_0`|
-
 <h3 id="nautilus">Files Integration</a>
 
 [Nautilus Extensions][nautilus] is ***REQUIRED*** to share files from Nautilus.
@@ -108,8 +92,6 @@ This is ***NOT REQUIRED*** to share files or browse remote filesystems.
 
 [Folks][folks] is ***REQUIRED*** to access contacts in GNOME Online Accounts, Evolution or local address book.
 
-This may be used by the [*SMS*](Devices#sms), [*Telephony*](Devices#telephony) and [*Notifications*](Devices#notifications) plugins.
-
 This is ***NOT REQUIRED*** for the [*Contacts*](Devices#contacts) plugin to sync contacts from Android.
   
   | Distribution  | Required Packages                                      |
@@ -119,20 +101,6 @@ This is ***NOT REQUIRED*** for the [*Contacts*](Devices#contacts) plugin to sync
   | Fedora        | `folks`                                                |
   | Gentoo        | `folks`                                                |
   | openSUSE      | `typelib-1_0-FolksEds-0_6`                             |
-
-<h3 id="sshfs">Remote Filesystems</h3>
-
-[`sshfs`][sshfs] will be used to mount and access remote file systems if available.
-
-As of v19 this is ***NOT REQUIRED***, but may used by the [*SFTP*](Devices#sftp) plugin.
-  
-  | Distribution  | Required Packages |
-  |---------------|-------------------|
-  | Arch          | `sshfs`           |
-  | Debian/Ubuntu | `sshfs`           |
-  | Fedora        | `fuse-sshfs`      |
-  | Gentoo        | `sshfs`           |
-  | openSUSE      | `sshfs`           |
 
 ### Sound Effects
 
@@ -148,6 +116,15 @@ This is ***NOT REQUIRED***, but may be used by the [*Find My Phone*](Devices#fin
   | Gentoo        | `libcanberra`            | `gsound`                     |
   | openSUSE      | `canberra-gtk-play`      | `typelib-1_0-GSound`         |
 
+### Old Dependencies
+
+* [Caribou](https://wiki.gnome.org/Projects/Caribou)
+
+  As of **v21** Caribou is not required for modifiers (<kbd>Alt</kbd>, <kbd>Ctrl</kbd>, <kbd>Super</kbd>, etc) or Unicode characters.
+
+* [`sshfs`](https://github.com/libfuse/sshfs)
+
+  As of **v21** `sshfs` has been replaced by Gvfs for remote filesystem support.
 
 [ego-install]: https://extensions.gnome.org/extension/1319/gsconnect/
 [ego]: images/gsconnect/ego.png
