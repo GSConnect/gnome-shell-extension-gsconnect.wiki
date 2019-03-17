@@ -12,21 +12,17 @@
 
 ### Latest News
 
-* **2019-03-14 -** [**v21-rc2**](../releases/tag/v21-rc2) been released for testing purposes.
+* **2019-03-14 -** [**v21**](../releases/tag/v21) has been released and submitted for review on extensions.gnome.org
 
   Changes since v20 include the new *Photo* plugin, memory and CPU usage fixes, several changes affecting Wayland (including the removal of Clipboard support), remote keyboard input, remote filesystems, LAN connections and more. More details in the [release notes](../releases).
 
-  ***Please Note:***
-
-  Support for GNOME 3.32 is largely untested and not considered officially supported yet. Please be patient and report any bugs while we work towards v21.
-
 * **2019-01-09 -** [**v20**](../releases/tag/v20) has been released and submitted for review on extensions.gnome.org
 
-  This includes many improvments and fixes for issues from v19 such as *Messaging* in Ubuntu 18.04, Contacts sync, Presentation Remote, *Legacy SMS Support*, Repliable Notifications and more. More details in the [release notes](../releases).
+  This includes many improvements and fixes for issues from v19 such as *Messaging* in Ubuntu 18.04, Contacts sync, Presentation Remote, *Legacy SMS Support*, Repliable Notifications and more. More details in the [release notes](../releases).
 
-  ***Reminder:***
+***Reminder:***
 
-  Translations can now be submitted using [Crowdin (https://crwd.in/gsconnect)](https://crwd.in/gsconnect). Please request to have your language added in the [Translation Thread](../issues/1) or on Crowdin.
+Translations can now be submitted using [Crowdin (https://crwd.in/gsconnect)](https://crwd.in/gsconnect). Please request to have your language added in the [Translation Thread](../issues/1) or on Crowdin.
 
 ### Getting Started
 
