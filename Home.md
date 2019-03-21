@@ -12,17 +12,11 @@
 
 ### Latest News
 
-* **2019-03-14 -** [**v21**](../releases/tag/v21) has been released and submitted for review on extensions.gnome.org
+* **2019-03-20 -** [**v21**](../releases/tag/v21) has been reviewed and is available on [extensions.gnome.org][ego]
 
   Changes since v20 include the new *Photo* plugin, memory and CPU usage fixes, several changes affecting Wayland (including the removal of Clipboard support), remote keyboard input, remote filesystems, LAN connections and more. More details in the [release notes](../releases).
 
-* **2019-01-09 -** [**v20**](../releases/tag/v20) has been released and submitted for review on extensions.gnome.org
-
-  This includes many improvements and fixes for issues from v19 such as *Messaging* in Ubuntu 18.04, Contacts sync, Presentation Remote, *Legacy SMS Support*, Repliable Notifications and more. More details in the [release notes](../releases).
-
-***Reminder:***
-
-Translations can now be submitted using [Crowdin (https://crwd.in/gsconnect)](https://crwd.in/gsconnect). Please request to have your language added in the [Translation Thread](../issues/1) or on Crowdin.
+  **Note:** Since kdeconnect-android 1.12 a new SAF backend is used for SFTP which has broken Gvfs support in GSConnect. This is currently being investigated in issue [#491](../issues/491).
 
 ### Getting Started
 
