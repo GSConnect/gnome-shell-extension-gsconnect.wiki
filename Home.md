@@ -12,11 +12,13 @@
 
 ### Latest News
 
+* **2019-04-12 -** [**v22-rc1**](../releases/tag/v22-rc1) has been release for testing
+
+  Changes since v21 include error messages for SFTP and Android notification actions. More details in the [release notes](../releases).
+
 * **2019-03-20 -** [**v21**](../releases/tag/v21) has been reviewed and is available on [extensions.gnome.org][ego]
 
   Changes since v20 include the new *Photo* plugin, memory and CPU usage fixes, several changes affecting Wayland (including the removal of Clipboard support), remote keyboard input, remote filesystems, LAN connections and more. More details in the [release notes](../releases).
-
-  **Note:** Since kdeconnect-android 1.12 a new SAF backend is used for SFTP which has broken Gvfs support in GSConnect. This is currently being investigated in issue [#491](../issues/491).
 
 ### Getting Started
 
