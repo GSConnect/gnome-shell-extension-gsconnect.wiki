@@ -50,9 +50,15 @@ When a problem requires detailed information to debug, you may use the built-in 
 
 ![Generate Support Log][settings-log]
 
-Once the dialog opens, you should take any steps necessary to reproduce the problem. You may leave the dialog open as long as necessary to gather the required information.
+1. **Select *Generate Support Log* in the menu**
 
-When you click **Review Log** the contents will be opened in the default text editor. Before you submit this log you should remove or censor any information you consider private.
+   A dialog will open and debug information will start being logged. Do not close the dialog yet.
+2. **Take any steps necessary to reproduce the problem**
+
+   Any errors or debug messages will be recorded during this period. You may leave the dialog open as long as necessary to reproduce the problem.
+3. **Select *Review Log* in the dialog**
+
+   The default text editor will now open, allowing you to review the log. You should remove or censor any information you consider private before submitting this log.
 
 ## File and Settings
 
