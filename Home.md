@@ -12,13 +12,13 @@
 
 ### Latest News
 
-* **2019-04-12 -** [**v22-rc1**](../releases/tag/v22-rc1) has been release for testing
+* **2019-06-16 -** [**v25-rc1**](../releases/tag/v25-rc1) has been release for testing
 
-  Changes since v21 include error messages for SFTP and Android notification actions. More details in the [release notes](../releases).
+  Changes since v24 include experimental support for controlling remote media players and clipboard support for Wayland. More details in the [release notes](../releases).
 
-* **2019-03-20 -** [**v21**](../releases/tag/v21) has been reviewed and is available on [extensions.gnome.org][ego]
+* **2019-05-16 -** [**v24**](../releases/tag/v24) has been reviewed and is available on [extensions.gnome.org][ego]
 
-  Changes since v20 include the new *Photo* plugin, memory and CPU usage fixes, several changes affecting Wayland (including the removal of Clipboard support), remote keyboard input, remote filesystems, LAN connections and more. More details in the [release notes](../releases).
+  Changes since include some fixes for SMS numbers and notification actions. More details in the [release notes](../releases).
 
 ### Getting Started
 
