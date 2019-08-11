@@ -210,8 +210,8 @@ The WebExtension allows you to either open links directly in your device's brows
 
 [share-chooser-dialog]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/share-chooser-dialog.png
 
-[files-integration]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/nautilus-integration.png
+[files-integration]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/extensions/nautilus-screenshot.png
 
 [chrome]: https://chrome.google.com/webstore/detail/gsconnect/jfnifeihccihocjbfcfhicmmgpjicaec
 [firefox]: https://addons.mozilla.org/en-US/firefox/addon/gsconnect/
-[webextension-screenshot]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/webextension-screenshot.png
+[webextension-screenshot]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/extensions/webextension-screenshot.png
