@@ -12,9 +12,16 @@
 
 ### Latest News
 
-* **2019-06-16 -** [**v25-rc1**](../releases/tag/v25-rc1) has been release for testing
+* **2019-08-11 -** [**v25-rc3**](../releases/tag/v25-rc3) has been release for testing
 
-  Changes since v24 include experimental support for controlling remote media players and clipboard support for Wayland. More details in the [release notes](../releases).
+  Changes since v24 include:
+  * Support for controlling remote media players (experimental)
+  * Clipboard support for Wayland (experimental)
+  * CLI scripting interface (experimental)
+  * MMS group messaging (experimental, requires Android nightly)
+  * Add support for Brave Web Browser and Nemo File Browser
+
+  More details in the [release notes](../releases)
 
 * **2019-05-16 -** [**v24**](../releases/tag/v24) has been reviewed and is available on [extensions.gnome.org][ego]
 
