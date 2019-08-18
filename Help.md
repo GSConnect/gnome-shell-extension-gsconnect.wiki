@@ -142,6 +142,19 @@ Some users have reported that KDE Connect broadcasts (UDP Port 1716) can interfe
 * [#389 Devices invisible. Cannot connect anymore, suddenly. (comment)](https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/389#issuecomment-447631588)
 * [KDE Connect Bug #399694](https://bugs.kde.org/show_bug.cgi?id=399694)
 
+### Firewall or `iptables` blocking port
+
+Some users have reported that even when port 1714 to 1764 are open on firewall, `iptables` still need to be configured to allow connection. If that is the case, execute following commands in terminal  
+```
+sudo iptables -I INPUT -i <your-interface> -p udp --dport 1714:1764 -m state --state NEW,ESTABLISHED -j ACCEPT
+sudo iptables -I INPUT -i <your-interface> -p tcp --dport 1714:1764 -m state --state NEW,ESTABLISHED -j ACCEPT
+sudo iptables -A OUTPUT -o <your-interface> -p tcp --sport 1714:1764 -m state --state NEW,ESTABLISHED -j ACCEPT
+sudo iptables -A OUTPUT -o <your-interface> -p udp --sport 1714:1764 -m state --state NEW,ESTABLISHED -j ACCEPT
+```
+Where `<your-interface>` is your interface name without brackets, It is first name on `nmcli` or can be found using `ifconfig -a` or with `inet addr` or your network settings in GUI. Note: `iptables` is not persistent by itself, use `iptables-save` and `iptables-restore` (or iptables-persistent on debian/ubuntu based os) to save your rules between reboots.
+ 
+Further information [regarding similar issues](https://community.kde.org/KDEConnect#I_have_two_devices_running_KDE_Connect_on_the_same_network.2C_but_they_can.27t_see_each_other) can be found on [KDEConnect comunity wiki](https://community.kde.org/KDEConnect#iptables)
+
 ## Detected Problems
 
 > **These problems are automatically detected. Do not edit this section.**
