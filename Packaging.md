@@ -34,24 +34,6 @@ The only true dependency of GSConnect is `gnome-shell >= 3.28`, so packagers can
   
   The **Find My Phone** plugin loops a sound effect when receiving a location request.
 
-* **Remote Filesystem (libfuse-sshfs)**
-
-  **REQUIRES:** `sshfs`
-
-  By default, GSConnect will attempt to use `sshfs` to mount remote filesystems. The `sshfs` binary is used by KDE Connect and GSConnect in nearly identical ways.
-
-  As of v19, GSConnect also includes experimental support for mounting with GVFS, but this will only be attempted in the absence of `sshfs`.
-  
-  The **SFTP** plugin uses `sshfs` to access remote filesystems (currently Android only).
-
-* **Extended Keyboard Support (Caribou)**
-
-  **REQUIRES:** `Caribou-1.0.typelib`, `libcaribou.so.0`
-
-  GSConnect uses the Caribou text-entry library to deliver Unicode characters and extended keyboard input (e.g. modifier keys) to the user's desktop. While GSConnect will fall back to direct AT-SPI calls if Caribou is not available, keyboard input support will be far more limited (printable ASCII characters plus some additional keyboard keys).
-
-  The **Mousepad** plugin receives remote pointer movements and keyboard input from the Android devices's Remote Input feature, which are then delivered with Caribou (if available).
-
 ### Notes on `meson` Options
 
 If you need additional build options to package GSConnect for your distribution, consider opening a [New Issue](../issues/new) describing your requirements before maintaining a downstream patch. If the required changes don't break compatibility for another packager, they will probably be approved.
@@ -84,11 +66,9 @@ If you need additional build options to package GSConnect for your distribution,
   
   When installed as a user extension the service file is installed to `XDG_DATA_HOME/dbus-1/services/` by the Shell extension when it is loaded (not enabled/disabled). When building as a system package the default is to check `pkg-config`, then fallback back to `PREFIX/DATADIR/dbus-1/services`.
 
-* **`-Dfusermount_path=fusermount`**
 * **`-Dopenssl_path=openssl`**
 * **`-Dsshadd_path=ssh-add`**
 * **`-Dsshkeygen_path=ssh-keygen`**
-* **`-Dsshfs_path=sshfs`**
 
    When building as a system package, each option will override the default behaviour of searching `PATH` when spawning an external process. In other words, the default is the executable name (eg. `sshfs`), but may be overriden with an absolute path to the executable (eg. `/usr/bin/sshfs`).
 
