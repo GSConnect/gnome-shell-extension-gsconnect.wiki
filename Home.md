@@ -8,8 +8,6 @@
 
 **[GSConnect][ego]** is a complete implementation of KDE Connect especially for GNOME Shell with Nautilus, Chrome and Firefox integration. It does not rely on the KDE Connect desktop application and will not work with it installed.
 
-**[KDE Connect Indicator][indicator-kdeconnect]** is available for Gtk desktops other than GNOME Shell.
-
 ### Latest News
 
 * **2019-08-11 -** [**v25-rc3**](../releases/tag/v25-rc3) has been release for testing
