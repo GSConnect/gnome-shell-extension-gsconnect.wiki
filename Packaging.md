@@ -66,19 +66,34 @@ If you need additional build options to package GSConnect for your distribution,
   
   When installed as a user extension the service file is installed to `XDG_DATA_HOME/dbus-1/services/` by the Shell extension when it is loaded (not enabled/disabled). When building as a system package the default is to check `pkg-config`, then fallback back to `PREFIX/DATADIR/dbus-1/services`.
 
-* **`-Dopenssl_path=openssl`**
-* **`-Dsshadd_path=ssh-add`**
-* **`-Dsshkeygen_path=ssh-keygen`**
+  <!-- NOTE: TWO SPACES after each item, to create a line break in MarkDown -->
+* **`-Dopenssl_path=openssl`**  
+  **`-Dsshadd_path=ssh-add`**  
+  **`-Dsshkeygen_path=ssh-keygen`**
 
    When building as a system package, each option will override the default behaviour of searching `PATH` when spawning an external process. In other words, the default is the executable name (eg. `sshfs`), but may be overriden with an absolute path to the executable (eg. `/usr/bin/sshfs`).
 
-* **`-Dnautilus=true`**
+  <!-- NOTE: TWO SPACES after each item, to create a line break in MarkDown -->
+* **`-Dnautilus=true`**  
+  **`-Dnemo=true`**
 
-  Default is `true`. If `false` the file `nautilus-gsconnect.py` will not be installed.
+  Default is `true`. If `false` a helper extension will not be installed for the corresponding file manager.
   
-  When installed as a user extension the Nautilus extension will be installed in `XDG_DATA_HOME/nautilus-python/extensions/` by the Shell extension when it is loaded (not enabled/disabled). When building as a system package it will be installed to `PREFIX/DATADIR/nautilus-python/extensions/`.
+  When installed as a user extension the file manager helpers are installed by the Shell extension when it is loaded (not enabled/disabled) at the following locations:
 
-  Although there is currently no build target for producing a separate package for the Nautilus extension, if that's appropriate for your distribution you are welcome to do so. The Nautilus extension only requires access to the Session DBus and translations.
+  ```sh
+  XDG_DATA_HOME/nautilus-python/extensions/nautilus-gsconnect.py
+  XDG_DATA_HOME/nemo-python/extensions/nemo-gsconnect.py
+  ```
+
+  When building as a system package:
+
+  ```sh
+  PREFIX/DATADIR/nautilus-python/extensions/nautilus-gsconnect.py
+  PREFIX/DATADIR/nemo-python/extensions/nemo-gsconnect.py
+  ```
+
+  Although there is currently no build target for producing a separate package for the Nautilus or Nemo extensions, if that's appropriate for your distribution you are welcome to do so. The extensions depend on the `nautilus-python` / `nemo-python` file manager extension framework, and only require access to the Session DBus and translations.
 
 * **`-Dwebextension=true`**
 
@@ -100,9 +115,10 @@ If you need additional build options to package GSConnect for your distribution,
   PREFIX/LIBDIR/mozilla/native-messaging-hosts/
   ```
 
-* **`-Dchrome_nmhdir=PATH`**
-* **`-Dchromium_nmhdir=PATH`**
-* **`-Dmozilla_nmhdir=PATH`**
+  <!-- NOTE: TWO SPACES after each item, to create a line break in MarkDown -->
+* **`-Dchrome_nmhdir=PATH`**  
+  **`-Dchromium_nmhdir=PATH`**  
+  **`-Dmozilla_nmhdir=PATH`**  
 
   When building as a system package, these three options override the install path for the native messaging hosts so that the destination is:
   
