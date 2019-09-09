@@ -83,8 +83,7 @@ This is ***NOT REQUIRED*** to share files or browse remote filesystems.
   |---------------|--------------------------------------------------------|
   | Arch          | `python-nautilus`                                      |
   | Debian/Ubuntu | `python-nautilus`, `gir1.2-nautilus-3.0`               |
-  | Fedora        | `python2-nautilus`, `nautilus-extensions`              |
-  | Fedora 29+    | `nautilus-python`, `nautilus-extensions`               |
+  | Fedora        | `nautilus-python`, `nautilus-extensions`               |
   | Gentoo        | `nautilus-python`                                      |
   | openSUSE      | `python-nautilus`                                      |
 
