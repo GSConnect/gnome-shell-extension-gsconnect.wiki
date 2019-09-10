@@ -56,7 +56,7 @@ If you are having trouble connecting a device, please see the **[Help](Help)** p
 
 ## Install from Git
 
-You can build or install from git with [Meson](http://mesonbuild.com):
+You can build or install from git with [Meson](http://mesonbuild.com). You might need to install `libglib2.0-dev` and `meson` before:
 
 ```sh
 git clone https://github.com/andyholmes/gnome-shell-extension-gsconnect.git
