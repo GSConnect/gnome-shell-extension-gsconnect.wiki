@@ -55,6 +55,8 @@ When a problem requires detailed information to debug, you may use the built-in 
    A dialog will open and debug information will start being logged. Do not close the dialog yet.
 2. **Take any steps necessary to reproduce the problem**
 
+   This is the most important step. You **must** use the functionality which is not working. For example, if you are having trouble connecting devices you must activate the *Refresh* action for both devices or errors will not be logged.
+
    Any errors or debug messages will be recorded during this period. You may leave the dialog open as long as necessary to reproduce the problem.
 3. **Select *Review Log* in the dialog**
 
