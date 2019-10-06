@@ -57,7 +57,7 @@ When a problem requires detailed information to debug, you may use the built-in 
 
    This is the most important step. You **must** use the functionality which is not working. For example, if you are having trouble connecting devices you must activate the *Refresh* action for both devices or errors will not be logged.
 
-   Any errors or debug messages will be recorded during this period. You **must** leave the dialog open as long as necessary to reproduce the problem.
+   Any errors or debug messages will be recorded during this period. **You must leave the dialog open as long as necessary to reproduce the problem**.
 3. **Select *Review Log* in the dialog**
 
    The default text editor will now open, allowing you to review the log. You should remove or censor any information you consider private before submitting this log.
