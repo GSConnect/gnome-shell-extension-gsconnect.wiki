@@ -10,20 +10,28 @@
 
 ### Latest News
 
-* **2019-08-11 -** [**v25-rc3**](../releases/tag/v25-rc3) has been release for testing
+* **2019-10-09 -** [**v27-rc1**](../releases/tag/v27-rc1) has been release for testing
 
-  Changes since v24 include:
-  * Support for controlling remote media players (experimental)
+  **NOTE:** Due to an error parsing `openssl` output, devices paired during the v25-v26 cycle may need to be unpaired and repaired. Apologies for any inconvenience.
+
+  Changes since v26 include:
+
+  * Support for GNOME Shell 3.34
+  * Remote input on Wayland (if Mutter RemoteDesktop is available)
+  * Initial support for presentation pointer
+  * Allow disabling notification forwarding when session is active (not idle/locked)
+  * Insert newline (`\n`) in messaging entry with <kbd>Shift</kbd>+<kbd>Return</kbd>
+  * Support clearing the remote clipboard when syncing
+
+* **2019-09-09 -** [**v26**](../releases/tag/v26) has been reviewed and is available on [extensions.gnome.org][ego]
+
+  * Support for controlling remote media players
   * Clipboard support for Wayland (experimental)
-  * CLI scripting interface (experimental)
-  * MMS group messaging (experimental, requires Android nightly)
-  * Add support for Brave Web Browser and Nemo File Browser
+  * CLI scripting interface (experimental & undocumented)
+  * MMS group messaging (read-only)
+  * Add support for Brave Web Browser and Nemo File Browser.
 
-  More details in the [release notes](../releases)
-
-* **2019-05-16 -** [**v24**](../releases/tag/v24) has been reviewed and is available on [extensions.gnome.org][ego]
-
-  Changes since include some fixes for SMS numbers and notification actions. More details in the [release notes](../releases).
+More details in the [release notes](../releases).
 
 ### Getting Started
 
