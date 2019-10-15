@@ -4,6 +4,8 @@
 
 GSConnect uses a complete meson build that can produce a user Zip or system package.
 
+For Ubuntu Budgie support, use [AppIndicator for KDE Connect by Bajoja](https://github.com/Bajoja/indicator-kdeconnect) since Ubuntu Budgie is not compatible with Gnome Shell extensions.
+
 ### Dependencies
 
 The only true dependency of GSConnect is `gnome-shell >= 3.28`, so packagers can decide what they consider required or optional dependencies. Each feature below lists the precise shared objects (`.so`), typelibs (`.typelib`) or binaries required, and briefly describes what plugin or functionality requires it.
