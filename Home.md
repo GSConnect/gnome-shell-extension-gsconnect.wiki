@@ -14,7 +14,18 @@
 
   There are an increasing amount of problems with GNOME 3.28 and it has become obvious that it is time to drop support for older versions of GNOME. The hard drive space required to keep VMs running and the time to properly support them are both unrealistic, and it has also meant avoiding newer language features and libraries going back over two years now.
 
-  So the situation is that unless a volunteer offers to maintain support for older versions of GNOME, GSConnect will drop support for them in v28.
+  So the situation is that unless a volunteer offers to maintain support for older versions, GSConnect will drop support for *all* non-current GNOME versions in v28.
+
+* **2019-10-28 -** [**v28-rc1**](../releases/tag/v28-rc1) has been release for testing.
+
+  **REMINDER:** v28 will be the last release supporting non-current versions of GNOME.
+
+  Notable fixes since v27 include:
+
+  * Fix for service not starting automatically
+  * Fix messaging window not opening for some users
+  * Start and stop RemoteDesktop sessions on-demand
+  * More Wayland clipboard fixes
 
 * **2019-10-15 -** [**v27**](../releases/tag/v27) has been reviewed and is available on [extensions.gnome.org][ego]
 
