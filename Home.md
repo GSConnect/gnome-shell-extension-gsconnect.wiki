@@ -10,15 +10,9 @@
 
 ### Latest News
 
-* **2019-10-22 - GENERAL NOTICE**
+* **2019-11-1 -** [**v28**](../releases/tag/v28) has been reviewed and is available on [extensions.gnome.org][ego]
 
-  There are an increasing amount of problems with GNOME 3.28 and it has become obvious that it is time to drop support for older versions of GNOME. The hard drive space required to keep VMs running and the time to properly support them are both unrealistic, and it has also meant avoiding newer language features and libraries going back over two years now.
-
-  So the situation is that unless a volunteer offers to maintain support for older versions, GSConnect will drop support for *all* non-current GNOME versions in v28.
-
-* **2019-10-28 -** [**v28-rc1**](../releases/tag/v28-rc1) has been release for testing.
-
-  **REMINDER:** v28 will be the last release supporting non-current versions of GNOME.
+  **REMINDER:** v28 is the last release supporting non-current versions of GNOME. There will be no further releases supporting older versions and we will not be accepting bug reports for versions of GNOME prior to 3.34.
 
   Notable fixes since v27 include:
 
@@ -26,19 +20,6 @@
   * Fix messaging window not opening for some users
   * Start and stop RemoteDesktop sessions on-demand
   * More Wayland clipboard fixes
-
-* **2019-10-15 -** [**v27**](../releases/tag/v27) has been reviewed and is available on [extensions.gnome.org][ego]
-
-  **NOTE:** Due to an error parsing `openssl` output, devices paired during the v25-v26 cycle may need to be unpaired and repaired. Apologies for any inconvenience.
-
-  Changes since v26 include:
-
-  * Support for GNOME Shell 3.34
-  * Remote input on Wayland (if Mutter RemoteDesktop is available)
-  * Initial support for presentation pointer
-  * Allow disabling notification forwarding when session is active (not idle/locked)
-  * Insert newline (`\n`) in messaging entry with <kbd>Shift</kbd>+<kbd>Return</kbd>
-  * Support clearing the remote clipboard when syncing
 
 More details in the [release notes](../releases).
 
