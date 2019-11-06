@@ -88,37 +88,7 @@ class Foo extends Bar {
 }
 // End files with a newline (\n)
 ```
-
-### Developer Tool
-
-GSConnect ships with a development tool, although it is now hidden from users
-due to the confusion it caused. This is not guaranteed to ever work and should
-not be marked for translation. It can be started with `gapplication`:
-
-    $ gapplication action org.gnome.Shell.Extensions.GSConnect devel
   
-### A Note About Template Strings
-
-JavaScript template literals are not handled well by gettext, like in the case
-`` `<b>Breaks!</b>` ``. Once you have committed your changes and are about to
-push, run the meson target for the POT file to confirm it still works:
-
-```sh
-ninja -C _build/ org.gnome.Shell.Extensions.GSConnect-pot 
-ninja: Entering directory `_build/'
-[0/1] Running external command org.gnome.Shell.Extensions.GSConnect-pot.
-src/extension.js:396: warning: RegExp literal terminated too early
-```
-
-Note that error messages might be incorrect and the line number earlier in the
-file than is claimed. Adjust the code to use concatentation with `+` or `join()`
-until it succeeds. Then discard the POT file changes and amend your commit:
-
-```sh
-git checkout -- po/org.gnome.Shell.Extensions.GSConnect.pot
-git commit --amend --no-edit
-```
-
 ## Questions
 
 For general discussion, there is an IRC/Matrix channel for GSConnect:
