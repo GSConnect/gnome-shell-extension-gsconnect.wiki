@@ -115,15 +115,6 @@ This is ***NOT REQUIRED***, but may be used by the [*Find My Phone*](Devices#fin
   | Gentoo        | `libcanberra`            | `gsound`                     |
   | openSUSE      | `canberra-gtk-play`      | `typelib-1_0-GSound`         |
 
-### Old Dependencies
-
-* [Caribou](https://wiki.gnome.org/Projects/Caribou)
-
-  As of **v21** Caribou is not required for modifiers (<kbd>Alt</kbd>, <kbd>Ctrl</kbd>, <kbd>Super</kbd>, etc) or Unicode characters.
-
-* [`sshfs`](https://github.com/libfuse/sshfs)
-
-  As of **v21** `sshfs` has been replaced by Gvfs for remote filesystem support.
 
 [ego-install]: https://extensions.gnome.org/extension/1319/gsconnect/
 [ego]: images/gsconnect/ego.png
@@ -140,7 +131,5 @@ This is ***NOT REQUIRED***, but may be used by the [*Find My Phone*](Devices#fin
 
 [folks]: https://wiki.gnome.org/Projects/Folks
 [nautilus]: https://wiki.gnome.org/Projects/NautilusPython
-[sshfs]: https://github.com/libfuse/sshfs
 [libcanberra]: http://0pointer.de/lennart/projects/libcanberra/
 [gsound]: https://wiki.gnome.org/Projects/GSound
-[caribou]: https://wiki.gnome.org/Projects/Caribou
