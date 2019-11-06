@@ -4,10 +4,9 @@
   * [Where are the files and settings?](#where-are-the-files-and-settings)
   * [How can I reset the settings?](#how-can-i-reset-the-settings)
 * [Common Problems](#common-problems)
-  * [Contacts Don't Sync](#contacts-dont-sync)
   * [SMS Messages Don't Sync](#sms-messages-dont-sync)
   * [Remote Input Doesn't Work](#remote-input-doesnt-work)
-  * [Remote filesystems open in the wrong application](#files-and-directories-open-in-the-wrong-application)
+  * [Contacts Don't Sync](#contacts-dont-sync)
 * [Uncommon Problems](#uncommon-problems)
   * [Interference with Other Equipment](#interference-with-other-equipment)
 * [Detected Problems](#detected-problems)
@@ -126,14 +125,6 @@ Some phone models (especially Samsung) and SMS apps (especially Signal) either d
 As of v28, remote mouse and keyboard input is only support on X11/Xorg or Wayland on distributions that support Mutter's RemoteDesktop interface.
 
 Up to and including Ubuntu 19.10, remote input is **NOT SUPPORTED** in Wayland. This is not a bug in GSConnect.
-
-### Files and directories open in the wrong application
-
-Sometimes the wrong application is registered as the default handler for the `inode/directory` mime-type. You can set the correct handler by running the following command in a terminal as a regular user:
-
-    $ xdg-mime default org.gnome.Nautilus.desktop inode/directory
-
-`org.gnome.Nautilus.desktop` can be replaced with another file manager or application if desired.
 
 ## Uncommon Problems
 ### Interference with Other Equipment
