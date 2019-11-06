@@ -71,7 +71,7 @@ Please see the [Packaging](Packaging) page if you are interested in packaging GS
 
 **GSConnect does *NOT* depend on the KDE Connect desktop application**
 
-As of **v13** GSConnect requires `gnome-shell >= 3.28`. Some *optional* features require additional software that must be installed by users.
+As of **v28** GSConnect will only officially support the current stable version of GNOME Shell. Some *optional* features require additional software that must be installed by users.
 
 <h3 id="nautilus">Files Integration</a>
 
