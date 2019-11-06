@@ -5,6 +5,10 @@
 * **[Install from Git](#install-from-git)**
 * **[Optional Features](#optional-features)**
 
+## Dependencies
+
+GSConnect only requires and supports the latest, stable release of GNOME Shell. It does **NOT** depend on the KDE Connect desktop application and **WILL NOT WORK** with it installed.
+
 ## Standard
 
 1. **Install GSConnect from the [GNOME Shell Extensions website][ego-install]**
@@ -69,9 +73,7 @@ Please see the [Packaging](Packaging) page if you are interested in packaging GS
 
 <h2 id="dependencies">Optional Features</h2>
 
-**GSConnect does *NOT* depend on the KDE Connect desktop application**
-
-As of **v28** GSConnect will only officially support the current stable version of GNOME Shell. Some *optional* features require additional software that must be installed by users.
+Some *optional* features require additional software that must be installed by users.
 
 <h3 id="nautilus">Files Integration</a>
 
