@@ -101,20 +101,6 @@ This is ***NOT REQUIRED*** for the [*Contacts*](Devices#contacts) plugin to sync
   | Gentoo        | `folks`                                                |
   | openSUSE      | `typelib-1_0-FolksEds-0_6`                             |
 
-### Sound Effects
-
-[GSound][gsound] or [`canberra-gtk-play`][libcanberra] will be used to play sound effects if available.
-
-This is ***NOT REQUIRED***, but may be used by the [*Find My Phone*](Devices#find-my-phone) plugin.
-  
-  | Distribution  | Optional Packages        | Optional Packages            |
-  |---------------|--------------------------|------------------------------|
-  | Arch          | `libcanberra`            | `gsound`                     |
-  | Debian/Ubuntu | `gnome-session-canberra` | `gir1.2-gsound-1.0`          |
-  | Fedora        | `libcanberra-gtk3`       | `gsound`                     |
-  | Gentoo        | `libcanberra`            | `gsound`                     |
-  | openSUSE      | `canberra-gtk-play`      | `typelib-1_0-GSound`         |
-
 
 [ego-install]: https://extensions.gnome.org/extension/1319/gsconnect/
 [ego]: images/gsconnect/ego.png
