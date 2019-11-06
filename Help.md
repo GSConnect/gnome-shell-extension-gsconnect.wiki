@@ -123,9 +123,9 @@ Some phone models (especially Samsung) and SMS apps (especially Signal) either d
 
 ### Remote Input Doesn't Work
 
-Remote mouse and keyboard is only available for X11/Xorg sessions and will not function in Wayland (see [Wayland + Accessibility][wayland-atspi]). You must install [Caribou](Installation#caribou) to support Unicode characters and keyboard modifiers (<kbd>Alt</kbd>, <kbd>Shift</kbd>, etc).
+As of v28, remote mouse and keyboard input is only support on X11/Xorg or Wayland on distributions that support Mutter's RemoteDesktop interface.
 
-It has been reported that [*Remote Input*](Device#mousepad) will not work if GNOME Shell is not started by GDM. A common example is starting GNOME Shell using `startx`. In this case, your logs may contain messages such as `Keystring synthesis failure, string=a`.
+Up to and including Ubuntu 19.10, remote input is **NOT SUPPORTED** in Wayland. This is not a bug in GSConnect.
 
 ### Files and directories open in the wrong application
 
