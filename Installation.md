@@ -1,5 +1,6 @@
 ### Contents
 
+* **[Dependencies](#dependencies)**
 * **[Standard](#standard)**
 * **[Install from Zip](#install-from-zip)**
 * **[Install from Git](#install-from-git)**
