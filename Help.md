@@ -5,6 +5,7 @@
   * [How can I reset the settings?](#how-can-i-reset-the-settings)
 * [Common Problems](#common-problems)
   * [SMS Messages Don't Sync](#sms-messages-dont-sync)
+  * [Mount Doesn't Work](#mount-doesnt-work)
   * [Remote Input Doesn't Work](#remote-input-doesnt-work)
   * [Contacts Don't Sync](#contacts-dont-sync)
 * [Uncommon Problems](#uncommon-problems)
@@ -119,6 +120,26 @@ Some phone models (especially Samsung) and SMS apps (especially Signal) either d
 
 * Samsung Messages
 * Signal
+
+### Mount Doesn't Work
+
+1. **First see [Generate Support Log](#generate-support-log)**
+
+   If there are errors in the log *related to mounting* you should open a **[New Issue][new-issue]**
+
+2. **Set a location in the Android App**
+
+   You must configure at least on storage location in the **Filesystem expose** settings.
+
+3. **Debug the Android App**
+
+   If there are no mounting errors in the log and you have configured a storage location in the app, the problem is most likely in the App. You may want to try force quitting the Android app and retrying. If that doesn't work, assuming you have `adb` setup you can run the folliwing command in a terminal:
+
+   ```
+   adb logcat --pid=$(adb shell pidof -s org.kde.kdeconnect_tp)
+   ```
+
+   If there is an error in the Android logcat, you should open a bug at [bugs.kde.org](https://bugs.kde.org/buglist.cgi?component=android-application&product=kdeconnect) in the `android-application` component.
 
 ### Remote Input Doesn't Work
 
