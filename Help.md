@@ -133,7 +133,7 @@ Some phone models (especially Samsung) and SMS apps (especially Signal) either d
 
 3. **Debug the Android App**
 
-   If there are no mounting errors in the log and you have configured a storage location in the app, the problem is most likely in the App. You may want to try force quitting the Android app and retrying. If that doesn't work, assuming you have `adb` setup you can run the folliwing command in a terminal:
+   If there are no mounting errors in the log and you have configured a storage location in the app, the problem is most likely in the App. You may want to try force quitting the Android app and retrying. If that doesn't work, assuming you have `adb` setup you can run the following command in a terminal:
 
    ```
    adb logcat --pid=$(adb shell pidof -s org.kde.kdeconnect_tp)
