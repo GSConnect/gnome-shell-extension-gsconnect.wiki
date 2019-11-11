@@ -86,7 +86,7 @@ The service certificate and private key are stored at the path
 
 ### How can I reset the settings?
 
-To completely remove a device and all it's settings, use the button in the **Advanced** page of the [device preferences](Devices#plugins).
+To completely remove a device and all its settings, open the [device preferences](Devices) for that device and select **Unpair** from the menu. The device's stored data will be deleted, either immediately or (in the case of a connected device) when the connection is closed.
 
 To completely remove GSConnect, all files and settings run following commands *in order* from the command-line:
 
@@ -111,7 +111,7 @@ Some phone models (especially Samsung) and SMS apps (especially Signal) either d
 
 **Phones Reported**
 
-* Samsung S8
+* Samsung Galaxy S6, S7, S8
 * Motorola G6
 * Nokia 7 Plus
 * Huawei P10 Lite
