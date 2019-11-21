@@ -131,9 +131,13 @@ Some phone models (especially Samsung) and SMS apps (especially Signal) either d
 
    You must configure at least on storage location in the **Filesystem expose** settings.
 
-3. **Debug the Android App**
+3. **Force Quit the Android App**
 
-   If there are no mounting errors in the log and you have configured a storage location in the app, the problem is most likely in the App. You may want to try force quitting the Android app and retrying. If that doesn't work, assuming you have `adb` setup you can run the following command in a terminal:
+   Sometimes the SFTP server in the Android App gets stuck after a number of connections. Force quitting the App from the App Info screen and re-opening it has been know to fix this.
+
+4. **Debug the Android App**
+
+   If there are no mounting errors in the log, you have configured a storage location in the app and restarted the Android App there may be a bug in the App. Assuming you have `adb` setup you can run the following command in a terminal:
 
    ```
    adb logcat --pid=$(adb shell pidof -s org.kde.kdeconnect_tp)
