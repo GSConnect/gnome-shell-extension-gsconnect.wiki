@@ -10,6 +10,15 @@
 
 ### Latest News
 
+* **2019-11-26 -** [**v29-rc1**](../releases/tag/v29-rc1) has been released for testing
+
+  Notable fixes since v28 include:
+
+  * New clipboard portal for Wayland
+  * Fix sending battery updates to remote devices
+  * Fix some MMS being treated as group messages
+  * Fix translations in Nautilus/Nemo extension
+
 * **2019-11-1 -** [**v28**](../releases/tag/v28) has been reviewed and is available on [extensions.gnome.org][ego]
 
   **REMINDER:** v28 is the last release supporting non-current versions of GNOME. There will be no further releases supporting older versions and we will not be accepting bug reports for versions of GNOME prior to 3.34.
