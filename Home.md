@@ -10,7 +10,9 @@
 
 ### Latest News
 
-* **2019-11-28 -** [**v29-rc2**](../releases/tag/v29-rc2) has been released for testing
+* **2019-11-29 -** [**v29**](../releases/tag/v29) has been reviewed and is available on [extensions.gnome.org][ego]
+
+  **REMINDER:** v29 only supports GNOME 3.34. There will be no further releases supporting older versions and we will not be accepting bug reports for versions of GNOME prior to 3.34.
 
   Notable fixes since v28 include:
 
@@ -18,17 +20,6 @@
   * Fix sending battery updates to remote devices
   * Fix some MMS being treated as group messages
   * Fix translations in Nautilus/Nemo extension
-
-* **2019-11-1 -** [**v28**](../releases/tag/v28) has been reviewed and is available on [extensions.gnome.org][ego]
-
-  **REMINDER:** v28 is the last release supporting non-current versions of GNOME. There will be no further releases supporting older versions and we will not be accepting bug reports for versions of GNOME prior to 3.34.
-
-  Notable fixes since v27 include:
-
-  * Fix for service not starting automatically
-  * Fix messaging window not opening for some users
-  * Start and stop RemoteDesktop sessions on-demand
-  * More Wayland clipboard fixes
 
 More details in the [release notes](../releases).
 
