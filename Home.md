@@ -10,7 +10,7 @@
 
 ### Latest News
 
-* **2019-11-26 -** [**v29-rc1**](../releases/tag/v29-rc1) has been released for testing
+* **2019-11-28 -** [**v29-rc2**](../releases/tag/v29-rc2) has been released for testing
 
   Notable fixes since v28 include:
 
