@@ -40,7 +40,7 @@ Application Options:
 
 ## As a Command
 
-It may be convenient to link to the `daemon.js` script, if you have `~/.local/bin` setup in your path:
+It may be convenient to link to the `daemon.js` script, if you have `~/.local/bin` setup in your `PATH`:
 
 ```sh
 $ ln -sf  ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io/service/ \
