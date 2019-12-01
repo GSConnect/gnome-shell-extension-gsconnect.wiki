@@ -44,8 +44,8 @@ It may be convenient to link to the `daemon.js` script, if you have `~/.local/bi
 
 ```sh
 $ ln -sf  ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io/service/ \
-          ~/.local/bin/gsconnect
-$ gsconnect --help
+          ~/.local/bin/gsconnect-cli
+$ gsconnect-cli --help
 ...
 ```
 
