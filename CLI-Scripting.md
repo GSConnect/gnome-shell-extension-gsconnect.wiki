@@ -1,7 +1,12 @@
 **WARNING:** This page is under construction
 
+## Standard Usage
+
+You should always check the output of the `--help` switch, as options may be added or changed between versions.
+
 ```sh
-./daemon.js --help
+$ cd ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io/service/
+$ ./daemon.js --help
 Usage:
   GSConnect [OPTION…]
 
@@ -31,6 +36,17 @@ Application Options:
   --share-link=<URL>                  Share Link
   -v, --version                       Show release version
   --display=DISPLAY                   X display to use
+```
+
+## As a Command
+
+It may be convenient to link to the `daemon.js` script, if you have `~/.local/bin` setup in your path:
+
+```sh
+$ ln -sf  ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io/service/ \
+          ~/.local/bin/gsconnect
+$ gsconnect --help
+...
 ```
 
 ## Commands Plugin
