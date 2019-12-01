@@ -55,11 +55,11 @@ When running a script with the *Commands* plugin, several environment variables 
 
 ```sh
 
-echo $GSCONNECT;             # Path to the application (`daemon.js`)
-echo $GSCONNECT_DEVICE_DBUS; # DBus object path, useful for Python, GJS or other script
-echo $GSCONNECT_DEVICE_ID;   # The id of the device executing the command
-echo $GSCONNECT_DEVICE_NAME; # The display name of the device (eg. Google Pixel)
-echo $GSCONNECT_DEVICE_ICON; # The themed icon name of the device (eg. smartphone-symbolic)
+$GSCONNECT;             # Path to the application (`daemon.js`)
+$GSCONNECT_DEVICE_DBUS; # DBus object path, useful for Python, GJS or other script
+$GSCONNECT_DEVICE_ID;   # The id of the device executing the command
+$GSCONNECT_DEVICE_NAME; # The display name of the device (eg. Google Pixel)
+$GSCONNECT_DEVICE_ICON; # The themed icon name of the device (eg. smartphone-symbolic)
 ```
 
 A typical script might look like this:
