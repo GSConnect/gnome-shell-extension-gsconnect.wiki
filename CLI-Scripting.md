@@ -54,7 +54,7 @@ A typical script might look like this:
 screenshot1=/tmp/$(date).png
 gnome-screenshot --file=${screenshot1}
 screenshot2=/tmp/$(date).png
-gnome-screenshot --file=${screenshot1}
+gnome-screenshot --file=${screenshot2}
 
 ${GSCONNECT} --device ${GSCONNECT_DEVICE_ID} --share-file ${screenshot1} \
                                              --share-file ${screenshot2}
