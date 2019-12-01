@@ -8,7 +8,7 @@
   * [Common Problems](Help#common-problems)
   * [Generate Support Log](Help#generate-support-log)
 * **[Features](Features)**
-  * [CLI Scripting(CLI-Scripting)
+  * [CLI Scripting](CLI-Scripting)
 * **[Preferences](Preferences)**
   * [Devices](Devices)
   * [Plugins](Devices#plugins)
