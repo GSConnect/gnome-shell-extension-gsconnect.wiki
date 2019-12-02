@@ -10,16 +10,15 @@
 
 ### Latest News
 
-* **2019-11-29 -** [**v29**](../releases/tag/v29) has been reviewed and is available on [extensions.gnome.org][ego]
+* **2019-12-01 -** [**v30**](../releases/tag/v30) has been reviewed and is available on [extensions.gnome.org][ego]
 
-  **REMINDER:** v29 only supports GNOME 3.34. There will be no further releases supporting older versions and we will not be accepting bug reports for versions of GNOME prior to 3.34.
+  **REMINDER:** v29+ only supports GNOME 3.34. There will be no further releases supporting older versions and we will not be accepting bug reports for versions of GNOME prior to 3.34.
 
-  Notable fixes since v28 include:
+  Notable fixes since v29 include:
 
-  * New clipboard portal for Wayland
-  * Fix sending battery updates to remote devices
-  * Fix some MMS being treated as group messages
-  * Fix translations in Nautilus/Nemo extension
+  * Fix typo in menu items
+  * Catch exception for distributions using python2-nautilus
+  * Ignore the `silent` flag for notifications
 
 More details in the [release notes](../releases).
 
