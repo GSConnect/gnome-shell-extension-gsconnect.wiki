@@ -38,7 +38,7 @@ Application Options:
   --display=DISPLAY                   X display to use
 ```
 
-## As a Command
+## Add to `PATH`
 
 It may be convenient to link to the `daemon.js` script, if you have `~/.local/bin` setup in your `PATH`:
 
@@ -62,16 +62,17 @@ $GSCONNECT_DEVICE_NAME; # The display name of the device (eg. Google Pixel)
 $GSCONNECT_DEVICE_ICON; # The themed icon name of the device (eg. smartphone-symbolic)
 ```
 
-A typical script might look like this:
+## Example Scripts
+
+The following scripts are simple examples that can be used with the *Commands* plugin. Please note these are only examples and it is **your responsibility** to confirm that these scripts are safe to run.
+
+### Send Screenshot
 
 ```sh
 #!/bin/bash
 
-screenshot1=/tmp/$(date).png
-gnome-screenshot --file=${screenshot1}
-screenshot2=/tmp/$(date).png
-gnome-screenshot --file=${screenshot2}
+filename=/tmp/$(date).png
+gnome-screenshot --file=${filename}
 
-${GSCONNECT} --device ${GSCONNECT_DEVICE_ID} --share-file ${screenshot1} \
-                                             --share-file ${screenshot2}
+${GSCONNECT} --device ${GSCONNECT_DEVICE_ID} --share-file ${filename}
 ```
