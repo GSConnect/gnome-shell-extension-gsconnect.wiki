@@ -64,6 +64,8 @@ When a problem requires detailed information to debug, you may use the built-in 
 
 ## File and Settings
 
+> ***WARNING:** Clearing the settings in GSConnect or the KDE Connect Android App will rarely solve problems. It is far more likely that you will **cause** problems by doing so.*
+
 ### Where are the files and settings?
 
 Cached data is stored in the user cache directory under `gsconnect`; usually `~/.cache/gsconnect/`.
