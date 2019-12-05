@@ -6,15 +6,15 @@ GSConnect uses a complete meson build that can produce a user Zip or system pack
 
 ### Dependencies
 
-The only true dependency of GSConnect is `gnome-shell >= 3.28`, so packagers can decide what they consider required or optional dependencies. Each feature below lists the precise shared objects (`.so`), typelibs (`.typelib`) or binaries required, and briefly describes what plugin or functionality requires it.
+The only true dependency of GSConnect is `gnome-shell >= 3.34`, so packagers can decide what they consider required or optional dependencies. Each feature below lists the precise shared objects (`.so`), typelibs (`.typelib`) or binaries required, and briefly describes what plugin or functionality requires it.
 
-* **Contacts Integration (libfolks)**
+* **Contacts Integration (`evolution-data-server`)**
+
+  > ***NOTE:** Prior to v31, GSConnect used a Python3 subprocess to introspect libfolks. The requirements for this were `libgobject-2.0.so.0`, `libfolks-eds.so.25`, `Folks-0.6.typelib`.*
   
-  **REQUIRES:** `libgobject-2.0.so.0`, `libfolks-eds.so.25`, `Folks-0.6.typelib`
+  **REQUIRES:** `EBook-1.2.typelib`, `EBook-1.2.typelib`, `EBook-1.2.typelib`
   
-  GSConnect supports integrating desktop contacts using libfolks, which aggregates contacts from Gnome Online Accounts, Evolution and more.
-  
-  If libfolks is not supported an address book cached from received data will be used.
+  GSConnect supports integrating desktop contacts using `evolution-data-server`, which can source contacts from GNOME Online Accounts, Evolution and other providers.
   
 * **Files Integration (nautilus-python)**
   
@@ -24,11 +24,11 @@ The only true dependency of GSConnect is `gnome-shell >= 3.28`, so packagers can
 
   See the `meson` notes for `--nautilus` below for more information.
 
-* **Sound Effects (libcanberra)**
+* **Sound Effects (`libgsound` or `libcanberra`)**
   
-  **REQUIRES:** `canberra-gtk-play`
+  **REQUIRES:** `GSound-1.0.typelib' or `canberra-gtk-play`
   
-  GSConnect plays sounds from the sound-theme-spec and most Gnome Shell users will have libcanberra and `canberra-gtk-play` installed as a dependency of the desktop. GSConnect can also use the GSound API if available, but this is optional.
+  GSConnect plays sounds from the sound-theme-spec and most GNOME Shell users will have libcanberra and `canberra-gtk-play` installed already. `libgsound` will be used if available.
 
   If neither are available, GSConnect will attempt to fallback to using [`gdk_display_beep()`](https://developer.gnome.org/gdk3/stable/GdkDisplay.html#gdk-display-beep).
   
@@ -79,7 +79,7 @@ If you need additional build options to package GSConnect for your distribution,
 
   Default is `true`. If `false` a helper extension will not be installed for the corresponding file manager.
   
-  When installed as a user extension the file manager helpers are installed by the Shell extension when it is loaded (not enabled/disabled) at the following locations:
+  When installed as a user extension soft-links to the file manager helpers are created by the Shell extension when it is loaded (not enabled/disabled) at the following locations:
 
   ```sh
   XDG_DATA_HOME/nautilus-python/extensions/nautilus-gsconnect.py
