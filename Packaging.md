@@ -12,7 +12,7 @@ The only true dependency of GSConnect is `gnome-shell >= 3.34`, so packagers can
 
   > ***NOTE:** Prior to v31, GSConnect used a Python3 subprocess to introspect libfolks. The requirements for this were `libgobject-2.0.so.0`, `libfolks-eds.so.25`, `Folks-0.6.typelib`.*
   
-  **REQUIRES:** `EBook-1.2.typelib`, `EBook-1.2.typelib`, `EBook-1.2.typelib`
+  **REQUIRES:** `EBook-1.2.typelib`, `EBookContacts-1.2.typelib`, `EDataServer-1.2.typelib`
   
   GSConnect supports integrating desktop contacts using `evolution-data-server`, which can source contacts from GNOME Online Accounts, Evolution and other providers.
   
