@@ -92,6 +92,22 @@ This is ***NOT REQUIRED*** to share files or browse remote filesystems.
 
 ### Desktop contacts
 
+> ***NOTE:** The following applies to **v31+***
+
+[Evolution Data Server][eds] is ***REQUIRED*** to access contacts in GNOME Online Accounts, Evolution or the local address book.
+
+This is ***NOT REQUIRED*** for the [*Contacts*](Devices#contacts) plugin to sync contacts from Android.
+  
+  | Distribution  | Required Packages                                                                           |
+  |---------------|---------------------------------------------------------------------------------------------|
+  | Arch          | `evolution-data-server`                                                                     |
+  | Debian/Ubuntu | `gir1.2-ebook-1.2`, `gir1.2-ebookcontacts-1.2`, `gir1.2-ebookdataserver-1.2`                |
+  | Fedora        | `evolution-data-server`                                                                     |
+  | Gentoo        | `evolution-data-server`                                                                     |
+  | openSUSE      | `typelib-1_0-EBook-1_2`, `typelib-1_0-EBookContacts-1_2`, `typelib-1_0-EBookDataServer-1_2` |
+
+### Desktop Contacts (Legacy)
+
 [Folks][folks] is ***REQUIRED*** to access contacts in GNOME Online Accounts, Evolution or local address book.
 
 This is ***NOT REQUIRED*** for the [*Contacts*](Devices#contacts) plugin to sync contacts from Android.
@@ -119,6 +135,7 @@ This is ***NOT REQUIRED*** for the [*Contacts*](Devices#contacts) plugin to sync
 [latest-release]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases/latest
 
 [folks]: https://wiki.gnome.org/Projects/Folks
+[eds]: https://wiki.gnome.org/Apps/Evolution
 [nautilus]: https://wiki.gnome.org/Projects/NautilusPython
 [libcanberra]: http://0pointer.de/lennart/projects/libcanberra/
 [gsound]: https://wiki.gnome.org/Projects/GSound
