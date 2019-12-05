@@ -98,13 +98,13 @@ This is ***NOT REQUIRED*** to share files or browse remote filesystems.
 
 This is ***NOT REQUIRED*** for the [*Contacts*](Devices#contacts) plugin to sync contacts from Android.
   
-  | Distribution  | Required Packages                                                                           |
-  |---------------|---------------------------------------------------------------------------------------------|
-  | Arch          | `evolution-data-server`                                                                     |
-  | Debian/Ubuntu | `gir1.2-ebook-1.2`, `gir1.2-ebookcontacts-1.2`, `gir1.2-ebookdataserver-1.2`                |
-  | Fedora        | `evolution-data-server`                                                                     |
-  | Gentoo        | `evolution-data-server`                                                                     |
-  | openSUSE      | `typelib-1_0-EBook-1_2`, `typelib-1_0-EBookContacts-1_2`, `typelib-1_0-EBookDataServer-1_2` |
+  | Distribution  | Required Packages                                                                       |
+  |---------------|-----------------------------------------------------------------------------------------|
+  | Arch          | `evolution-data-server`                                                                 |
+  | Debian/Ubuntu | `gir1.2-ebook-1.2`, `gir1.2-ebookcontacts-1.2`, `gir1.2-edataserver-1.2`                |
+  | Fedora        | `evolution-data-server`                                                                 |
+  | Gentoo        | `evolution-data-server`                                                                 |
+  | openSUSE      | `typelib-1_0-EBook-1_2`, `typelib-1_0-EBookContacts-1_2`, `typelib-1_0-EDataServer-1_2` |
 
 ### Desktop Contacts (Legacy)
 
