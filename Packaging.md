@@ -16,7 +16,7 @@ The only true dependency of GSConnect is `gnome-shell >= 3.34`, so packagers can
   
   GSConnect supports integrating desktop contacts using `evolution-data-server`, which can source contacts from GNOME Online Accounts, Evolution and other providers.
   
-* **Files Integration (nautilus-python)**
+* **Files Integration (`nautilus-python`)**
   
   **REQUIRES:** `Nautilus-3.0.typelib`, `libnautilus-python.so`
 
