@@ -10,6 +10,8 @@
 
 GSConnect only requires and supports the latest, stable release of GNOME Shell. It does **NOT** depend on the KDE Connect desktop application and **WILL NOT WORK** with it installed.
 
+For other Gtk based desktops, such as XFCE or Budgie, please see [KDE Connect Indicator](https://github.com/Bajoja/indicator-kdeconnect).
+
 ## Standard
 
 1. **Install GSConnect from the [GNOME Shell Extensions website][ego-install]**
