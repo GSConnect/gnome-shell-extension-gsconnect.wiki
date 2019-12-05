@@ -90,7 +90,7 @@ This is ***NOT REQUIRED*** to share files or browse remote filesystems.
   | Gentoo        | `nautilus-python`                                      |
   | openSUSE      | `python-nautilus`                                      |
 
-### Desktop contacts
+### Desktop Contacts
 
 > ***NOTE:** The following applies to **v31+***
 
