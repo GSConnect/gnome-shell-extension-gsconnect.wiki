@@ -26,7 +26,7 @@ The only true dependency of GSConnect is `gnome-shell >= 3.34`, so packagers can
 
 * **Sound Effects (`libgsound` or `libcanberra`)**
   
-  **REQUIRES:** `GSound-1.0.typelib' or `canberra-gtk-play`
+  **REQUIRES:** `GSound-1.0.typelib` or `canberra-gtk-play`
   
   GSConnect plays sounds from the sound-theme-spec and most GNOME Shell users will have libcanberra and `canberra-gtk-play` installed already. `libgsound` will be used if available.
 
