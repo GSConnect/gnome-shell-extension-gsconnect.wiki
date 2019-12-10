@@ -9,6 +9,8 @@
   * [Generate Support Log](Help#generate-support-log)
 * **[Features](Features)**
   * [CLI Scripting](CLI-Scripting)
+  * [Desktop Integration](Features#desktop-integration)
+  * [Extensions](Features#extensions)
 * **[Preferences](Preferences)**
   * [Devices](Devices)
   * [Plugins](Devices#plugins)
