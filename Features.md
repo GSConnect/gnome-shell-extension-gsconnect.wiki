@@ -10,7 +10,9 @@ This page contains an extensive list of features available in GSConnect. However
   * [Mousepad](#mousepad)
   * [MPRIS](#mpris)
   * [Notification](#notification)
+  * [Photo](#photo)
   * [Ping](#ping)
+  * [Presenter](#presenter)
   * [Run Commands](#run-commands)
   * [SFTP](#sftp)
   * [Share](#share)
@@ -78,13 +80,21 @@ Clicking on the body of the notification will open a simple dialog you can use t
 
 Since kdeconnect-android-1.10.1 some users have reported repliable notifications are currently not working (See [#410](../issues/410)).
 
+### Photo
+
+Allows you to send a request to open the default camera application on the remote device. If a photo is taken and accepted it will be transferred to the local device.
+
 ### Ping
 
 Allows you to send and receive pings to/from remote devices, with an optional message. Currently there is no user interface for sending pings.
 
+### Presenter
+
+Allows you to use a supporting remote device as a "laser pointer" for the local device, usually with the rotation sensors. Currently, GSConnect uses this to move the mouse on the desktop.
+
 ### Run Commands
 
-Allows you define local commands that can be executed by remote devices and execute remote commands defined by remote devices. The commands are run with `/bin/sh -c`.
+Allows you define local commands that can be executed by remote devices and execute remote commands defined by remote devices. The commands are run with `/bin/sh -c`. See also [CLI Scripting](CLI-Scripting).
 
 ![Commands Settings][settings-device-commands]
 
@@ -139,9 +149,12 @@ Notifies you of incoming and in progress phone calls. Notifications for incoming
 ## Desktop Integration
 
 ### Desktop Contacts
-**[Depends on libfolks](Installation#desktop-contacts)**
 
-* GNOME Contacts (libfolks/GNOME Online Accounts)
+> ***NOTE:** Prior to v31 GSConnect used libfolks as contact provider*
+
+GSConnect can use Evolution Data Server (GNOME Online Account, local address book, etc) as a source for contacts if the required libraries are installed. To use desktop contacts instead of the remote device, you must disable the *Contacts* plugin in the *Advanced* device settings.
+
+For most distributions the required libraries will be installed with the `evolution-data-server` package. Please see the [required dependencies table](Installation#desktop-contacts) for your distribution.
 
 ### Media Players
 
