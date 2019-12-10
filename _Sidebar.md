@@ -10,12 +10,10 @@
 * **[Features](Features)**
   * [CLI Scripting](CLI-Scripting)
   * [Desktop Integration](Features#desktop-integration)
-  * [Extensions](Features#extensions)
+  * [Extensions (Nautilus, Web Browser)](Features#extensions)
 * **[Preferences](Preferences)**
   * [Devices](Devices)
   * [Plugins](Devices#plugins)
-  * [Files Integration](Preferences#files-integration)
-  * [Web Browser Integration](Preferences#web-browser-integration)
 * **[Translating](Translating)**
 * **[Contributing](Contributing)**
   * [Design](Design)
