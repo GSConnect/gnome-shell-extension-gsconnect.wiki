@@ -6,8 +6,6 @@
 
 The main GSConnect options are always found in the GNOME Shell User Menu. This is the menu on the far right of the panel where Session Controls, Wi-Fi, Location and other services are found.
 
-![GSConnect User Menu][gsconnect-user-menu]
-
 If no devices are connected, or Display Mode is set to *Panel* (see below), this menu will be labeled *Mobile Devices*. It will always contain the main extension controls: The *Do Not Disturb* switch, and the *Mobile Settings* option to launch the extension's preferences window.
 
 ### Display Mode
@@ -21,7 +19,5 @@ If set to *User Menu*, the *Mobile Devices* section of the User Menu will be ext
 ![Device User Menu Entry][shell-user-menu-device]
 
 [settings-menu]: images/gsconnect/settings-menu.png
-
-[gsconnect-user-menu]: images/shell-user-menu.png
 [shell-panel-device]: images/gsconnect/shell-panel-device.png
 [shell-user-menu-device]: images/gsconnect/shell-user-menu-device.png
