@@ -78,9 +78,9 @@ Please see the [Packaging](Packaging) page if you are interested in packaging GS
 
 Some *optional* features require additional software that must be installed by users.
 
-<h3 id="nautilus">Files Integration</a>
+<h3 id="nautilus">Files Integration (Nautilus & Nemo) </a>
 
-[Nautilus Extensions][nautilus] is ***REQUIRED*** to share files from Nautilus.
+[Nautilus Extensions][nautilus] is ***REQUIRED*** to share files from **Nautilus**.
 
 This is ***NOT REQUIRED*** to share files or browse remote filesystems.
   
@@ -91,6 +91,12 @@ This is ***NOT REQUIRED*** to share files or browse remote filesystems.
   | Fedora        | `nautilus-python`, `nautilus-extensions`               |
   | Gentoo        | `nautilus-python`                                      |
   | openSUSE      | `python-nautilus`                                      |
+
+`nemo-python` is ***REQUIRED*** to share files from **Nemo**.
+
+| Distribution  | Required Packages                                      |
+  |---------------|--------------------------------------------------------|
+  | Debian/Ubuntu | `nemo-python`, `gir1.2-nemo-3.0`               |
 
 ### Desktop Contacts
 
