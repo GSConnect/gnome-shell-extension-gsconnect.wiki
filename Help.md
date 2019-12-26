@@ -41,6 +41,14 @@
 6. **Check your Firewall, Proxy, Router and VPN**
 
    Open ports **1716-1764** for **TCP and UDP** and **allow broadcasts**.
+   If it does not work if after opening ports, try the followings:
+```
+     sudo iptables -I INPUT -i <yourinterfacename> -p udp --dport 1714:1764 -m state --state NEW,ESTABLISHED -j ACCEPT
+     sudo iptables -I INPUT -i <yourinterfacename> -p tcp --dport 1714:1764 -m state --state NEW,ESTABLISHED -j ACCEPT
+
+     sudo iptables -A OUTPUT -o <yourinterfacename> -p udp --sport 1714:1764 -m state --state NEW,ESTABLISHED -j ACCEPT
+     sudo iptables -A OUTPUT -o <yourinterfacename> -p tcp --sport 1714:1764 -m state --state NEW,ESTABLISHED -j ACCEPT
+```
 
 7. **Open a [New Issue][new-issue]**
 
