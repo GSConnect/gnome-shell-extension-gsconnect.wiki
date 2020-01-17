@@ -12,13 +12,15 @@
 
 > ***REMINDER:** v29+ only supports GNOME 3.34. There will be no further releases supporting older versions and we will not be accepting bug reports for versions of GNOME prior to 3.34.*
 
-* **2019-12-01 -** [**v31-rc1**](../releases/tag/v31-rc1) has been reviewed and is available for testing
+* **2020-01-17 -** [**v31-rc2**](../releases/tag/v31-rc2) has been reviewed and is available for testing
 
   Notable changes since v30 include:
 
-  * Temporary workaround for experimental ondemand XWayland
+  * Fix for experimental ondemand XWayland
   * Aggressive unpairing on authentication failure
   * Replace libfolks with evolution-data-server for Desktop Contacts
+  * Fix some notifications without icons
+  * Fix undefined/missing addresses in Messaging
 
 * **2019-12-01 -** [**v30**](../releases/tag/v30) has been reviewed and is available on [extensions.gnome.org][ego]
 
