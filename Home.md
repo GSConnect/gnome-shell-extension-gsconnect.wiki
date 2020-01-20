@@ -12,7 +12,7 @@
 
 > ***REMINDER:** v29+ only supports GNOME 3.34. There will be no further releases supporting older versions and we will not be accepting bug reports for versions of GNOME prior to 3.34.*
 
-* **2020-01-17 -** [**v31-rc2**](../releases/tag/v31-rc2) has been reviewed and is available for testing
+* **2020-01-17 -** [**v31-rc2**](../releases/tag/v31-rc2) is available for testing
 
   Notable changes since v30 include:
 
