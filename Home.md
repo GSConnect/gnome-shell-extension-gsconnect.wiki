@@ -12,7 +12,7 @@
 
 > ***REMINDER:** v29+ only supports GNOME 3.34. There will be no further releases supporting older versions and we will not be accepting bug reports for versions of GNOME prior to 3.34.*
 
-* **2020-01-17 -** [**v31-rc2**](../releases/tag/v31-rc2) is available for testing
+* **2020-01-22 -** [**v31**](../releases/tag/v31) has been reviewed and is available on [extensions.gnome.org][ego]
 
   Notable changes since v30 include:
 
@@ -21,14 +21,6 @@
   * Replace libfolks with evolution-data-server for Desktop Contacts
   * Fix some notifications without icons
   * Fix undefined/missing addresses in Messaging
-
-* **2019-12-01 -** [**v30**](../releases/tag/v30) has been reviewed and is available on [extensions.gnome.org][ego]
-
-  Notable fixes since v29 include:
-
-  * Fix typo in menu items
-  * Catch exception for distributions using python2-nautilus
-  * Ignore the `silent` flag for notifications
 
 More details in the [release notes](../releases).
 
