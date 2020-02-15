@@ -84,6 +84,8 @@ Since kdeconnect-android-1.10.1 some users have reported repliable notifications
 
 Allows you to send a request to open the default camera application on the remote device. If a photo is taken and accepted it will be transferred to the local device.
 
+Received photos are saved in `$XDG_PICTURES_DIR`, which is `~/Pictures` by default.
+
 ### Ping
 
 Allows you to send and receive pings to/from remote devices, with an optional message. Currently there is no user interface for sending pings.
