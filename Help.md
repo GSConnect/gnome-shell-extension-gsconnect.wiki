@@ -7,6 +7,7 @@
   * [SMS Messages Don't Sync](#sms-messages-dont-sync)
   * [Mount Doesn't Work](#mount-doesnt-work)
   * [Remote Input Doesn't Work](#remote-input-doesnt-work)
+  * [Remote Keyboard Not Active](#remote-keyboard-not-active)
   * [Contacts Don't Sync](#contacts-dont-sync)
 * [Uncommon Problems](#uncommon-problems)
   * [Interference with Other Equipment](#interference-with-other-equipment)
@@ -152,6 +153,15 @@ Some phone models (especially Samsung) and SMS apps (especially Signal) either d
 As of v28, remote mouse and keyboard input is only support on X11/Xorg or Wayland on distributions that support Mutter's RemoteDesktop interface.
 
 Up to and including Ubuntu 19.10, remote input is **NOT SUPPORTED** in Wayland. This is not a bug in GSConnect.
+
+### Remote Keyboard Not Active
+
+In order to send keyboard events to a remote device it must report that the keyboard is active. If the remote device is an Android device you must follow these steps:
+
+* Enable the **Receive remote keypresses** plugin in the Android app
+* Enable the **KDE Connect Remote Keyboard** virtual keyboard in Android settings
+* Change the current keyboard to **KDE Connect Remote Keyboard**
+* Select a text entry  disable the option **Handle remote keys only when editing** in the plugin's settings
 
 ## Uncommon Problems
 ### Interference with Other Equipment
