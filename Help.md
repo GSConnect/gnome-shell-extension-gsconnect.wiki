@@ -13,7 +13,6 @@
   * [Interference with Other Equipment](#interference-with-other-equipment)
 * [Detected Problems](#detected-problems)
   * [Network Error](#LanError)
-  * [Proxy Error](#ProxyError)
   * [PulseAudio Error](#GvcError)
 
 
@@ -212,12 +211,6 @@ GSConnect requires ports **1716-1764** for **TCP and UDP**. This error means ano
     ```sh
     $ killall -9 kdeconnectd
     ```
-
-<h3 id="ProxyError">Proxy Error</h3>
-
-This error means a connection failed to connect or authenticate with the network proxy. As a rule, neither GSConnect nor KDE Connect ([#376187](https://bugs.kde.org/show_bug.cgi?id=376187)) will use the system proxy.
-
-If you require GSConnect to open connections through the system proxy, please open a [New Issue][new-issue] and be prepared to help test.
 
 <h3 id="GvcError">PulseAudio Error</h3>
 
