@@ -34,6 +34,7 @@ Application Options:
   --ring                              Ring
   --share-file=<filepath|URI>         Share File
   --share-link=<URL>                  Share Link
+  --share-text=<text>                 Share Text
   -v, --version                       Show release version
   --display=DISPLAY                   X display to use
 ```
