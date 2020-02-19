@@ -9,6 +9,7 @@
   * [Remote Input Doesn't Work](#remote-input-doesnt-work)
   * [Remote Keyboard Not Active](#remote-keyboard-not-active)
   * [Contacts Don't Sync](#contacts-dont-sync)
+  * [Waiting for Service](#waiting-for-service)
 * [Uncommon Problems](#uncommon-problems)
   * [Interference with Other Equipment](#interference-with-other-equipment)
 * [Detected Problems](#detected-problems)
@@ -161,6 +162,22 @@ In order to send keyboard events to a remote device it must report that the keyb
 * Enable the **KDE Connect Remote Keyboard** virtual keyboard in Android settings
 * Change the current keyboard to **KDE Connect Remote Keyboard**
 * Select a text entry  disable the option **Handle remote keys only when editing** in the plugin's settings
+
+### Waiting for Service
+
+If the [Preferences](Preferences) window displays the message *Waiting for service...*, there are two possible causes:
+
+1. User Extensions are disabled in GNOME Shell
+
+   Occasionally when an extension encounters a fatal error or causes GNOME Shell to crash, **all** User Extensions will be automatically disabled. You can re-enable them in GNOME Tweaks or with the command:
+   ```
+   $ dconf write /org/gnome/shell/disable-user-extensions false
+   ```
+2. The GSConnect service is turned off
+
+   * Open the *User Menu* in the top-right of the screen
+   * Open the *Mobile Settings* submenu
+   * Select the *Turn On* item
 
 ## Uncommon Problems
 ### Interference with Other Equipment
