@@ -5,7 +5,7 @@
 You should always check the output of the `--help` switch, as options may be added or changed between versions.
 
 ```sh
-$ cd ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io/service/
+$ cd ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io/service/daemon.js
 $ ./daemon.js --help
 Usage:
   GSConnect [OPTION…]
