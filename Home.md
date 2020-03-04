@@ -10,17 +10,18 @@
 
 ### Latest News
 
-> ***REMINDER:** v29+ only supports GNOME 3.34. There will be no further releases supporting older versions and we will not be accepting bug reports for versions of GNOME prior to 3.34.*
+> ***REMINDER:** GSConnect only supports the current stable version of GNOME. There will be no further releases supporting older versions and thus we will not be accepting bug reports for these versions.*
 
-* **2020-01-22 -** [**v31**](../releases/tag/v31) has been reviewed and is available on [extensions.gnome.org][ego]
+* **2020-03-03 -** [**v32**](../releases/tag/v32) has been reviewed and is available on [extensions.gnome.org][ego]
 
-  Notable changes since v30 include:
+  **NOTE:** **v32** will be the last release supporting GNOME 3.34. The first version supporting GNOME 3.36 will be the upcoming **v33**.
 
-  * Fix for experimental ondemand XWayland
-  * Aggressive unpairing on authentication failure
-  * Replace libfolks with evolution-data-server for Desktop Contacts
-  * Fix some notifications without icons
-  * Fix undefined/missing addresses in Messaging
+  Notable changes since v31 include:
+
+  * Fixes for Shell UI & animations
+  * Fixes for some contact names causing breakages
+  * Fix some quirks for remote media players
+  * Improve some UX in preferences and dialogs
 
 More details in the [release notes](../releases).
 
