@@ -23,7 +23,7 @@ This page contains an extensive list of features available in GSConnect. However
   * [System Battery](#system-battery)
   * [URI Handlers](#uri-handlers)
 * **[Extensions](#extensions)**
-  * [Files Extension (Nautilus)](#files-extension-nautilus)
+  * [Files Extension (Nautilus/Nemo)](#files-extension)
   * [WebExtension (Chrome & Firefox)](#webextension-chrome---firefox)
 
 ## Device Features
@@ -116,7 +116,7 @@ The Share Plugin allows you send and receive files or links. Received files will
 
 ![Share Dialog][share-chooser-dialog]
 
-If you have support for the [Files Extension (Nautilus)](#files-extension-nautilis), you may also send files (but not directories) from the file browser context menu.
+If you have support for the [Files Extension](#files-extension) (Nautilus or Nemo), you may also send files (but not directories) from the file browser context menu.
 
 ### SMS
 
@@ -187,13 +187,13 @@ GSConnect can serve as a handler to open several types of URIs. The behaviour is
 
 ## Extensions
 
-### Files Extension (Nautilus)
+### Files Extension
     
-If supported, a list of devices that can receive files will be added to the Files (Nautilus) context menu. Clicking on a device will send the currently selected files to that device.
+If supported, a list of devices that can receive files will be added to the context menu in Files (Nautilus) or Nemo. Clicking on a device will send the currently selected files to that device.
 
 ![Files Integration][files-integration]
 
-In order for the extension to work, you must have [`nautilus-python`](Installation#files-integration) installed.
+In order for the extension to work, you must have [the Python extension for your file manager](Installation#files-integration) (`nautilus-python` or `nemo-python`) installed.
 
 ### WebExtension (Chrome & Firefox)
 
