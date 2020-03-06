@@ -17,6 +17,7 @@ This page contains an extensive list of features available in GSConnect. However
   * [SFTP](#sftp)
   * [Share](#share)
   * [SMS](#sms)
+    * [SMS Input](#sms-input)
   * [Telephony](#telephony)
 * **[Desktop Integration](#desktop-integration)**
   * [Desktop Contacts](#desktop-contacts)
@@ -128,19 +129,25 @@ The Messaging window may use contacts from either the [Contacts](#contacts) plug
 
 ![Messaging - Contacts List][messaging-contacts]
 
+#### SMS Input
+
+When composing SMS messages, the input field supports the following text entry features:
+* Insert newline characters by typing <kbd>Shift</kbd>+<kbd>Enter</kbd> (displays as **⮠**)
+* Insert Emoji (👍️💯️🍇️☃️🐶️) characters using any of the following...
+  1. Right-click on the input field and select "Insert Emoji"
+  1. Type the Emoji name between `:` characters: <code>:<var>name</var>:</code>
+     (e.g. `:dog:` becomes 🐶️)
+  1. Type `:` followed by a few letters of the name, to see a list of possible matches.
+
+#### SMS Legacy
+
 For users with [devices that still don't support SMS history](../issues/320), there is an experimental legacy-mode available:
 
 ![Messaging - Contacts (Legacy)][messaging-legacy-contacts] ![Messaging - Conversation (Legacy)][messaging-legacy-conversation]
 
-Currently, you must enable the legacy interface manually for each device:
-  
-```
-# List device id's
-dconf read /org/gnome/shell/extensions/gsconnect/devices
+The legacy interface can be enabled in a paired device's Advanced settings, in the Experimental section at the end of the list:
 
-# Enable legacy mode
-dconf write /org/gnome/shell/extensions/gsconnect/device/<device-id>/plugin/sms/legacy true
-```
+![Settings - SMS Legacy][settings-sms-legacy]
 
 ### Telephony
 
@@ -218,6 +225,7 @@ The WebExtension allows you to either open links directly in your device's brows
 [messaging-conversation]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/messaging-conversation.png
 [messaging-legacy-contacts]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/messaging-legacy-contacts.png
 [messaging-legacy-conversation]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/messaging-legacy-conversation.png
+[settings-sms-legacy]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-sms-legacy.png
 
 [notification-repliable]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/notification-repliable.png
 [notification-repliable-dialog]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/notification-repliable-dialog.png
