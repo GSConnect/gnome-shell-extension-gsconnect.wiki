@@ -132,6 +132,7 @@ The Messaging window may use contacts from either the [Contacts](#contacts) plug
 #### SMS Input
 
 When composing SMS messages, the input field supports the following text entry features:
+* Type <kbd>Enter</kbd> to send your message, or click the send icon in the input field.
 * Insert newline characters by typing <kbd>Shift</kbd>+<kbd>Enter</kbd> (displays as **⮠**)
 * Insert Emoji (👍️💯️🍇️☃️🐶️) characters using any of the following...
   1. Right-click on the input field and select "Insert Emoji"
