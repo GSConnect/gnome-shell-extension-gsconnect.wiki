@@ -200,7 +200,7 @@ If supported, a list of devices that can receive files will be added to the cont
 
 ![Files Integration][files-integration]
 
-In order for the extension to work, you must have [the Python extension for your file manager](Installation#files-integration) (`nautilus-python` or `nemo-python`) installed.
+In order for the extension to work, you must have [the Python extension for your file manager](Installation#files-integration-nautilus--nemo-) (`nautilus-python` or `nemo-python`) installed.
 
 ### WebExtension (Chrome & Firefox)
 
