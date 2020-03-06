@@ -84,7 +84,7 @@ Some *optional* features require additional software that must be installed by u
 
 This is ***NOT REQUIRED*** to share files or browse remote filesystems.
   
-  | Distribution  | Required Packages                                      |
+  | Distribution  | Required Package(s)                                    |
   |---------------|--------------------------------------------------------|
   | Arch          | `python-nautilus`                                      |
   | Debian/Ubuntu | `python-nautilus`, `gir1.2-nautilus-3.0`               |
@@ -94,9 +94,10 @@ This is ***NOT REQUIRED*** to share files or browse remote filesystems.
 
 `nemo-python` is ***REQUIRED*** to share files from **Nemo**.
 
-| Distribution  | Required Packages                                      |
-  |---------------|--------------------------------------------------------|
-  | Debian/Ubuntu | `nemo-python`, `gir1.2-nemo-3.0`               |
+  | Distribution  | Required Package(s)               |
+  |---------------|-----------------------------------|
+  | Debian/Ubuntu | `nemo-python`, `gir1.2-nemo-3.0`  |
+  | Fedora        | `nemo-python`                     |
 
 ### Desktop Contacts
 
