@@ -12,6 +12,14 @@
 
 > ***REMINDER:** GSConnect only supports the current stable version of GNOME. There will be no further releases supporting older versions and thus we will not be accepting bug reports for these versions.*
 
+* **2020-03-09 -** [**v34**](../releases/tag/v34) has been reviewed and is available on [extensions.gnome.org][ego]
+
+  Notable changes since v33 include:
+
+  * Remove redundant *Do Not Disturb* feature
+  * Refactor MPRIS support to use static proxies
+  * Smooth auto-scrolling in the Messaging Window
+
 * **2020-03-04 -** [**v33**](../releases/tag/v33) has been reviewed and is available on [extensions.gnome.org][ego]
 
   **NOTE:** **v33** will be the last release supporting GNOME 3.34. The first version supporting GNOME 3.36 will be the upcoming **v34**.
