@@ -18,21 +18,6 @@
 
   * Fix remote commands not working
 
-* **2020-03-22 -** [**v35**](../releases/tag/v35) has been reviewed and is available on [extensions.gnome.org][ego]
-
-  Notable changes since v34 include:
-
-  * Fix MPRIS players not syncing
-  * Remove more deprecated code
-
-* **2020-03-09 -** [**v34**](../releases/tag/v34) has been reviewed and is available on [extensions.gnome.org][ego]
-
-  Notable changes since v33 include:
-
-  * Remove redundant *Do Not Disturb* feature
-  * Refactor MPRIS support to use static proxies
-  * Smooth auto-scrolling in the Messaging Window
-
 * **2020-03-04 -** [**v33**](../releases/tag/v33) has been reviewed and is available on [extensions.gnome.org][ego]
 
   **NOTE:** **v33** is the last release supporting GNOME 3.34
