@@ -12,6 +12,12 @@
 
 > ***REMINDER:** GSConnect only supports the current stable version of GNOME. There will be no further releases supporting older versions and thus we will not be accepting bug reports for these versions.*
 
+* **2020-03-27 -** [**v36**](../releases/tag/v36) has been reviewed and is available on [extensions.gnome.org][ego]
+
+  Notable changes since v35 include:
+
+  * Fix remote commands not working
+
 * **2020-03-22 -** [**v35**](../releases/tag/v35) has been reviewed and is available on [extensions.gnome.org][ego]
 
   Notable changes since v34 include:
