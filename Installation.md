@@ -44,6 +44,8 @@ If you are having trouble connecting a device, please see the **[Help](Help)** p
 
 ## Install from Zip
 
+> ***ATTENTION:** GSConnect only supports the latest stable release of GNOME. For older versions, download at [extensions.gnome.org][ego-install].*
+
 1. **Download the [Latest Release][latest-release]**
 
    The GNOME Extensions website reviews all submissions and often distributes an older version.
@@ -62,6 +64,8 @@ If you are having trouble connecting a device, please see the **[Help](Help)** p
    * **Wayland:** Log out and log in.
 
 ## Install from Git
+
+> ***ATTENTION:** GSConnect from git only supports the latest stable release of GNOME.*
 
 You can build or install from git with [Meson](http://mesonbuild.com). You might need to install `libglib2.0-dev` and `meson` before:
 
