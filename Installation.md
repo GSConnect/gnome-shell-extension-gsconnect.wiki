@@ -8,7 +8,12 @@
 
 ## Dependencies
 
-GSConnect only requires and supports the latest, stable release of GNOME Shell. It does **NOT** depend on the KDE Connect desktop application and **WILL NOT WORK** with it installed.
+> *GSConnect **DOES NOT** depend on the KDE Connect desktop application and **WILL NOT WORK** with it installed.*
+
+GSConnect has very few dependencies, other than GNOME Shell itself:
+
+1. The latest, stable release of GNOME Shell
+2. The `openssl` binary for certificate generation
 
 For other Gtk based desktops, such as XFCE or Budgie, please see [KDE Connect Indicator](https://github.com/Bajoja/indicator-kdeconnect).
 
