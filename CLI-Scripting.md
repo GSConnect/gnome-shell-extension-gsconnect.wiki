@@ -39,17 +39,6 @@ Application Options:
   --display=DISPLAY                   X display to use
 ```
 
-## Add to `PATH`
-
-It may be convenient to link to the `daemon.js` script, if you have `~/.local/bin` setup in your `PATH`:
-
-```sh
-$ ln -sf  ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io/service/ \
-          ~/.local/bin/gsconnect-cli
-$ gsconnect-cli --help
-...
-```
-
 ## Commands Plugin
 
 When running a script with the *Commands* plugin, several environment variables are available to ease scripting:
