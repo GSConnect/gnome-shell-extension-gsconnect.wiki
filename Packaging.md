@@ -6,7 +6,9 @@ GSConnect uses a complete meson build that can produce a user Zip or system pack
 
 ### Dependencies
 
-The only true dependency of GSConnect is `gnome-shell >= 3.34`, so packagers can decide what they consider required or optional dependencies. Each feature below lists the precise shared objects (`.so`), typelibs (`.typelib`) or binaries required, and briefly describes what plugin or functionality requires it.
+The only true dependencies of GSConnect are `gnome-shell >= 3.36` and `openssl`. All dependant libraries are dependencies of `gnome-shell` and most distributions ship `openssl` by default (except Fedora Silverblue).
+
+Each feature below lists the precise shared objects (`.so`), typelibs (`.typelib`) or binaries required, and briefly describes what plugin or functionality requires it.
 
 * **Contacts Integration (`evolution-data-server`)**
 
