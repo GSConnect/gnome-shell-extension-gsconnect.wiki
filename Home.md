@@ -12,11 +12,14 @@
 
 > ***REMINDER:** GSConnect only supports the current stable version of GNOME. There will be no further releases supporting older versions and thus we will not be accepting bug reports for these versions.*
 
-* **2020-03-27 -** [**v36**](../releases/tag/v36) has been reviewed and is available on [extensions.gnome.org][ego]
+* **2020-04-16 -** [**v37**](../releases/tag/v37) has been reviewed and is available on [extensions.gnome.org][ego]
 
-  Notable changes since v35 include:
+  Notable changes since v36 include:
 
-  * Fix remote commands not working
+  * Add option to restore media phone for calls
+  * Fix error message when `openssl` is missing
+  * Total shell notifications limited to 10
+  * Fix command-line parsing of `--message`
 
 * **2020-03-04 -** [**v33**](../releases/tag/v33) has been reviewed and is available on [extensions.gnome.org][ego]
 
