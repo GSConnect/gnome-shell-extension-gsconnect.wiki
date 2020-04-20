@@ -150,9 +150,14 @@ Some phone models (especially Samsung) and SMS apps (especially Signal) either d
 
 ### Remote Input Doesn't Work
 
-As of v28, remote mouse and keyboard input is only support on X11/Xorg or Wayland on distributions that support Mutter's RemoteDesktop interface.
+As of v28, *Remote Input* is only supported on X11 and Wayland with Mutter's RemoteDesktop interface.
 
-Up to and including Ubuntu 19.10, remote input is **NOT SUPPORTED** in Wayland. This is not a bug in GSConnect.
+The following distributions **DO NOT** support *Remote Input* on Wayland:
+
+  * Debian (with GNOME 3.36)
+  * Ubuntu (all versions)
+
+This is not a bug in GSConnect.
 
 ### Remote Keyboard Not Active
 
