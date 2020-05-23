@@ -93,7 +93,7 @@ To completely remove a device and all its settings, open the [device preferences
 
 To completely remove GSConnect, all files and settings run following commands *in order* from the command-line:
 
-    gnome-shell-extension-tool -d gsconnect@andyholmes.github.io
+    gnome-extensions uninstall gsconnect@andyholmes.github.io
     rm -rf ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io
     rm -rf ~/.cache/gsconnect
     rm -rf ~/.config/gsconnect
