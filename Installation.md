@@ -36,6 +36,8 @@ For other Gtk based desktops, such as XFCE or Budgie, please see [KDE Connect In
 4. **Swipe down to refresh and you should see your device**
 
    ![GSConnect & KDE Connect Android][gsconnect-android]
+
+If you see *Waiting for service...* instead of a list of devices, check the [Help](Help#waiting-for-service) page.
    
 5. **Tap on <kbd>**GSConnect**</kbd> and then tap <kbd>**REQUEST PAIRING**</kbd>**
 
