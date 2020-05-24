@@ -184,6 +184,8 @@ If the [Preferences](Preferences) window displays the message *Waiting for servi
    * Open the *Mobile Settings* submenu
    * Select the *Turn On* item
 
+If all else fails, try restarting Gnome Shell (e.g. logout then login)
+
 ## Uncommon Problems
 ### Interference with Other Equipment
 
