@@ -12,14 +12,12 @@
 
 > ***REMINDER:** GSConnect only supports the current stable version of GNOME. There will be no further releases supporting older versions and thus we will not be accepting bug reports for these versions.*
 
-* **2020-05-14 -** [**v38**](../releases/tag/v38) has been reviewed and is available on [extensions.gnome.org][ego]
+* **2020-06-22 -** [**v39**](../releases/tag/v39) has been reviewed and is available on [extensions.gnome.org][ego]
 
-  Notable changes since v37 include:
+  Notable changes since v38 include:
 
-  * Fix duplicated notifications and broken icons for some apps
-  * Mousepad Plugin: support IBus input
-  * Fix libdir detection on Debian Sid
-  * Fix some media players not being removed properly
+  * Fix remote input
+  * Group messaging improvements
 
 * **2020-03-04 -** [**v33**](../releases/tag/v33) has been reviewed and is available on [extensions.gnome.org][ego]
 
