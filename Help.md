@@ -170,19 +170,34 @@ In order to send keyboard events to a remote device it must report that the keyb
 
 ### Waiting for Service
 
-If the [Preferences](Preferences) window displays the message *Waiting for service...*, there are two possible causes:
+If the [Preferences](Preferences) window displays the message *Waiting for service...*, there are a few possible causes:
 
-1. User Extensions are disabled in GNOME Shell
+1. The GSConnect service is turned off
+
+   * Open the *User Menu* in the top-right of the screen
+   * Open the *Mobile Settings* submenu
+   * Select the *Turn On* item
+
+2. User Extensions are disabled in GNOME Shell
 
    Occasionally when an extension encounters a fatal error or causes GNOME Shell to crash, **all** User Extensions will be automatically disabled. You can re-enable them in GNOME Tweaks or with the command:
    ```
    $ dconf write /org/gnome/shell/disable-user-extensions false
    ```
-2. The GSConnect service is turned off
 
-   * Open the *User Menu* in the top-right of the screen
-   * Open the *Mobile Settings* submenu
-   * Select the *Turn On* item
+3. The DBus service is not launching
+
+   * Try running the following command in a terminal:
+     ```
+     $ gapplication launch org.gnome.Shell.Extensions.GSConnect
+     ```
+   * If that command returns an error message similar to the following:
+     > error sending Activate message to application: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown:
+     > The name is not activatable
+   * Restart the session DBus:
+     ```
+     $ systemctl --user reload dbus-broker.service
+     ```
 
 If all else fails, try restarting Gnome Shell (e.g. logout then login)
 
