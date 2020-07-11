@@ -161,7 +161,7 @@ This is not a bug in GSConnect.
 
 ### Remote Keyboard Not Active
 
-> ***NOTE:*** Due to an ambiguity in the protocol, the remote device will still report the keyboard as inactive when the *"Handle remote keys only when editing"* preference is disabled. This message can be ignore in that case (See [#892](https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/892)).
+> ***NOTE:*** Due to an ambiguity in the protocol, the remote device will still report the keyboard as inactive when the *"Handle remote keys only when editing"* preference is disabled. This message can be ignored in that case (See [#892](https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/892)).
 
 In order to send keyboard events to a remote device it must report that the keyboard is active. If the remote device is an Android device you must follow these steps:
 
