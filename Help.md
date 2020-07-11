@@ -168,7 +168,7 @@ In order to send keyboard events to a remote device it must report that the keyb
 * Enable the **Receive remote keypresses** plugin in the Android app
 * Enable the **KDE Connect Remote Keyboard** virtual keyboard in Android settings
 * Change the current keyboard to **KDE Connect Remote Keyboard**
-* Select a text entry  disable the option **Handle remote keys only when editing** in the plugin's settings
+* Select a text entry or disable the option **Handle remote keys only when editing** in the plugin's settings
 
 ### Waiting for Service
 
