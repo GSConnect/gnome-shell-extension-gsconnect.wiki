@@ -87,13 +87,12 @@ Please see the [Packaging](Packaging) page if you are interested in packaging GS
 
 <h2 id="dependencies">Optional Features</h2>
 
-Some *optional* features require additional software that must be installed by users.
+Some desktop integration features require additional software not included with GSConnect. These are **not required** to use features in GSConnect.
 
-<h3 id="nautilus">Files Integration (Nautilus & Nemo) </a>
+<h3 id="nautilus">Files Integration (Nautilus & Nemo)</h3>
 
 [Nautilus Extensions][nautilus] is ***REQUIRED*** to share files from **Nautilus**.
 
-This is ***NOT REQUIRED*** to share files or browse remote filesystems.
   
   | Distribution  | Required Package(s)                                    |
   |---------------|--------------------------------------------------------|
@@ -112,11 +111,7 @@ This is ***NOT REQUIRED*** to share files or browse remote filesystems.
 
 ### Desktop Contacts
 
-> ***NOTE:** The following applies to **v31+***
-
 [Evolution Data Server][eds] is ***REQUIRED*** to access contacts in GNOME Online Accounts, Evolution or the local address book.
-
-This is ***NOT REQUIRED*** for the [*Contacts*](Devices#contacts) plugin to sync contacts from Android.
   
   | Distribution  | Required Packages                                                                       |
   |---------------|-----------------------------------------------------------------------------------------|
@@ -125,20 +120,6 @@ This is ***NOT REQUIRED*** for the [*Contacts*](Devices#contacts) plugin to sync
   | Fedora        | `evolution-data-server`                                                                 |
   | Gentoo        | `evolution-data-server`                                                                 |
   | openSUSE      | `typelib-1_0-EBook-1_2`, `typelib-1_0-EBookContacts-1_2`, `typelib-1_0-EDataServer-1_2` |
-
-### Desktop Contacts (Legacy)
-
-[Folks][folks] is ***REQUIRED*** to access contacts in GNOME Online Accounts, Evolution or local address book.
-
-This is ***NOT REQUIRED*** for the [*Contacts*](Devices#contacts) plugin to sync contacts from Android.
-  
-  | Distribution  | Required Packages                                      |
-  |---------------|--------------------------------------------------------|
-  | Arch          | `folks`                                                |
-  | Debian/Ubuntu | `libglib2.0-dev`, `gir1.2-folks-0.6`, `libfolks-eds25` |
-  | Fedora        | `folks`                                                |
-  | Gentoo        | `folks`                                                |
-  | openSUSE      | `typelib-1_0-FolksEds-0_6`                             |
 
 
 [ego-install]: https://extensions.gnome.org/extension/1319/gsconnect/
@@ -154,7 +135,6 @@ This is ***NOT REQUIRED*** for the [*Contacts*](Devices#contacts) plugin to sync
 
 [latest-release]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases/latest
 
-[folks]: https://wiki.gnome.org/Projects/Folks
 [eds]: https://wiki.gnome.org/Apps/Evolution
 [nautilus]: https://wiki.gnome.org/Projects/NautilusPython
 [libcanberra]: http://0pointer.de/lennart/projects/libcanberra/
