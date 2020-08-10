@@ -52,7 +52,7 @@ Please see the **[Help][help]** page before opening a [New Issue][issue]. There 
 **[KDE Connect][kdeconnect]** has a tracker where you can report bugs in the Android app at [bugs.kde.org](https://bugs.kde.org/buglist.cgi?product=kdeconnect).
 
 
-[screenshot]: images/screenshot.png
+[screenshot]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/data/metainfo/image-01.png
 
 [kdeconnect]: https://community.kde.org/KDEConnect
 [google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
