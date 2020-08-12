@@ -15,6 +15,7 @@
 * [Detected Problems](#detected-problems)
   * [Network Error](#LanError)
   * [PulseAudio Error](#GvcError)
+  * [OpenSSL Not Found](#OpenSSLError)
 
 
 ## Connecting an Android device
@@ -243,7 +244,7 @@ Further information [regarding similar issues](https://community.kde.org/KDEConn
 
 ## Detected Problems
 
-> **These problems are automatically detected. Do not edit this section.**
+> **These problems are automatically detected by GSConnect. Do not edit this section.**
 
 <h3 id="LanError">Network Error</h3>
 
@@ -276,6 +277,17 @@ GSConnect uses the PulseAudio bindings shipped with Gnome Shell for volume contr
 If you installed GSConnect from https://extensions.gnome.org or Zip file, please open a [New Issue][new-issue] including your distribution and output of `locate Gvc-1.0.typelib`.
 
 If you installed GSConnect from a distribution package, please file a bug with the package maintainer and reference the [Packaging](Packaging) page.
+
+<h3 id="openssl-error">OpenSSL not found</h3>
+
+GSConnect uses the `openssl` command-line tool to generate TLS certificates and RSA keys. This error means GSConnect could not find OpenSSL, which usually happens for Fedora Silverblue users.
+
+Fedora Silverblue users have reported this can be installed with the following commands:
+
+```sh
+$ sudo rpm-ostree install openssl
+$ sudo systemctl reboot
+```
 
 
 [add-devices-by-ip]: images/kdeconnect-android/add-devices-by-ip.png
