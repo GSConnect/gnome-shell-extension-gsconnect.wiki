@@ -2,31 +2,47 @@
 > 
 > This documentation is meant for distribution packagers. If you encounter a packaging bug with GSConnect, you should file a *downstream* bug report with the distribution or package maintainer.
 
+### Contents
+
+* [Dependencies](#dependencies)
+  * [Contacts Integration](#contacts-integration)
+  * [File Manager Integration](#file-manager-integration)
+  * [Sound Effects](#sound-effects)
+* [`meson` Options](#notes-on-meson-options)
+  * [`firewalld`](#firewalld)
+  * [`gnome_shell_libdir`](#gnome_shell_libdir)
+  * [`gsettings_schemadir`](#gsettings_schemadir)
+  * [`post_install`](#post_install)
+  * [`session_bus_services_dir`](#session_bus_services_dir)
+  * [External Binaries](#external-binaries)
+  * [File Manager Extensions](#file-manager-extensions)
+  * [WebExtension Manifests](#webextension)
+
+
 GSConnect uses a complete meson build that can produce a user Zip or system package.
 
-### Dependencies
+## Dependencies
 
 The only true dependencies of GSConnect are `gnome-shell >= 3.36` and `openssl`. All dependant libraries are dependencies of `gnome-shell` and most distributions ship `openssl` by default (except Fedora Silverblue).
 
-Each feature below lists the precise shared objects (`.so`), typelibs (`.typelib`) or binaries required, and briefly describes what plugin or functionality requires it.
+All features below are optional. Each lists the precise shared objects (`.so`), typelibs (`.typelib`) or binaries required, and briefly describes what plugin or functionality requires it.
 
-* **Contacts Integration (`evolution-data-server`)**
 
-  > ***NOTE:** Prior to v31, GSConnect used a Python3 subprocess to introspect libfolks. The requirements for this were `libgobject-2.0.so.0`, `libfolks-eds.so.25`, `Folks-0.6.typelib`.*
+### Contacts Integration
   
   **REQUIRES:** `EBook-1.2.typelib`, `EBookContacts-1.2.typelib`, `EDataServer-1.2.typelib`
   
-  GSConnect supports integrating desktop contacts using `evolution-data-server`, which can source contacts from GNOME Online Accounts, Evolution and other providers.
+  GSConnect supports integrating desktop contacts using `evolution-data-server`, which can source contacts from GNOME Online Accounts, Evolution and other providers. Typically GNOME Shell ships with the required TypeLib files, except on distributions that package them separately (eg. Ubuntu).
   
-* **Files Integration (`nautilus-python`)**
+### File Manager Integration
   
   **REQUIRES:** `Nautilus-3.0.typelib`, `libnautilus-python.so`
 
-  GSConnect includes a Nautilus extension written using the Python bindings allowing files to be sent from the context menu of selected items.
+  GSConnect includes a Nautilus (Files) extension written using the Python bindings allowing files to be sent from the context menu of selected items.
 
-  See the `meson` notes for `--nautilus` below for more information.
+  See the `meson` notes for [File Browser Extensions](#file-browser-extensions) below for more information.
 
-* **Sound Effects (`libgsound` or `libcanberra`)**
+### Sound Effects
   
   **REQUIRES:** `GSound-1.0.typelib` or `canberra-gtk-play`
   
@@ -36,9 +52,18 @@ Each feature below lists the precise shared objects (`.so`), typelibs (`.typelib
   
   The **Find My Phone** plugin loops a sound effect when receiving a location request.
 
-### Notes on `meson` Options
+
+## Notes on `meson` Options
 
 If you need additional build options to package GSConnect for your distribution, consider opening a [New Issue](../issues/new) describing your requirements before maintaining a downstream patch. If the required changes don't break compatibility for another packager, they will probably be approved.
+
+### `firewalld`
+
+* **`-Dfirewalld=false`**
+
+  Default is `false`. If `true` a [firewalld](https://firewalld.org/) service file will be installed to `PREFIX/LIBDIR/firewalld/services`. The service requires ports `1716` (UDP & TCP) and `1739-1764` (TCP & UDP) for full functionality.
+
+### `gnome_shell_libdir`
 
 * **`-Dgnome_shell_libdir=PATH`**
 
@@ -48,7 +73,11 @@ If you need additional build options to package GSConnect for your distribution,
   GNOME_SHELL_LIBDIR/gnome-shell/Gvc-1.0.typelib
   ```
 
-  When installed as a user extension *`PREFIX/LIBDIR`* is inferred from `gjs`'s GIRepository search path. When building as a system package, GSConnect will fallback to this behaviour if `GNOME_SHELL_LIBDIR/gnome-shell/Gvc-1.0.typelib` is not found at runtime.
+  When installed as a user extension *`PREFIX/LIBDIR`* is inferred from `gjs`'s GIRepository search path.
+
+  When building as a system package, this option **MUST** be correctly defined for volume control support.
+
+### `gsettings_schemadir`
 
 * **`-Dgsettings_schemadir=PATH`**
 
@@ -58,9 +87,13 @@ If you need additional build options to package GSConnect for your distribution,
   GSETTINGS_SCHEMADIR/gschemas.compiled
   ```
 
+### `post_install`
+
 * **`-Dpost_install=false`**
 
   Default is `false`. If `true` the script `meson/post-install.sh` will be run at the end of the `install` target. Currently, this compiles the GSchemas in `GSETTINGS_SCHEMADIR` using `glib-compile-schemas`.
+
+### `session_bus_services_dir`
   
 * **`-Dsession_bus_services_dir=PATH`**
 
@@ -68,12 +101,16 @@ If you need additional build options to package GSConnect for your distribution,
   
   When installed as a user extension the service file is installed to `XDG_DATA_HOME/dbus-1/services/` by the Shell extension when it is loaded (not enabled/disabled). When building as a system package the default is to check `pkg-config`, then fallback back to `PREFIX/DATADIR/dbus-1/services`.
 
+### External Binaries
+
   <!-- NOTE: TWO SPACES after each item, to create a line break in MarkDown -->
 * **`-Dopenssl_path=openssl`**  
   **`-Dsshadd_path=ssh-add`**  
   **`-Dsshkeygen_path=ssh-keygen`**
 
-   When building as a system package, each option will override the default behaviour of searching `PATH` when spawning an external process. In other words, the default is the executable name (eg. `sshfs`), but may be overriden with an absolute path to the executable (eg. `/usr/bin/sshfs`).
+   When building as a system package, each option will override the default behaviour of searching `PATH` when spawning an external process. In other words, the default is the executable name (eg. `openssl`), but may be overriden with an absolute path to the executable (eg. `/usr/bin/openssl`).
+
+### File Manager Extensions
 
   <!-- NOTE: TWO SPACES after each item, to create a line break in MarkDown -->
 * **`-Dnautilus=true`**  
@@ -96,6 +133,8 @@ If you need additional build options to package GSConnect for your distribution,
   ```
 
   Although there is currently no build target for producing a separate package for the Nautilus or Nemo extensions, if that's appropriate for your distribution you are welcome to do so. The extensions depend on the `nautilus-python` / `nemo-python` file manager extension framework, and only require access to the Session DBus and translations.
+
+### WebExtension Manifests
 
 * **`-Dwebextension=true`**
 
@@ -129,5 +168,3 @@ If you need additional build options to package GSConnect for your distribution,
   CHROMIUM_NMHDIR/org.gnome.shell.extensions.gsconnect.json
   MOZILLA_NMHDIR/org.gnome.shell.extensions.gsconnect.json
   ```
-
-[packagekit-js]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/blob/master/src/service/ui/packagekit.js
