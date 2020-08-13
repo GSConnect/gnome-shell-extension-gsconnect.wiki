@@ -148,7 +148,7 @@ For users with [devices that still don't support SMS history](../issues/320), th
 
 The legacy interface can be enabled in a paired device's Advanced settings, in the Experimental section at the end of the list:
 
-![Settings - SMS Legacy][settings-sms-legacy]
+![Settings - SMS Legacy][settings-device-advanced-experimental]
 
 ### Telephony
 
@@ -226,7 +226,7 @@ The WebExtension allows you to either open links directly in your device's brows
 [messaging-conversation]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/messaging-conversation.png
 [messaging-legacy-contacts]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/messaging-legacy-contacts.png
 [messaging-legacy-conversation]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/messaging-legacy-conversation.png
-[settings-sms-legacy]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-sms-legacy.png
+[settings-device-advanced-experimental]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-advanced-experimental.png
 
 [notification-repliable]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/notification-repliable.png
 [notification-repliable-dialog]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/notification-repliable-dialog.png
