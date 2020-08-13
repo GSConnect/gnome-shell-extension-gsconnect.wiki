@@ -14,8 +14,8 @@
 * **[Preferences](Preferences)**
   * [Devices](Devices)
   * [Plugins](Devices#plugins)
+* **[Packaging](Packaging)**
 * **[Translating](Translating)**
 * **[Contributing](Contributing)**
   * [Design](Design)
-  * [Packaging](Packaging)
   * [Theming](Theming)
