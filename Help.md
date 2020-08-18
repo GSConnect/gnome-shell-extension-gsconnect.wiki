@@ -290,12 +290,12 @@ $ sudo systemctl reboot
 ```
 
 
-[add-devices-by-ip]: images/kdeconnect-android/add-devices-by-ip.png
-[settings-connect-to]: images/gsconnect/settings-connect-to.png
-[settings-refresh]: images/gsconnect/settings-refresh.png
-[settings]: images/gsconnect/settings.png
-[gsconnect-android]: images/gsconnect/gsconnect-android.png
-[settings-log]: images/gsconnect/settings-generate-support-log.png
+[add-devices-by-ip]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/kdeconnect-android/add-devices-by-ip.png
+[settings-connect-to]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-connect-to.png
+[settings-refresh]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-refresh.png
+[settings]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings.png
+[gsconnect-android]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/gsconnect-android.png
+[settings-log]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-generate-support-log.png
 
 [wayland-atspi]: https://wiki.gnome.org/Accessibility/Wayland
 
