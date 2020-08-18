@@ -60,7 +60,7 @@ kdeconnec 18839 andrew   19u  IPv6 2394913      0t0  UDP *:1716
 
 The safest way to ensure `kdeconnectd` (Desktop KDEConnect) is not running, is to uninstall it from your system. Users have [reported][issue-901] in the past that GSConnect fails to find devices even when `kdeconnectd` wasn't running but installed.
 
-If you still experience issues, read our [Uncommon Problems][#uncommon-problems]. If that doesn't help, you can always open a [New Issue][new-issue]. For that, we'd like you to [generate a support log](#generate-support-log) to attach to the new issue.
+If you still experience issues, read our [Uncommon Problems](#uncommon-problems). If that doesn't help, you can always open a [New Issue][new-issue]. For that, we'd like you to [generate a support log](#generate-support-log) to attach to the new issue.
 
 ## Generate Support Log
 
