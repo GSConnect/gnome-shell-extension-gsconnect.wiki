@@ -31,7 +31,7 @@ For other Gtk based desktops, such as XFCE or Budgie, please see [KDE Connect In
 
 3. **Open the App and tap <kbd>**⊕ Pair new device**</kbd> in the sidebar**
 
-   <img src="images/kdeconnect-android/main-sidebar.png" width="300" />
+   <img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/kdeconnect-android/main-sidebar.png" width="300" />
 
 4. **Swipe down to refresh and you should see your device**
 
@@ -41,7 +41,7 @@ If you see *Waiting for service...* instead of a list of devices, check the [Hel
    
 5. **Tap on <kbd>**GSConnect**</kbd> and then tap <kbd>**REQUEST PAIRING**</kbd>**
 
-   <img src="images/kdeconnect-android/device-request-pairing.png" width="300" />
+   <img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/kdeconnect-android/device-request-pairing.png" width="300" />
    
 6. **Click <kbd>**Accept**</kbd> in the notification**
 
@@ -55,14 +55,12 @@ If you are having trouble connecting a device, please see the **[Help](Help)** p
 
 1. **Download the [Latest Release][latest-release]**
 
-   The GNOME Extensions website reviews all submissions and often distributes an older version.
+   You may also use a ZIP file provided by a developer. Pre-releases are listed on the [releases][releases] page for those who want to help test.
 
-2. **Extract the extension**
+2. **Install the extension**
     
    ```sh
-   mkdir -p ~/.local/share/gnome-shell/extensions
-   rm -rf ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io
-   unzip -o gsconnect@andyholmes.github.io.zip -d ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io
+   $ gnome-extensions install --force gsconnect@andyholmes.github.io.zip
    ```
 
 3. **Restart Gnome Shell**
@@ -123,17 +121,18 @@ Some desktop integration features require additional software not included with 
 
 
 [ego-install]: https://extensions.gnome.org/extension/1319/gsconnect/
-[ego]: images/gsconnect/ego.png
-[gsconnect-android]: images/gsconnect/gsconnect-android.png
-[pair-notification]: images/gsconnect/pair-notification.png
+[ego]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/ego.png
+[gsconnect-android]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/gsconnect-android.png
+[pair-notification]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/pair-notification.png
 
 [kdeconnect]: https://community.kde.org/KDEConnect
 [google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
 [f-droid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
 
-[pair-new-device]: images/kdeconnect-android/pair-new-device.png
+[pair-new-device]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/kdeconnect-android/pair-new-device.png
 
 [latest-release]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases/latest
+[releases]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases
 
 [eds]: https://wiki.gnome.org/Apps/Evolution
 [nautilus]: https://wiki.gnome.org/Projects/NautilusPython
