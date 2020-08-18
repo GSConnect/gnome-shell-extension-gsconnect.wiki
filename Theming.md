@@ -34,32 +34,6 @@ Of special note is the `.gsconnect-device-button` which is the circular widget w
     * `StBoxLayout.gsconnect-device-status`
       * `StLabel`
 
-#### Do Not Disturb
-
-This dialog generally inherits from the Network Manager dialog (`.nm-dialog`) in Gnome Shell, but provides a top-level class `.gsconnect-dnd-dialog` to make overriding easier. There are also classes for the timer and radio button widgets (currently only used in this dialog):
-
-* `ModalDialog.ModalDialog.gsconnect-dnd-dialog` (inherits from `.nm-dialog`)
-  * `StBoxLayout.nm-dialog-header-hbox`
-    * `StIcon.nm-dialog-header-icon`
-    * `StBoxLayout`
-      * `StLabel.nm-dialog-header`
-      * `StLabel.nm-dialog-subheader`
-    * `StBoxLayout.nm-dialog-content`
-      * `StBoxLayout.gsconnect-radio-list`
-        * `StBoxLayout.gsconnect-radio-button` (Until you turn off...)
-          * `StButton.pager-button`
-            * `StIcon`
-          * `StLabel`
-        * `StBoxLayout.gsconnect-radio-button` (Until 00:00)
-          * `StButton.pager-button`
-            * `StIcon`
-          * `StBoxLayout.gsconnect-dnd-timer`
-            * `StLabel`
-            * `StButton.pager-button`
-              * `StIcon`
-            * `StButton.pager-button`
-              * `StIcon`
-
 #### Tooltips
 
 GSConnect uses custom tooltip widgets with an object hierarchy like so:
