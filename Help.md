@@ -20,47 +20,38 @@
 
 ## Connecting an Android device
 
-1. **Install [KDE Connect][kdeconnect] Android from [Google Play][google-play] or [F-droid][f-droid]**
+If you have not already installed GSConnect and the KDE Connect Android app,
+please see the [Installation](Installation#standard) page instead.
 
-   [<img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/other/google-play-store.png" height="80">][google-play][<img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/other/fdroid-store.png" height="80">][f-droid]
-
-3. **[Install GSconnect](../Installation) and Uninstall KDE connect on your desktop.**
-
-3. **Open the Android App and GSConnect Preferences**
+1. **Open the Android App and GSConnect Preferences**
 
    ![GSConnect & KDE Connect Android][gsconnect-android]
 
-4. **Click <kbd>Refresh</kbd> in GSConnect preferences or the Android app**
+2. **Click <kbd>Refresh</kbd> in GSConnect preferences or the Android app**
 
    ![Service Preferences][settings-refresh]
 
-**If you can't find your phone in the devices list, try connecting with an IP address:**
+3. **Connect to GSConnect by IP**
 
-<img src="images/kdeconnect-android/add-devices-by-ip.png" width="640">
+   <img src="images/kdeconnect-android/add-devices-by-ip.png" width="640">
 
-**Or from within GSConnect:**
+4. **Connect to Android by IP**
 
-![Connect to...][settings-connect-to]
+   ![Connect to...][settings-connect-to]
+   
+5. **Check your Firewall, Route and VPN Settings**
 
-**If that doesn't work, check your Firewall, Proxy, Router and VPN settings** and open ports **1716-1764** for **TCP and UDP** and **allow broadcasts**.
+   The KDE Connect protocol requires ports **1716-1764** for **TCP and UDP** to
+   be open. Auto-discovery requires **UDP broadcasts**.
+   
+   The [KDE Connect wiki][kdeconnect-wiki] has further information about using
+   [OpenVPN][kdeconnect-vpn] and [configuring firewalls][kdeconnect-firewall].
+   
+6. **Open a [New Issue][new-issue]**
 
-If you are still having trouble connecting, make sure once more that KDEConnect is uninstalled on your desktop. If it's installed, make sure it's not running by running:
+   If you are still having trouble connecting, please feel free to open a
+   [New Issue][new-issue].
 
-```
-$ killall -9 kdeconnectd
-```
-
-It's possible that another process is using the necessary `1716` port. Check if there are such processes with:
-
-```
-$ lsof -i :1716
-COMMAND     PID   USER   FD   TYPE  DEVICE SIZE/OFF NODE NAME
-kdeconnec 18839 andrew   19u  IPv6 2394913      0t0  UDP *:1716
-```
-
-The safest way to ensure `kdeconnectd` (Desktop KDEConnect) is not running, is to uninstall it from your system. Users have [reported][issue-901] in the past that GSConnect fails to find devices even when `kdeconnectd` wasn't running but installed.
-
-If you still experience issues, read our [Uncommon Problems](#uncommon-problems). If that doesn't help, you can always open a [New Issue][new-issue]. For that, we'd like you to [generate a support log](#generate-support-log) to attach to the new issue.
 
 ## Generate Support Log
 
@@ -296,6 +287,10 @@ $ sudo systemctl reboot
 [settings]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings.png
 [gsconnect-android]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/gsconnect-android.png
 [settings-log]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-generate-support-log.png
+
+[kdeconnect-wiki]: https://userbase.kde.org/KDEConnect
+[kdeconnect-vpn]: https://userbase.kde.org/KDEConnect#Running_KDE_Connect_over_OpenVPN
+[kdeconnect-firewall]: https://userbase.kde.org/KDEConnect#Troubleshooting
 
 [wayland-atspi]: https://wiki.gnome.org/Accessibility/Wayland
 
