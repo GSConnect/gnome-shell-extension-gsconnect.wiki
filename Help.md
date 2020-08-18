@@ -299,7 +299,7 @@ $ sudo systemctl reboot
 
 [wayland-atspi]: https://wiki.gnome.org/Accessibility/Wayland
 
-[new-issue]: https://github.com/NixOS/nixpkgs/issues/new?assignees=&labels=0.kind%3A+bug&template=bug_report.md
+[new-issue]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/new/choose
 [dconf-editor]: https://wiki.gnome.org/Projects/dconf#GUI_editor
 [kdeconnect]: https://community.kde.org/KDEConnect
 [google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
