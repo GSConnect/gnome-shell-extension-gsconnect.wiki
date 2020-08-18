@@ -5,6 +5,7 @@
   * [Optional Features](Installation#optional-features)
 * **[Help](Help)**
   * [Connecting an Android Device](Help#connecting-an-android-device)
+  * [Update Error](Help#update-error)
   * [Common Problems](Help#common-problems)
   * [Generate Support Log](Help#generate-support-log)
 * **[Features](Features)**
