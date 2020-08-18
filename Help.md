@@ -9,6 +9,7 @@
   * [Remote Input Doesn't Work](#remote-input-doesnt-work)
   * [Remote Keyboard Not Active](#remote-keyboard-not-active)
   * [Contacts Don't Sync](#contacts-dont-sync)
+  * [Update Error](#update-error)
   * [Waiting for Service](#waiting-for-service)
 * [Uncommon Problems](#uncommon-problems)
   * [Interference with Other Equipment](#interference-with-other-equipment)
@@ -178,6 +179,16 @@ In order to send keyboard events to a remote device it must report that the keyb
 * Change the current keyboard to **KDE Connect Remote Keyboard**
 * Select a text entry or disable the option **Handle remote keys only when editing** in the plugin's settings
 
+### Update Error
+
+Whenever you update an extension from the [Extensions Website][ego], you
+**must** restart GNOME Shell. Even if you uninstall an extension then reinstall
+it, you **must** restart GNOME Shell between those steps.
+
+This is a known issue with the website, with a [pending fix][update-error]. To
+avoid this error allow the [Extensions App][extensions-app] to update your
+extensions, which will notify you when you need to restart GNOME Shell.
+
 ### Waiting for Service
 
 If the [Preferences](Preferences) window displays the message *Waiting for service...*, there are a few possible causes:
@@ -300,5 +311,7 @@ $ sudo systemctl reboot
 [google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
 [f-droid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
 
-[issue-901]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/901
+[ego]: https://extensions.gnome.org/
+[extensions-app]: https://flathub.org/apps/details/org.gnome.Extensions
+[update-error]: https://gitlab.gnome.org/Infrastructure/extensions-web/-/issues/109
 
