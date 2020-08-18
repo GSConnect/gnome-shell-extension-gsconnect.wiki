@@ -22,7 +22,7 @@
 
 1. **Install [KDE Connect][kdeconnect] Android from [Google Play][google-play] or [F-droid][f-droid]**
 
-   [<img src="images/other/google-play-store.png" height="80">][google-play][<img src="images/other/fdroid-store.png" height="80">][f-droid]
+   [<img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/other/google-play-store.png" height="80">][google-play][<img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/other/fdroid-store.png" height="80">][f-droid]
 
 3. **[Install GSconnect](../Installation) and Uninstall KDE connect on your desktop.**
 
@@ -306,3 +306,4 @@ $ sudo systemctl reboot
 [f-droid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
 
 [issue-901]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/901
+
