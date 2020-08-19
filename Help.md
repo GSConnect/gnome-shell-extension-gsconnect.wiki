@@ -181,6 +181,8 @@ In order to send keyboard events to a remote device it must report that the keyb
 
 ### Update Error
 
+![Extensions Website Update Error][ego-update-error]
+
 Whenever you update an extension from the [Extensions Website][ego], you
 **must** restart GNOME Shell. Even if you uninstall an extension then reinstall
 it, you **must** restart GNOME Shell between those steps.
@@ -312,6 +314,7 @@ $ sudo systemctl reboot
 [f-droid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
 
 [ego]: https://extensions.gnome.org/
+[ego-update-error]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/ego-update-error.png
 [extensions-app]: https://flathub.org/apps/details/org.gnome.Extensions
 [update-error]: https://gitlab.gnome.org/Infrastructure/extensions-web/-/issues/109
 
