@@ -43,7 +43,7 @@ $ sudo rpm-ostree install openssl
 $ sudo systemctl reboot
 ```
 
-## PulseAudio Error
+## PulseAudio Not Found
 
 GSConnect uses the PulseAudio bindings included with GNOME Shell for volume
 control features. This error means that GSConnect failed to find
