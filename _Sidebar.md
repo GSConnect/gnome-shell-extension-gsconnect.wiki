@@ -18,5 +18,4 @@
 * **[Packaging](Packaging)**
 * **[Translating](Translating)**
 * **[Contributing](Contributing)**
-  * [Design](Design)
   * [Theming](Theming)
