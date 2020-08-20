@@ -1,8 +1,11 @@
-This page contains an extensive list of features available in GSConnect. However, this content and screenshots are not guaranteed to be up to date, not all features are available for all devices or desktop sessions and some features are dependant on the remote device supporting them.
+This page contains an extensive list of features available in GSConnect.
+
+Note that the content is not guaranteed to be up to date and not all features
+are available for all setups.
 
 ### Contents
 
-* **[Device Features](#device-features)**
+* **[Plugins](#Plugins)**
   * [Battery](#battery)
   * [Clipboard](#clipboard)
   * [Contacts](#contacts)
@@ -27,7 +30,14 @@ This page contains an extensive list of features available in GSConnect. However
   * [Files Extension (Nautilus/Nemo)](#files-extension)
   * [WebExtension (Chrome & Firefox)](#webextension-chrome---firefox)
 
-## Device Features
+
+## Plugins
+
+All supported plugins are enabled by default and can be disabled in the
+**Advanced** page, even if unpaired. This allows you to restrict a device's
+permissions before giving it access.
+
+![Device Settings - Plugins][settings-device-advanced-plugins]
 
 ### Battery
 
@@ -70,8 +80,11 @@ disabled if you wish to use contacts from GNOME Online Accounts or Evolution.
 
 ### Find My Phone
 
-Allows you to make a remote device ring to help quickly locate it. It also
-allows remote devices to do the same.
+The *Find My Phone* plugin allows you to make a device ring to help quickly
+locate it.
+
+This can be used to make a remote device ring, as well as allowing a remote
+device to do the same.
 
 ### Mousepad
 
@@ -94,8 +107,7 @@ in Wayland.
 
 ### MPRIS
 
-The Media Player Control plugin allows sharing control of media players between
-devices.
+The *MPRIS* plugin allows sharing control of media players between devices.
 
 ![Device Settings - MPRIS][settings-device-mpris]
 
@@ -111,11 +123,18 @@ interface to control remote media players.
 
 ### Notification
 
-Allows you to sync notifications between two devices, with options for what
-notifications to forward. Notification setting in GNOME Control Center will take
-precedence when deciding whether to forward notifications.
+The *Notification* plugin allows syncing notifications between devices.
 
 ![Notifications Settings][settings-device-notifications]
+
+There are options to control what applications will have their notifications
+forwarded, but note that notification settings in GNOME Settings will take
+precedence.
+
+Additionally, you can configure GSConnect to only forward notificatons when you
+are not using your desktop by disabling the *Share When Active* option.
+
+#### Repliable Notifications
 
 Supporting devices may send notifications that allow replying, such as Telegram
 and most SMS apps. These notifications will have a <kbd>Reply</kbd> button:
@@ -137,17 +156,17 @@ are currently not working (See [#410](../issues/410)).
 
 ### Photo
 
-Allows you to send a request to open the default camera application on the
-remote device. If a photo is taken and accepted it will be transferred to the
-local device.
+The *Photo* plugin allows you to send a request to open the default camera
+application on the remote device. If a photo is taken and accepted it will be
+transferred to the local device.
 
-Received photos are saved in `$XDG_PICTURES_DIR`, which is `~/Pictures` by
-default.
+Received photos are saved in `$XDG_PICTURES_DIR`, which by default is
+`~/Pictures` for English-speaking users.
 
 ### Ping
 
-Allows you to send and receive pings to/from remote devices, with an optional
-message. Currently there is no user interface for sending pings.
+The *Ping* plugin allows device to send and receive non-descript notifications,
+with an optional message. Currently there is no user interface for sending pings.
 
 ### Presentation
 
@@ -257,13 +276,18 @@ For most distributions the required libraries will be installed with the `evolut
 
 ### Keyboard Shortcuts
 
-The extension allows you to assign keyboard shortcuts to device actions.
+GSConnect allows you to assign keyboard shortcuts for some device actions.
 
 ![Device Settings - Keyboard Shortcuts][settings-device-keyboard-shortcuts]
 
-* Extension shortcuts will be rejected if already registered for another device function or by the GNOME Settings
-* A keyboard shortcut set in GNOME Settings will override an extension shortcut **without warning**
-* Extension shortcuts are bound to the *global* GNOME Shell area and will override *local* window shortcuts **without warning**
+Note that:
+
+* Extension shortcuts will be rejected if already registered for another device
+  function or by the GNOME Settings
+* A keyboard shortcut set in GNOME Settings will override an extension shortcut
+  **without warning**
+* Extension shortcuts are bound to the *global* GNOME Shell area and will
+  override *local* window shortcuts **without warning**
 
 ### URI Handlers
 
@@ -311,6 +335,7 @@ The WebExtension allows you to either open links directly in your device's brows
 [settings-device-telephony]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-telephony.png
 [settings-device-keyboard-shortcuts]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-keyboard-shortcuts.png
 [settings-device-advanced]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-advanced.png
+[settings-device-advanced-plugins]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-advanced-plugins.png
 
 [shell-user-menu-device]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/shell-user-menu-device.png
 

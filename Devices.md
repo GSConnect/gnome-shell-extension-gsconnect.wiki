@@ -10,8 +10,8 @@ All supported plugins are enabled by default and can be disabled in the **Advanc
 
 ![Device Settings - Plugins][settings-device-advanced-plugins]
 
-See the [Features](Features#device-features) page for descriptions of what each
-plugin does.
+See the [Features](Features#plugins) page for descriptions of what each plugin
+does.
 
 
 [pipewire]: https://pipewire.org/
