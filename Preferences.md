@@ -18,9 +18,6 @@ If set to *User Menu*, the *Mobile Devices* section of the User Menu will be ext
 
 ![Device User Menu Entry][shell-user-menu-device]
 
-### Do Not Disturb
-
-The *Do Not Disturb* feature of GSConnect is a *local feature* only. It **will not** affect the status of the remote device, as this is not supported by the KDE Connect protocol.
 
 [settings-menu]: images/gsconnect/settings-menu.png
 [shell-panel-device]: images/gsconnect/shell-panel-device.png
