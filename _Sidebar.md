@@ -19,3 +19,4 @@
 * **[Translating](Translating)**
 * **[Contributing](Contributing)**
   * [Theming](Theming)
+* **[Acknowledgements](Acknowledgements)**
