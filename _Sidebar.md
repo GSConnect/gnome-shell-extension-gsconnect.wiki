@@ -1,5 +1,6 @@
 * **[Home](Home)**
 * **[Installation](Installation)**
+  * [Standard](Installation#standard)
   * [Install from Zip](Installation#install-from-zip)
   * [Install from Git](Installation#install-from-git)
   * [Optional Features](Installation#optional-features)
