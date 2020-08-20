@@ -15,7 +15,6 @@
   * [Extensions (File Manager, Web Browser)](Features#extensions)
   * [CLI Scripting](CLI-Scripting)
 * **[Preferences](Preferences)**
-  * [Devices](Devices)
 * **[Packaging](Packaging)**
 * **[Translating](Translating)**
 * **[Contributing](Contributing)**
