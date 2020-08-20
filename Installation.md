@@ -20,7 +20,7 @@ GSConnect has very few dependencies, other than GNOME Shell itself:
 
 1. **Install GSConnect from the [GNOME Shell Extensions website][ego-install]**
 
-   ![ego][ego]
+   ![GSConnect on the Extensions Website][ego-screenshot]
 
 2. **Install [KDE Connect][kdeconnect] Android from [Google Play][google-play] or [F-Droid][f-droid]**
 
@@ -120,7 +120,7 @@ Some desktop integration features require additional software not included with 
 
 
 [ego-install]: https://extensions.gnome.org/extension/1319/gsconnect/
-[ego]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/ego.png
+[ego-screenshot]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/ego.png
 [gsconnect-android]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/gsconnect-android.png
 [pair-notification]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/pair-notification.png
 

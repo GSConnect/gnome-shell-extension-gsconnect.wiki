@@ -21,7 +21,7 @@ This page contains an extensive list of features available in GSConnect. However
   * [Telephony](#telephony)
 * **[Desktop Integration](#desktop-integration)**
   * [Desktop Contacts](#desktop-contacts)
-  * [System Battery](#system-battery)
+  * [Keyboard Shortcuts](#keyboard-shortcuts)
   * [URI Handlers](#uri-handlers)
 * **[Extensions](#extensions)**
   * [Files Extension (Nautilus/Nemo)](#files-extension)
@@ -31,93 +31,176 @@ This page contains an extensive list of features available in GSConnect. However
 
 ### Battery
 
-Allows you to monitor the battery level and charging state of a remote device, as well as report local power statistics. A low battery notification will be shown if the device requests it, which may have a button allowing you to ring the device.
+The *Battery* plugin allows devices to report their battery level, charging
+state and warn about low battery states.
+
+![Device Settings - Battery][settings-device-battery]
+
+A device can be configured to show a notification when the battery level is low
+or charging has completed. If the *Find My Phone* plugin is enabled, the
+notifications will have a button allowing you to ring the device.
+
+If the remote device supports it, you may report the local battery statistics as
+well.
 
 ### Clipboard
 
-Allows you to sync the desktop and remote device clipboard content (**text** only). You can choose the direction of automatic sync and assign keyboard shortcuts to "push" and "pull" the current clipboard content.
+The *Clipboard* plugin allows devices to sync clipboard content (currently text
+only).
+
+![Device Settings - Clipboard][settings-device-clipboard]
+
+You can choose the direction of automatic sync and assign keyboard shortcuts to
+"push" and "pull" the current clipboard content.
 
 ### Contacts
 
-Supporting devices (currently only KDE Connect Android) can provide contacts in [VCard 2.1 format](https://tools.ietf.org/html/rfc6350), which are cached by GSConnect in JSON format in the file `$XDG_CACHE_HOME/gsconnect/<device-id>/contacts.json`.
+The *Contacts* plugin allows devices to share the local address book in the
+[VCard 2.1 format](https://tools.ietf.org/html/rfc6350).
 
-Contacts are used by the [Telephony](#telephony) plugin when receiving calls and the [SMS](#sms) plugin when using the messaging app. Phone numbers are used exactly as reported by the device, which may not be in a locale appropriate format (See [#342](../issues/342) and [#380](../issues/380)).
+Contacts are used by the [SMS](#sms) plugin when using the messaging app. Phone
+numbers are used exactly as reported by the device, which may not be in a locale
+appropriate format (See [#342](../issues/342) and [#380](../issues/380)).
 
 ![Messaging - Contacts List][messaging-contacts]
 
-If a device has the [Contacts](#contacts) plugin enabled it will take precedence over [Desktop Contacts](#desktop-contacts). Therefore this plugin should be disabled if you wish to use contacts from GNOME Online Accounts or Evolution.
+If a device has the [Contacts](#contacts) plugin enabled it will take precedence
+over [Desktop Contacts](#desktop-contacts). Therefore this plugin should be
+disabled if you wish to use contacts from GNOME Online Accounts or Evolution.
 
 ### Find My Phone
 
-Allows you to make a remote device ring to help quickly locate it. It also allows remote devices to do the same.
+Allows you to make a remote device ring to help quickly locate it. It also
+allows remote devices to do the same.
 
 ### Mousepad
 
-Allows a remote device to control the desktop mouse and keyboard. This plugin is also used by the Presentation Remote.
+The *Mousepad* plugin allows sharing control of the mouse and keyboard between
+devices.
 
-This plugin is **disabled on Wayland** ([Accessibility + Wayland](https://wiki.gnome.org/Accessibility/Wayland)).
+![Device Settings - Mouse & Keyboard][settings-device-mousepad]
+
+If *Mouse & Keyboard* is enabled in the *Sharing* page, remote devices will be
+allowed to send keypresses and control the mouse pointer.
+
+![Keyboard Input Dialog][mousepad-keyboard-input-dialog]
+
+Allows a remote device to control the desktop mouse and keyboard. This plugin is
+also used by the Presentation Remote.
+
+This plugin is only available in X11 sessions and Wayland sessions with
+[Pipewire][pipewire] support. As of Ubuntu 20.04 this plugin is not supported
+in Wayland.
 
 ### MPRIS
 
-The Media Player Control plugin allows remote devices to control local MPRIS2 capable media players on your desktop.
+The Media Player Control plugin allows sharing control of media players between
+devices.
+
+![Device Settings - MPRIS][settings-device-mpris]
+
+If *Media Players* is enabled in the *Sharing* page, MPRISv2 media players on
+your desktop will be available for remote devices to control. If the remote
+device is an Android device, they may be controlled from a media notification or
+the KDE Connect media player remote.
+
+Media players reported by a remote device will be exported as local MPRISv2
+players if the *MPRIS* plugin is enabled, and will be available as GNOME Shell
+media player notifications. Other applications may also use the MPRISv2
+interface to control remote media players.
 
 ### Notification
 
-Allows you to sync notifications between two devices, with options for what notifications to forward. Notification setting in GNOME Control Center will take precedence when deciding whether to forward notifications.
+Allows you to sync notifications between two devices, with options for what
+notifications to forward. Notification setting in GNOME Control Center will take
+precedence when deciding whether to forward notifications.
 
 ![Notifications Settings][settings-device-notifications]
 
-Supporting devices may send notifications that allow replying, such as Telegram and most SMS apps. These notifications will have a <kbd>Reply</kbd> button:
+Supporting devices may send notifications that allow replying, such as Telegram
+and most SMS apps. These notifications will have a <kbd>Reply</kbd> button:
 
 ![Notification - Repliable][notification-repliable]
 
-Clicking on the <kbd>Reply</kbd> button will allow you to type a response directly in the notification:
+Clicking on the <kbd>Reply</kbd> button will allow you to type a response
+directly in the notification:
 
 ![Notification - Quick Reply][notification-repliable-quickreply]
 
-Clicking on the body of the notification will open a simple dialog you can use to type a response:
+Clicking on the body of the notification will open a simple dialog you can use
+to type a response:
 
 ![Notification - Dialog][notification-repliable-dialog]
 
-Since kdeconnect-android-1.10.1 some users have reported repliable notifications are currently not working (See [#410](../issues/410)).
+Since kdeconnect-android-1.10.1 some users have reported repliable notifications
+are currently not working (See [#410](../issues/410)).
 
 ### Photo
 
-Allows you to send a request to open the default camera application on the remote device. If a photo is taken and accepted it will be transferred to the local device.
+Allows you to send a request to open the default camera application on the
+remote device. If a photo is taken and accepted it will be transferred to the
+local device.
 
-Received photos are saved in `$XDG_PICTURES_DIR`, which is `~/Pictures` by default.
+Received photos are saved in `$XDG_PICTURES_DIR`, which is `~/Pictures` by
+default.
 
 ### Ping
 
-Allows you to send and receive pings to/from remote devices, with an optional message. Currently there is no user interface for sending pings.
+Allows you to send and receive pings to/from remote devices, with an optional
+message. Currently there is no user interface for sending pings.
 
-### Presenter
+### Presentation
 
-Allows you to use a supporting remote device as a "laser pointer" for the local device, usually with the rotation sensors. Currently, GSConnect uses this to move the mouse on the desktop.
+The *Presentation* plugin allows you to use the specialized presentation remote
+in KDE Connect Android to control presentations and slides.
+
+By using the rotation sensors in your phone, you can move the mouse pointer
+around the screen like a "laser pointer".
+
+See the [*Mousepad*](#mousepad) plugin for details about what distributions
+support this feature.
 
 ### Run Commands
 
-Allows you define local commands that can be executed by remote devices and execute remote commands defined by remote devices. The commands are run with `/bin/sh -c`. See also [CLI Scripting](CLI-Scripting).
+Allows you define local commands that can be executed by remote devices and
+execute remote commands defined by remote devices. The commands are run with
+`/bin/sh -c`. See also [CLI Scripting](CLI-Scripting).
 
 ![Commands Settings][settings-device-commands]
 
+If a device becomes unpaired, it is assumed the device is not longer trusted
+and all commands launched by it will be stopped.
+
 ### SFTP
 
-Supporting devices (currently only KDE Connect Android) can expose their file systems for access over SFTP. As of v19 GSConnect supports mounting file systems with either `sshfs` or GVFS (experimental). `sshfs` will first be checked and if not available GSConnect will fall back to using GVFS.
+The *SFTP* plugin allows you to browser files on a remote device. Supporting
+devices (currently only KDE Connect Android) must be configured to export a
+directory for this feature to work.
 
-GSConnect will attempt to mount remote file systems automatically if the [SFTP](#sftp) plugin is enabled and the remote device supports it. It can be mounted using the menu action otherwise.
+GSConnect will attempt to mount remote file systems automatically if the
+*SFTP* plugin is enabled and the remote device supports it. It can be mounted by
+using the menu action otherwise.
 
 ![Device - User Menu][shell-user-menu-device]
 
-There are a number of known issues with SFTP/SSHFS on Android; See the [bugs posted on the KDE Connect bug tracker](https://bugs.kde.org/buglist.cgi?quicksearch=kdeconnect%20sftp) before opening an issue.
+There are a number of known issues with SFTP/SSHFS on Android. Please see the
+[bugs posted on the KDE Connect bug tracker][kdec-sftp-issues] before opening an
+issue.
 
 ### Share
 
-The Share Plugin allows you send and receive files or links. Received files will be saved in Downloads.
+The *Share* plugin allows devices to send and receive files, links and text.
+
+![Device Settings - Share][settings-device-share]
+
+You may configure each device to refuse uploaded files or save received files in
+a specific directory.
 
 ![Share Dialog][share-chooser-dialog]
 
-If you have support for the [Files Extension](#files-extension) (Nautilus or Nemo), you may also send files (but not directories) from the file browser context menu.
+If you have support for the [Files Extension](#files-extension) (Nautilus or
+Nemo), you may also send files (but not directories) from the file browser
+context menu.
 
 ### SMS
 
@@ -152,9 +235,15 @@ The legacy interface can be enabled in a paired device's Advanced settings, in t
 
 ### Telephony
 
-Notifies you of incoming and in progress phone calls. Notifications for incoming calls will allow you to mute the ringer. You can choose to automatically adjust the system volume and pause playing media when the phone is ringing or answered.
+The *Telephony* plugin allows a remote phone to notify you of events like
+incoming and missed calls. Notifications for incoming calls will allow you to
+mute the ringer.
 
 ![Telephony Settings][settings-device-telephony]
+
+You can choose to automatically adjust the system volume and pause playing media
+when the phone is ringing or answered.
+
 
 ## Desktop Integration
 
@@ -166,18 +255,15 @@ GSConnect can use Evolution Data Server (GNOME Online Account, local address boo
 
 For most distributions the required libraries will be installed with the `evolution-data-server` package. Please see the [required dependencies table](Installation#desktop-contacts) for your distribution.
 
-### Media Players
+### Keyboard Shortcuts
 
-Not yet supported.
+The extension allows you to assign keyboard shortcuts to device actions.
 
-### Notifications
+![Device Settings - Keyboard Shortcuts][settings-device-keyboard-shortcuts]
 
-* Notification Forwarding
-* Repliable Notifications
-
-### System Battery
-
-UPower for laptop batteries and UPS devices.
+* Extension shortcuts will be rejected if already registered for another device function or by the GNOME Settings
+* A keyboard shortcut set in GNOME Settings will override an extension shortcut **without warning**
+* Extension shortcuts are bound to the *global* GNOME Shell area and will override *local* window shortcuts **without warning**
 
 ### URI Handlers
 
@@ -214,8 +300,14 @@ The WebExtension allows you to either open links directly in your device's brows
 ![Web Browser Integration][webextension-screenshot]
 
 [settings-device-sharing]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-sharing.png
+[settings-device-battery]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-battery.png
+[settings-device-clipboard]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-clipboard.png
 [settings-device-commands]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-commands.png
+[settings-device-keyboard-shortcuts]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-keyboard-shortcuts.png
+[settings-device-mousepad]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-mousepad.png
+[settings-device-mpris]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-mpris.png
 [settings-device-notifications]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-notifications.png
+[settings-device-share]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-share.png
 [settings-device-telephony]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-telephony.png
 [settings-device-keyboard-shortcuts]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-keyboard-shortcuts.png
 [settings-device-advanced]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-advanced.png
@@ -228,6 +320,8 @@ The WebExtension allows you to either open links directly in your device's brows
 [messaging-legacy-conversation]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/messaging-legacy-conversation.png
 [settings-device-advanced-experimental]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/settings-device-advanced-experimental.png
 
+[mousepad-keyboard-input-dialog]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/mousepad-keyboard-input-dialog.png
+
 [notification-repliable]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/notification-repliable.png
 [notification-repliable-dialog]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/notification-repliable-dialog.png
 [notification-repliable-quickreply]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/notification-repliable-quickreply.png
@@ -239,3 +333,6 @@ The WebExtension allows you to either open links directly in your device's brows
 [chrome]: https://chrome.google.com/webstore/detail/gsconnect/jfnifeihccihocjbfcfhicmmgpjicaec
 [firefox]: https://addons.mozilla.org/en-US/firefox/addon/gsconnect/
 [webextension-screenshot]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/extensions/webextension-screenshot.png
+
+[pipewire]: https://pipewire.org/
+[kdec-sftp-issues]: https://bugs.kde.org/buglist.cgi?quicksearch=kdeconnect%20sftp
