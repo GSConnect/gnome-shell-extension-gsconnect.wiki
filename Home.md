@@ -4,7 +4,7 @@
 
 ## Overview
 
-**[KDE Connect][kdeconnect]** allows devices to securely share content like notifications or files and other features like SMS messaging and remote control. The KDE Connect team has applications for Linux, BSD, Android, Sailfish, Windows and probably even a [Pizza Box][pizza-box].
+**[KDE Connect][kdeconnect]** allows devices to securely share content like notifications or files and other features like SMS messaging and remote control. The KDE Connect team has applications for Linux, BSD, Android, Sailfish, macOS and Windows.
 
 **[GSConnect][ego]** is a complete implementation of KDE Connect especially for GNOME Shell with Nautilus, Chrome and Firefox integration. It does not rely on the KDE Connect desktop application and will not work with it installed.
 
@@ -12,12 +12,13 @@
 
 > ***REMINDER:** GSConnect only supports the current stable version of GNOME. There will be no further releases supporting older versions and thus we will not be accepting bug reports for these versions.*
 
-* **2020-06-22 -** [**v39**](../releases/tag/v39) has been reviewed and is available on [extensions.gnome.org][ego]
+* **2020-08-15 -** [**v41**](../releases/tag/v41) has been reviewed and is available on [extensions.gnome.org][ego]
 
-  Notable changes since v38 include:
-
-  * Fix remote input
-  * Group messaging improvements
+  Notable changes since v39 include:
+  * MPRIS Plugin: fix duplicated remote players
+  * Share Plugin: allow all URI schemes
+  * Mousepad Plugin: ignore remote keyboard state
+  * Shell Extension: initial support for GNOME Shell 3.38
 
 * **2020-03-04 -** [**v33**](../releases/tag/v33) has been reviewed and is available on [extensions.gnome.org][ego]
 
@@ -36,11 +37,11 @@ More details in the [release notes](../releases).
 
 New users may want to follow the **[Installation Instructions][install]** in the Wiki. There are browser extensions available for both Chrome/Chromium and Firefox:
 
-   [<img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extensions-badge/master/get-it-on-ego.svg?sanitize=true" alt="Get it on GNOME Extensions" height="100" align="middle">][ego] [<img src="images/other/chrome-extension.png" align="middle" hspace="12"/>][chrome] [<img src="images/other/firefox-addon.png" align="middle">][firefox]
+   [<img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extensions-badge/master/get-it-on-ego.svg?sanitize=true" alt="Get it on GNOME Extensions" height="100" align="middle">][ego] [<img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/other/chrome-extension.png" align="middle" hspace="12"/>][chrome] [<img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/other/firefox-addon.png" align="middle">][firefox]
 
 **[KDE Connect][kdeconnect]** develops the apps for Android and [Sailfish (OpenRepos.net)][open-repos].
 
-   [<img src="images/other/google-play-store.png" height="80">][google-play][<img src="images/other/fdroid-store.png" height="80">][f-droid]
+   [<img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/other/google-play-store.png" height="80">][google-play][<img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/other/fdroid-store.png" height="80">][f-droid]
 
 ### Getting Help
 
@@ -54,12 +55,10 @@ Please see the **[Help][help]** page before opening a [New Issue][issue]. There 
 
 [screenshot]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/data/metainfo/image-01.png
 
-[kdeconnect]: https://community.kde.org/KDEConnect
+[kdeconnect]: https://userbase.kde.org/KDEConnect
 [google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
 [f-droid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
 [open-repos]: https://openrepos.net/content/piggz/kde-connect
-[pizza-box]: https://wikipedia.org/wiki/Pizza_box_form_factor
-[indicator-kdeconnect]: https://github.com/Bajoja/indicator-kdeconnect
 
 [ego]: https://extensions.gnome.org/extension/1319/gsconnect/
 [releases]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases
