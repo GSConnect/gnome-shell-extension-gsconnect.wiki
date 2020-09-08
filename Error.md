@@ -9,6 +9,8 @@ GSConnect does not require the KDE Connect desktop application and will not work
 with it installed. If KDE Connect is installed, you should stop the process and
 uninstall it.
 
+Once the conflicting application is stopped, you must restart the service before you can connect to other devices.
+
 #### Check if KDE Connect is running
 
 ```sh
