@@ -1,15 +1,13 @@
 :warning: **These problems are automatically detected by GSConnect. Do not edit this page.** :warning: 
 
-## Network Error
+## Port already in use
 
-GSConnect requires ports **1716-1764** for **TCP and UDP**. This error means
-another program is using those ports, usually KDE Connect (`kdeconnectd`).
+GSConnect requires port **1716** for **TCP and UDP** to discover devices. This
+error means another program is using this port, usually KDE Connect.
 
-GSConnect does not require the KDE Connect desktop application and will not work
-with it installed. If KDE Connect is installed, you should stop the process and
-uninstall it.
-
-Once the conflicting application is stopped, you must restart the service before you can connect to other devices.
+If KDE Connect is installed, you should stop the process and uninstall it. Once
+the conflicting application is stopped, you must restart the service before you
+can connect to other devices.
 
 #### Check if KDE Connect is running
 
