@@ -12,13 +12,14 @@
 
 > ***REMINDER:** GSConnect only supports the current stable version of GNOME. There will be no further releases supporting older versions and thus we will not be accepting bug reports for these versions.*
 
-* **2020-08-15 -** [**v41**](../releases/tag/v41) has been reviewed and is available on [extensions.gnome.org][ego]
+* **2020-09-21 -** [**v43**](../releases/tag/v43) has been reviewed and is available on [extensions.gnome.org][ego]
 
-  Notable changes since v39 include:
-  * MPRIS Plugin: fix duplicated remote players
-  * Share Plugin: allow all URI schemes
-  * Mousepad Plugin: ignore remote keyboard state
-  * Shell Extension: initial support for GNOME Shell 3.38
+  **NOTE:** **v43** is the last release supporting GNOME 3.36
+
+  Notable changes since v42 include:
+  * Fixes for GNOME 3.38
+  * Fix for SFTP mounting
+  * Fix for menu location when used with other extensions
 
 * **2020-03-04 -** [**v33**](../releases/tag/v33) has been reviewed and is available on [extensions.gnome.org][ego]
 
