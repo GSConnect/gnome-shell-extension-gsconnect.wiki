@@ -12,6 +12,10 @@
 
 > ***REMINDER:** GSConnect only supports the current stable version of GNOME. There will be no further releases supporting older versions and thus we will not be accepting bug reports for these versions.*
 
+* **2020-10-02 -** GSConnect is looking for a new maintainer
+
+  Interested parties should comment on [Issue #989](https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/989).
+
 * **2020-09-21 -** [**v43**](../releases/tag/v43) has been reviewed and is available on [extensions.gnome.org][ego]
 
   **NOTE:** **v43** is the last release supporting GNOME 3.36
