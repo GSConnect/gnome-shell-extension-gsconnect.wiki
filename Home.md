@@ -10,11 +10,14 @@
 
 ### Latest News
 
-> ***REMINDER:** GSConnect only supports the current stable version of GNOME. There will be no further releases supporting older versions and thus we will not be accepting bug reports for these versions.*
+> ***GSConnect is looking for a new maintainer! See [Issue #989](https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/989)***
 
-* **2020-10-02 -** GSConnect is looking for a new maintainer
+* **2020-10-27 -** [**v44**](../releases/tag/v44) has been reviewed and is available on [extensions.gnome.org][ego]
 
-  Interested parties should comment on [Issue #989](https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/989).
+  Notable changes since v43 include:
+  * Fix pairing notification
+  * Fix messaging window
+  * Fix `--share-uri` CLI option
 
 * **2020-09-21 -** [**v43**](../releases/tag/v43) has been reviewed and is available on [extensions.gnome.org][ego]
 
