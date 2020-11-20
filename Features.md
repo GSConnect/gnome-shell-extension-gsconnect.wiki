@@ -223,7 +223,7 @@ context menu.
 
 ### SMS
 
-If the [SMS](#sms) plugin is enabled you will be to send and receive SMS messages from supporting devices using the Messaging window.
+If the [SMS](#sms) plugin is enabled you will be able to send and receive SMS messages from supporting devices using the Messaging window.
 
 ![Messaging - Conversation][messaging-conversation]
 
