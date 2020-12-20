@@ -10,6 +10,8 @@
 
 ### Latest News
 
+GSConnect is now under the GitHub organisation GSConnect. Get in touch if you want to be involved!
+
 > ***GSConnect is looking for a new maintainer! See [Issue #989](https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/989)***
 
 * **2020-10-27 -** [**v44**](../releases/tag/v44) has been reviewed and is available on [extensions.gnome.org][ego]
