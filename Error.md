@@ -33,15 +33,28 @@ $ kill -15 `lsof -t -i UDP:1716`
 ## OpenSSL not found
 
 GSConnect uses OpenSSL to generate TLS certificates and RSA keys. This error
-means GSConnect could not find `openssl`, which usually only happens for Fedora
-Silverblue users.
+means GSConnect could not find `openssl`.
 
-Fedora Silverblue users have reported this can be installed with `rpm-ostree`:
+Some distributions do not include OpenSSL by default.
+
+<details>
+<summary>Fedora</summary>
+
+```sh
+$ sudo dnf install openssl
+```
+
+</details>
+
+<details>
+<summary>Fedora Silverblue</summary>
 
 ```sh
 $ sudo rpm-ostree install openssl
 $ sudo systemctl reboot
 ```
+
+</details>
 
 ## PulseAudio Not Found
 
