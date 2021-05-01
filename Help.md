@@ -13,6 +13,8 @@
   * [Waiting for Service](#waiting-for-service)
 * [Uncommon Problems](#uncommon-problems)
   * [Interference with Other Equipment](#interference-with-other-equipment)
+  * [Firewall or iptables Blocking Port](#firewall-or-iptables-blocking-port)
+  * [Error Loading Extension](#error-loading-extension)
 * [Detected Problems](#detected-problems)
   * [Network Error](#LanError)
   * [PulseAudio Error](#GvcError)
@@ -227,13 +229,13 @@ If all else fails, try restarting Gnome Shell (e.g. logout then login)
 ## Uncommon Problems
 ### Interference with Other Equipment
 
-Some users have reported that KDE Connect broadcasts (UDP Port 1716) can interfere with some equipment. The cause is unknown, but seems to only affect very very network connected devices such as PLCs and WiFi repeaters.
+Some users have reported that KDE Connect broadcasts (UDP Port 1716) can interfere with some equipment. The cause is unknown, but seems to only affect very few network connected devices such as PLCs and Wi-Fi repeaters.
 
 * [#392 Odd interference issue with other equipment](../issues/314)
 * [#389 Devices invisible. Cannot connect anymore, suddenly. (comment)](https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/389#issuecomment-447631588)
 * [KDE Connect Bug #399694](https://bugs.kde.org/show_bug.cgi?id=399694)
 
-### Firewall or `iptables` blocking port
+### Firewall or `iptables` Blocking Port
 
 Some users have reported that even when port 1714 to 1764 are open on firewall, `iptables` still need to be configured to allow connection. If that is the case, execute following commands in terminal  
 ```
@@ -244,7 +246,15 @@ sudo iptables -A OUTPUT -o <your-interface> -p udp --sport 1714:1764 -m state --
 ```
 Where `<your-interface>` is your interface name without brackets, It is first name on `nmcli` or can be found using `ifconfig -a` or with `inet addr` or your network settings in GUI. Note: `iptables` is not persistent by itself, use `iptables-save` and `iptables-restore` (or iptables-persistent on debian/ubuntu based os) to save your rules between reboots.
  
-Further information [regarding similar issues](https://community.kde.org/KDEConnect#I_have_two_devices_running_KDE_Connect_on_the_same_network.2C_but_they_can.27t_see_each_other) can be found on [KDEConnect comunity wiki](https://community.kde.org/KDEConnect#iptables)
+Further information [regarding similar issues](https://community.kde.org/KDEConnect#I_have_two_devices_running_KDE_Connect_on_the_same_network.2C_but_they_can.27t_see_each_other) can be found on [KDEConnect community wiki](https://community.kde.org/KDEConnect#iptables)
+
+### Error Loading Extension
+
+If [GNOME Tweaks](https://gitlab.gnome.org/GNOME/gnome-tweaks) reports "Error loading extension", or executing the command `gnome-extensions info gsconnect@andyholmes.github.io` returns a state of `ERROR`, the GSConnect and GNOME Shell versions installed may not be compatible.
+
+You should check if the version of GSConnect you have installed is compatible with your GNOME Shell.
+
+If GSConnect was installed through a package manager such as `apt`, it's worth noting those distributions are not maintained by the maintainers of this project and may not be up-to-date. In these cases, consider switching to the recommended method of installation.
 
 ## Detected Problems
 
