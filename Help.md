@@ -147,7 +147,7 @@ Some phone models (especially Samsung) and SMS apps (especially Signal) either d
 
 3. **Force Quit the Android App**
 
-   Sometimes the SFTP server in the Android App gets stuck after a number of connections. Force quitting the App from the App Info screen and re-opening it has been know to fix this.
+   Sometimes the SFTP server in the Android App gets stuck after a number of connections. Force quitting the App from the App Info screen and re-opening it has been know to fix this. Rebooting the Android device will have the same effect.
 
 4. **Debug the Android App**
 
