@@ -13,7 +13,7 @@
   * [Waiting for Service](#waiting-for-service)
 * [Uncommon Problems](#uncommon-problems)
   * [Interference with Other Equipment](#interference-with-other-equipment)
-  * [Firewall or iptables Blocking Port](#firewall-or-iptables-blocking-port)
+  * [Firewall Blocking Port](#firewall-blocking-port)
   * [Error Loading Extension](#error-loading-extension)
 * [Detected Problems](#detected-problems)
   * [Network Error](#LanError)
@@ -235,7 +235,28 @@ Some users have reported that KDE Connect broadcasts (UDP Port 1716) can interfe
 * [#389 Devices invisible. Cannot connect anymore, suddenly. (comment)](https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/389#issuecomment-447631588)
 * [KDE Connect Bug #399694](https://bugs.kde.org/show_bug.cgi?id=399694)
 
-### Firewall or `iptables` Blocking Port
+### Firewall Blocking Port
+
+#### nftables
+
+If you are using `nftables`, the modern replacement for `iptables`, some configuration is needed to allow communication over the ports used by KDE Connect.
+
+Edit `/etc/nftables.conf` and add the following rules to the **beginning** of the `input` chain:
+```
+tcp dport 1714-1764 accept comment "allow KDE Connect"
+udp dport 1714-1764 accept comment "allow KDE Connect"
+```
+
+If you are filtering outgoing packets (not applicable to most users), add the following rules to the end of the `output` chain:
+```
+tcp sport 1714-1764 accept comment "allow KDE Connect"
+udp sport 1714-1764 accept comment "allow KDE Connect"
+```
+Then restart to apply the changes.
+
+For more information, see [the nftables wiki](https://wiki.nftables.org/wiki-nftables/index.php/Main_Page) or [the Arch wiki on nftables.](https://wiki.archlinux.org/title/Nftables#Configuration)
+
+#### iptables
 
 Some users have reported that even when port 1714 to 1764 are open on firewall, `iptables` still need to be configured to allow connection. If that is the case, execute following commands in terminal  
 ```
@@ -247,6 +268,14 @@ sudo iptables -A OUTPUT -o <your-interface> -p udp --sport 1714:1764 -m state --
 Where `<your-interface>` is your interface name without brackets, It is first name on `nmcli` or can be found using `ifconfig -a` or with `inet addr` or your network settings in GUI. Note: `iptables` is not persistent by itself, use `iptables-save` and `iptables-restore` (or iptables-persistent on debian/ubuntu based os) to save your rules between reboots.
  
 Further information [regarding similar issues](https://community.kde.org/KDEConnect#I_have_two_devices_running_KDE_Connect_on_the_same_network.2C_but_they_can.27t_see_each_other) can be found on [KDEConnect community wiki](https://community.kde.org/KDEConnect#iptables)
+
+#### Troubleshooting the firewall
+
+If you are experiencing errors and it is unclear whether the firewall is at fault, install `adb` on your computer. Then, enable USB debugging on your Android phone. With the phone connected to the computer via USB, run:
+```
+adb logcat --pid=$(adb shell pidof -s org.kde.kdeconnect_tp)
+```
+This will print error messages from the KDE Connect app itself. If you see `java.net.NoRouteToHostException`, then there is most likely an issue with the firewall.
 
 ### Error Loading Extension
 
