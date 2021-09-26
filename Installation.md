@@ -28,7 +28,7 @@ GSConnect has very few dependencies, other than GNOME Shell itself:
       alt="Get it on F-Droid"
       height="80">][f-droid]
 
-3. **Open the App and tap <kbd>**⊕ Pair new device**</kbd> in the sidebar**
+3. **Open the App and tap <kbd>**⊕ Pair new device**</kbd> in the sidebar. Your two devices must be connected to the same network.**
 
    <img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/kdeconnect-android/main-sidebar.png" width="300" />
 
