@@ -27,7 +27,7 @@ kdeconnec 18839 andrew   19u  IPv6 2394913      0t0  UDP *:1716
 #### Stop the program using the port
 
 ```sh
-$ kill -15 `lsof -t -i UDP:1716`
+$ kill -15 $(lsof -t -i UDP:1716)
 ```
 
 ## OpenSSL not found
