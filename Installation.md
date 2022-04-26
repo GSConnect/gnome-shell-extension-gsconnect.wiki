@@ -15,6 +15,8 @@ GSConnect has very few dependencies, other than GNOME Shell itself:
 1. The latest, stable release of GNOME Shell
 2. The `openssl` binary for certificate generation
 
+On Ubuntu, the GSConnect browser extension requires `gnome-shell-extension-gsconnect-browsers` to be installed.
+
 
 ## Standard
 
