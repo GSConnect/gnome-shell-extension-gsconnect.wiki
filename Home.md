@@ -47,10 +47,9 @@ New users may want to follow the **[Installation Instructions][install]** in the
 
    [<img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extensions-badge/master/get-it-on-ego.svg?sanitize=true" alt="Get it on GNOME Extensions" height="100" align="middle">][ego] [<img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/other/chrome-extension.png" align="middle" hspace="12"/>][chrome] [<img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/other/firefox-addon.png" align="middle">][firefox]
 
-**[KDE Connect][kdeconnect]** develops the apps for Android and [Sailfish (OpenRepos.net)][open-repos].
+**[KDE Connect][kdeconnect]** develops the apps for Android, iOS, and [Sailfish (OpenRepos.net)][open-repos].
 
-   [<img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/other/google-play-store.png" height="80">][google-play][<img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/other/fdroid-store.png" height="80">][f-droid]
-
+   [<img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/other/google-play-store.png" height="80">][google-play][<img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/other/fdroid-store.png" height="80">][f-droid][<img src="http://tejasr.36bit.com/app-store-ios.png" height="80">][appstore-ios]
 ### Getting Help
 
 Please see the **[Help][help]** page before opening a [New Issue][issue]. There is also a IRC/Matrix channel available:
@@ -67,6 +66,7 @@ Please see the **[Help][help]** page before opening a [New Issue][issue]. There 
 [google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
 [f-droid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
 [open-repos]: https://openrepos.net/content/piggz/kde-connect
+[appstore-ios]: https://apps.apple.com/us/app/kde-connect/id1580245991
 
 [ego]: https://extensions.gnome.org/extension/1319/gsconnect/
 [releases]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases
