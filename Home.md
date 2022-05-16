@@ -49,7 +49,7 @@ New users may want to follow the **[Installation Instructions][install]** in the
 
 **[KDE Connect][kdeconnect]** develops the apps for Android, iOS, and [Sailfish (OpenRepos.net)][open-repos].
 
-   [<img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/other/google-play-store.png" height="80">][google-play][<img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/other/fdroid-store.png" height="80">][f-droid][<img src="tejasr.36bit.com/app-store-ios.png" height="80">][appstore-ios]
+   [<img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/other/google-play-store.png" height="80">][google-play][<img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/other/fdroid-store.png" height="80">][f-droid][<img src="https://i.ibb.co/7tNCmJT/app-store-ios.png" height="80">][appstore-ios]
 ### Getting Help
 
 Please see the **[Help][help]** page before opening a [New Issue][issue]. There is also a IRC/Matrix channel available:
