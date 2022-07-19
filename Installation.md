@@ -96,7 +96,7 @@ Some desktop integration features require additional software not included with 
   | Distribution  | Required Package(s)                                    |
   |---------------|--------------------------------------------------------|
   | Arch          | `python-nautilus`                                      |
-  | Debian/Ubuntu | `python-nautilus`, `gir1.2-nautilus-3.0`               |
+  | Debian/Ubuntu | `python3-nautilus`, `gir1.2-nautilus-3.0`               |
   | Fedora        | `nautilus-python`, `nautilus-extensions`               |
   | Gentoo        | `nautilus-python`                                      |
   | openSUSE      | `python-nautilus`                                      |
