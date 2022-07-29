@@ -237,6 +237,15 @@ Some users have reported that KDE Connect broadcasts (UDP Port 1716) can interfe
 
 ### Firewall Blocking Port
 
+#### ufw
+If you are on Ubuntu(Pop!_OS, Linux Mint...) you can enable and use `ufw`:
+```
+sudo ufw enable
+sudo ufw allow 1716:1764/tcp
+sudo ufw allow 1716:1764/udp
+```
+reboot if `ufw` wasnt enabled previously.
+
 #### nftables
 
 If you are using `nftables`, the modern replacement for `iptables`, some configuration is needed to allow communication over the ports used by KDE Connect.
