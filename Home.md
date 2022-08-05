@@ -8,38 +8,15 @@
 
 **[GSConnect][ego]** is a complete implementation of KDE Connect especially for GNOME Shell with Nautilus, Chrome and Firefox integration. It does not rely on the KDE Connect desktop application and will not work with it installed.
 
-### Latest News
+### Project Status
 
-GSConnect is now under the GitHub organisation GSConnect. Get in touch if you want to be involved!
+GSConnect is now under the GitHub organisation [GSConnect][gsconnect-org].
 
-* **2020-10-27 -** [**v44**](../releases/tag/v44) has been reviewed and is available on [extensions.gnome.org][ego]
+Please note, this project has migrated from a developer-driven model to a community-driven model. This means that GSConnect does not have dedicated developers working on new features or bug fixes. Instead, the project relies on contributions from its users and distributions that choose to package it.
 
-  Notable changes since v43 include:
-  * Fix pairing notification
-  * Fix messaging window
-  * Fix `--share-uri` CLI option
+This does not mean the project is unmaintained, but that the maintainers are only here to help triage bug reports, review contributions and release new versions when they have time available. If you are packaging or considering packaging GSConnect for a distribution, you should take this into consideration.
 
-* **2020-09-21 -** [**v43**](../releases/tag/v43) has been reviewed and is available on [extensions.gnome.org][ego]
-
-  **NOTE:** **v43** is the last release supporting GNOME 3.36
-
-  Notable changes since v42 include:
-  * Fixes for GNOME 3.38
-  * Fix for SFTP mounting
-  * Fix for menu location when used with other extensions
-
-* **2020-03-04 -** [**v33**](../releases/tag/v33) has been reviewed and is available on [extensions.gnome.org][ego]
-
-  **NOTE:** **v33** is the last release supporting GNOME 3.34
-
-  Notable changes since v31 include:
-
-  * Fixes for Shell UI & animations
-  * Fixes for some contact names causing breakages
-  * Fix some quirks for remote media players
-  * Improve some UX in preferences and dialogs
-
-More details in the [release notes](../releases).
+If you would like to take a more active role in the development and maintenance of GSConnect, you can start by [triaging new issues][issues], [fixing confirmed issues][help-wanted] and [reviewing contributions][needs-review]. If you need additional permissions for a particular task, you may request them from one of the [current maintainers][people].
 
 ### Getting Started
 
@@ -62,11 +39,17 @@ Please see the **[Help][help]** page before opening a [New Issue][issue]. There 
 
 [screenshot]: https://raw.githubusercontent.com/andyholmes/gnome-shell-extension-gsconnect/master/data/metainfo/image-01.png
 
+[gsconnect-org]: https://github.com/GSConnect
 [kdeconnect]: https://userbase.kde.org/KDEConnect
 [google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
 [f-droid]: https://f-droid.org/packages/org.kde.kdeconnect_tp/
 [open-repos]: https://openrepos.net/content/piggz/kde-connect
 [appstore-ios]: https://apps.apple.com/us/app/kde-connect/id1580245991
+
+[issues]: https://github.com/GSConnect/gnome-shell-extension-gsconnect/issues
+[help-wanted]: https://github.com/GSConnect/gnome-shell-extension-gsconnect/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22
+[needs-review]: https://github.com/GSConnect/gnome-shell-extension-gsconnect/pulls?q=is%3Apr+is%3Aopen+label%3A%22needs+review%22
+[people]: https://github.com/GSConnect/gnome-shell-extension-gsconnect/people
 
 [ego]: https://extensions.gnome.org/extension/1319/gsconnect/
 [releases]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases
