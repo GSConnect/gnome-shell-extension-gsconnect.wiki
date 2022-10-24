@@ -4,6 +4,7 @@
 * **[Standard](#standard)**
 * **[Install from Zip](#install-from-zip)**
 * **[Install from Git](#install-from-git)**
+* **[Install from Nightly Build](#install-from-nightly-build)**
 * **[Optional Features](#optional-features)**
 
 ## Dependencies
@@ -56,7 +57,7 @@ If you are having trouble connecting a device, please see the **[Help](Help)** p
 
 1. **Download the [Latest Release][latest-release]**
 
-   You may also use a ZIP file provided by a developer. Pre-releases are listed on the [releases][releases] page for those who want to help test.
+   You may also use a ZIP file provided by a developer. For instructions on installing the the upcoming release of GSConnect, see [Install from Nightly Build](#install-from-nightly-build).)
 
 2. **Install the extension**
     
@@ -82,7 +83,27 @@ meson _build .
 ninja -C _build install-zip
 ```
 
-Please see the [Packaging](Packaging) page if you are interested in packaging GSConnect for a distribution. 
+Please see the [Packaging](Packaging) page if you are interested in packaging GSConnect for a distribution.
+
+
+## Install from Nightly Build
+
+> ***ATTENTION:** GSConnect only supports the latest stable release of GNOME. For older versions, download at [extensions.gnome.org][ego-install].*
+
+1. **Download the [Latest Nightly][latest-nightly]**
+
+   These builds only receive limited automated testing. For instructions on installing a stable release, see [Install from Zip](#install-from-zip).
+
+2. **Install the extension**
+    
+   ```sh
+   $ gnome-extensions install --force gsconnect@andyholmes.github.io.zip
+   ```
+
+3. **Restart Gnome Shell**
+
+   * **X11/Xorg:** <kbd>Alt</kbd> + <kbd>F2</kbd> then `restart`
+   * **Wayland:** Log out and log in.
 
 <h2 id="dependencies">Optional Features</h2>
 
@@ -133,6 +154,7 @@ Some desktop integration features require additional software not included with 
 [pair-new-device]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/kdeconnect-android/pair-new-device.png
 
 [latest-release]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases/latest
+[latest-nightly]: https://nightly.link/GSConnect/gnome-shell-extension-gsconnect/workflows/main/main/test-build.zip
 [releases]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases
 
 [eds]: https://wiki.gnome.org/Apps/Evolution
