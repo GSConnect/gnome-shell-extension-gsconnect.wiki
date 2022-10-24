@@ -3,6 +3,7 @@
   * [Standard](Installation#standard)
   * [Install from Zip](Installation#install-from-zip)
   * [Install from Git](Installation#install-from-git)
+  * [Install from Nightly Build](Installation#install-from-nightly-build)
   * [Optional Features](Installation#optional-features)
 * **[Help](Help)**
   * [Connecting an Android Device](Help#connecting-an-android-device)
