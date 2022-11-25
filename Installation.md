@@ -154,7 +154,7 @@ Some desktop integration features require additional software not included with 
 [pair-new-device]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/kdeconnect-android/pair-new-device.png
 
 [latest-release]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases/latest
-[latest-nightly]: https://nightly.link/GSConnect/gnome-shell-extension-gsconnect/workflows/main/main/test-build.zip
+[latest-nightly]: https://nightly.link/GSConnect/gnome-shell-extension-gsconnect/workflows/main/main/gsconnect@andyholmes.github.io.zip
 [releases]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/releases
 
 [eds]: https://wiki.gnome.org/Apps/Evolution
