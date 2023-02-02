@@ -278,6 +278,19 @@ Where `<your-interface>` is your interface name without brackets, It is first na
  
 Further information [regarding similar issues](https://community.kde.org/KDEConnect#I_have_two_devices_running_KDE_Connect_on_the_same_network.2C_but_they_can.27t_see_each_other) can be found on [KDEConnect community wiki](https://community.kde.org/KDEConnect#iptables)
 
+#### Firewalld (Fedora)
+##### GUI:
+Open Firewall Configuration `(firewall-config)`. In **Zones ➔ Services**, check the **kde-connect** service. Turn in on if it's not.
+
+Make sure you choose the **"Permanent"** Configuration: option in the drop-down menu at the top, otherwise rebooting will discard your settings changes. 
+
+##### CLI:
+```
+sudo firewall-cmd --permanent --zone=public --add-service=kdeconnect 
+sudo firewall-cmd --reload
+```
+In the above command `--zone=public`, replace `public` with your current zone.
+
 #### Troubleshooting the firewall
 
 If you are experiencing errors and it is unclear whether the firewall is at fault, install `adb` on your computer. Then, enable USB debugging on your Android phone. With the phone connected to the computer via USB, run:
