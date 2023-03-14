@@ -148,8 +148,8 @@ Some desktop integration features require additional software not included with 
 [pair-notification]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/gsconnect/pair-notification.png
 
 [kdeconnect]: https://community.kde.org/KDEConnect
-[google-play]: https://bit.ly/3iEEfED
-[f-droid]: https://bit.ly/3iEEfED
+[google-play]: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
+[f-droid]: https://f-droid.org/en/packages/org.kde.kdeconnect_tp
 
 [pair-new-device]: https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/kdeconnect-android/pair-new-device.png
 
