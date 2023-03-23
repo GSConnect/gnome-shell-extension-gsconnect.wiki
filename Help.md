@@ -231,7 +231,7 @@ If all else fails, try restarting Gnome Shell (e.g. logout then login)
 
 Some users have reported that KDE Connect broadcasts (UDP Port 1716) can interfere with some equipment. The cause is unknown, but seems to only affect very few network connected devices such as PLCs and Wi-Fi repeaters.
 
-* [#392 Odd interference issue with other equipment](../issues/314)
+* [#392 Odd interference issue with other equipment](../issues/392)
 * [#389 Devices invisible. Cannot connect anymore, suddenly. (comment)](https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/389#issuecomment-447631588)
 * [KDE Connect Bug #399694](https://bugs.kde.org/show_bug.cgi?id=399694)
 
