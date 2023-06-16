@@ -54,7 +54,7 @@ for key in waybar:
 
 print(json.dumps(waybar))
 ```
-Install [pydbus](https://pypi.org/project/pydbus/) and test the above script (run `gsconnect` first) to ensure there is no problem.
+Install [pydbus](https://pypi.org/project/pydbus/) and test the above script (run `gsconnect` first) to ensure that there is no problem.
 
 ### Add waybar module
 In this step, we assume that you know how to config `waybar` custom module. If not, see the `waybar` manual page for instructions`
