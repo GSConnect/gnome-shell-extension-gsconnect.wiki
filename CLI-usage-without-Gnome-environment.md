@@ -10,3 +10,48 @@ We can use `gsconnect` without Gnome installed, this page explains how to do it 
 2. Build and install it: `meson build`, `ninja -C build install-zip`;
 3. Creat symbolic link `gsconnect`, for example: `ln -s $HOME/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io/service/daemon.js gsconnect`;
 4. Put `gsconnect` into your PATH.
+
+## Indicator of `gsconnect`
+For example, with `waybar` and `hack nerd` font, one can do the followings.
+
+### Script to fetch `gsconnect` status
+Save the following script as to `~/.config/waybar/gsconnect-status.py`.
+
+```python3
+#! python3
+from pydbus import SessionBus
+import json
+
+session_bus = SessionBus()
+proxy_gsconnect = session_bus.get(
+    'org.gnome.Shell.Extensions.GSConnect',
+    '/org/gnome/Shell/Extensions/GSConnect')
+gsconnect = proxy_gsconnect[
+    'org.freedesktop.DBus.ObjectManager']
+
+waybar = {'text': "", 'tooltip': "", "class": "GSdevices", "types": ""}
+
+icons = {'smartphone-symbolic': "󰄜", "tablet-symbolic": "",
+         'tv-symbolic': "", 'computer-symbolic': ""}
+
+types = []
+devices = gsconnect.GetManagedObjects()
+for dev in devices:
+    devinfo = devices[dev]['org.gnome.Shell.Extensions.GSConnect.Device']
+    if devinfo['Connected']:
+        if devinfo['Paired']:
+            types.append(devinfo['Type'])
+            waybar['text'] += icons[devinfo['IconName']] + ' '
+            waybar['tooltip'] += devinfo['Name'] + '\n'
+        if not devinfo['Paired']:
+            types.append(devinfo['Type'])
+            waybar['text'] += ' ' + ' '
+            waybar['tooltip'] += devinfo['Name'] + '\n'
+
+waybar['types'] = '+'.join(types)
+for key in waybar:
+    waybar[key] = waybar[key].strip()
+
+print(json.dumps(waybar))
+```
+Install [pydbus](https://pypi.org/project/pydbus/) and test the above script (run `gsconnect` first) to ensure there is no problem.
