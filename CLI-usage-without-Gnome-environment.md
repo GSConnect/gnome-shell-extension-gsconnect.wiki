@@ -3,7 +3,8 @@ We can use `gsconnect` without Gnome installed, this page explains how to do it 
 ## Preparations
 1. Build `libgnome-volume-control`, which is a subproject of `gnome-shell` but can be [built independently](https://github.com/JingMatrix/gvc);
 2. Install [ydotool](https://github.com/ReimuNotMoe/ydotool), and start its service: `systemctl start --user ydotool.service`;
-3. Install `wl-type` and `wl-clipboard`.
+3. Install `wl-type` and `wl-clipboard`;
+4. Install `gjs`, which is the runtime of `gsconnect`.
 
 ## Install `gsconnect`
 1. Clone this repo;
