@@ -61,10 +61,10 @@ In this step, we assume that you know how to config `waybar` custom module. If n
 
 1. Create symbolic link: `ln -s $HOME/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io/gsconnect-preferences gsconnect-preferences`;
 2. Put `gsconnect-preferences` into your PATH;
-3. Add `waybar` custom module:
+3. Add `waybar` the custom module:
 ```json
 "custom/gsconnect" : {
-   "format": "{}",
+  "format": "{}",
   "escape": true,
   "exec": "python3 $HOME/.config/waybar/gsconnect-status.py",
   "return-type": "json",
