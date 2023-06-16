@@ -57,7 +57,7 @@ print(json.dumps(waybar))
 Install [pydbus](https://pypi.org/project/pydbus/) and test the above script (run `gsconnect` first) to ensure that there is no problem.
 
 ### Add waybar module
-In this step, we assume that you know how to config `waybar` custom module. If not, see the `waybar` manual page for instructions`
+In this step, we assume that you know how to config `waybar` custom module. If not, see the `waybar` manual page for instructions.
 
 1. Create symbolic link: `ln -s $HOME/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io/gsconnect-preferences gsconnect-preferences`;
 2. Put `gsconnect-preferences` into your PATH;
