@@ -15,6 +15,7 @@
   * [Desktop Integration](Features#desktop-integration)
   * [Extensions (File Manager, Web Browser)](Features#extensions)
   * [CLI Scripting](CLI-Scripting)
+  * [CLI usage without Gnome](CLI-usage-without-Gnome-environment)
 * **[Preferences](Preferences)**
 * **[Packaging](Packaging)**
 * **[Translating](Translating)**
