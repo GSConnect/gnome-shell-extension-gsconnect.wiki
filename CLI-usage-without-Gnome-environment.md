@@ -16,7 +16,7 @@ We can use `gsconnect` without Gnome installed, this page explains how to do it 
 For example, with `waybar` and `hack nerd` font, one can do the following steps.
 
 ### Script to fetch `gsconnect` status
-Save the [following script](https://github.com/JingMatrix/Shell/blob/master/waybar/gsconnect-status.py) to `~/.config/waybar/gsconnect-status.py`.
+Save the [following script](https://github.com/JingMatrix/Shell/blob/master/sway/waybar/gsconnect-status.py) to `~/.config/waybar/gsconnect-status.py`.
 
 ```python3
 #! python3
@@ -58,7 +58,7 @@ print(json.dumps(waybar))
 Install [pydbus](https://pypi.org/project/pydbus/) and test the above script (run `gsconnect` first) to ensure that there is no problem.
 
 ### Add waybar module
-In this step, we assume that you know how to config `waybar` custom module. If not, see the `waybar` manual page for instructions. See the [examplar config](https://github.com/JingMatrix/Shell/blob/master/waybar/config).
+In this step, we assume that you know how to config `waybar` custom module. If not, see the `waybar` manual page for instructions. See the [examplar config](https://github.com/JingMatrix/Shell/blob/master/sway/waybar/config).
 
 1. Create symbolic link: `ln -s $HOME/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io/gsconnect-preferences gsconnect-preferences`;
 2. Put `gsconnect-preferences` into your PATH;
