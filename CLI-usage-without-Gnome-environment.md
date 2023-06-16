@@ -1,0 +1,1 @@
+We can use `gsconnect` without Gnome installed, this page explains how to do it.
