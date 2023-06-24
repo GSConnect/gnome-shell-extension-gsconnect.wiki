@@ -25,9 +25,9 @@ At least on Ubuntu, the GSConnect browser extension requires `gnome-shell-extens
 
    ![GSConnect on the Extensions Website][ego-screenshot]
 
-2. **Enable the Extention on Linux**
+2. **Enable the Extention on Linux side**
 
-      You need to enable it on Ubuntu "Extension Manager": Press the Command key and type `gsconnect`. A window appears with a list of System Extensions. Enable the GSConnect. This step is necessary after installing it on Ubuntu.
+      You need to enable it on GNOME "Extension Manager": Press the Command key and type `gsconnect`. A window appears with a list of System Extensions. Enable the GSConnect. This step is necessary after installing it on GNOME (Ubuntu, etc).
 
 3. **Install [KDE Connect][kdeconnect] Android from [Google Play][google-play] or [F-Droid][f-droid]**
 
@@ -35,21 +35,21 @@ At least on Ubuntu, the GSConnect browser extension requires `gnome-shell-extens
       alt="Get it on F-Droid"
       height="80">][f-droid]
 
-3. **Open the App and tap <kbd>**⊕ Pair new device**</kbd> in the sidebar. Your two devices must be connected to the same network.**
+4. **Open the App and tap <kbd>**⊕ Pair new device**</kbd> in the sidebar. Your two devices must be connected to the same network.**
 
    <img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/kdeconnect-android/main-sidebar.png" width="300" />
 
-4. **Swipe down to refresh and you should see your device**
+5. **Swipe down to refresh and you should see your device**
 
    ![GSConnect & KDE Connect Android][gsconnect-android]
 
 If you see *Waiting for service...* instead of a list of devices, check the [Help](Help#waiting-for-service) page.
    
-5. **Tap on <kbd>**GSConnect**</kbd> and then tap <kbd>**REQUEST PAIRING**</kbd>**
+6. **Tap on <kbd>**GSConnect**</kbd> and then tap <kbd>**REQUEST PAIRING**</kbd>**
 
    <img src="https://github.com/andyholmes/gnome-shell-extension-gsconnect/wiki/images/kdeconnect-android/device-request-pairing.png" width="300" />
    
-6. **Click <kbd>**Accept**</kbd> in the notification**
+7. **Click <kbd>**Accept**</kbd> in the notification**
 
    ![Pair Request][pair-notification]
 
