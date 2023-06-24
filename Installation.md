@@ -27,7 +27,7 @@ At least on Ubuntu, the GSConnect browser extension requires `gnome-shell-extens
 
 2. **Enable the Extention on Linux side**
 
-      You need to enable it on GNOME "Extension Manager": Press the Command key and type `gsconnect`. A window appears with a list of System Extensions. Enable the GSConnect. This step is necessary after installing it on GNOME (Ubuntu, etc).
+      You need to enable it on GNOME "Extension Manager": Press the Command key and type `gsconnect`. A window appears with a list of System Extensions. Enable the GSConnect. This step is necessary after installing it on GNOME (Ubuntu, etc). Although installed in step 1, it may be not enabled.
 
 3. **Install [KDE Connect][kdeconnect] Android from [Google Play][google-play] or [F-Droid][f-droid]**
 
