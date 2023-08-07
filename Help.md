@@ -350,8 +350,8 @@ GSConnect uses the `openssl` command-line tool to generate TLS certificates and 
 Fedora Silverblue users have reported this can be installed with the following commands:
 
 ```sh
-$ sudo rpm-ostree install openssl
-$ sudo systemctl reboot
+$ rpm-ostree install openssl
+$ systemctl reboot
 ```
 
 
