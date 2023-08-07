@@ -50,6 +50,13 @@ $ sudo dnf install openssl
 <summary>Fedora Silverblue</summary>
 
 ```sh
+$ rpm-ostree install openssl
+$ systemctl reboot
+```
+
+⚠️ To attempt to install OpenSSL without rebooting:
+
+```sh
 $ rpm-ostree install -A openssl
 ```
 
