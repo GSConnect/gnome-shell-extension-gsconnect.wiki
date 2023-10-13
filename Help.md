@@ -1,5 +1,10 @@
 * [Connecting an Android Device](#connecting-an-android-device)
 * [Generate Support Log](#generate-support-log)
+* [Firewall Configuration](#firewall-configuration)
+  * [ufw](#ufw)
+  * [nftables](#nftables)
+  * [iptables](#iptables)
+  * [firewalld](#firewalld)
 * [Files and Settings](#file-and-settings)
   * [Where are the files and settings?](#where-are-the-files-and-settings)
   * [How can I reset the settings?](#how-can-i-reset-the-settings)
@@ -109,6 +114,76 @@ To completely remove GSConnect, all files and settings run following commands *i
     rm -rf ~/.cache/gsconnect
     rm -rf ~/.config/gsconnect
     dconf reset -f /org/gnome/shell/extensions/gsconnect/
+
+
+## Firewall Configuration
+### ufw
+
+This firewall is commonly used on Ubuntu based distributions, including Pop!_OS and Linux Mint).
+
+You can enable and use `ufw`(Uncomplicated Firewall):
+```
+sudo ufw enable
+sudo ufw allow 1716:1764/tcp
+sudo ufw allow 1716:1764/udp
+```
+reboot if `ufw` wasnt enabled previously.
+
+### nftables
+
+If you are using `nftables`, the modern replacement for `iptables`, some configuration is needed to allow communication over the ports used by KDE Connect.
+
+Edit `/etc/nftables.conf` and add the following rules to the **beginning** of the `input` chain:
+```
+tcp dport 1714-1764 accept comment "allow KDE Connect"
+udp dport 1714-1764 accept comment "allow KDE Connect"
+```
+
+If you are filtering outgoing packets (not applicable to most users), add the following rules to the end of the `output` chain:
+```
+tcp sport 1714-1764 accept comment "allow KDE Connect"
+udp sport 1714-1764 accept comment "allow KDE Connect"
+```
+Then restart to apply the changes.
+
+For more information, see [the nftables wiki](https://wiki.nftables.org/wiki-nftables/index.php/Main_Page) or [the Arch wiki on nftables.](https://wiki.archlinux.org/title/Nftables#Configuration)
+
+### iptables
+
+Some users have reported that even when port 1714 to 1764 are open on firewall, `iptables` still need to be configured to allow connection. If that is the case, execute following commands in terminal  
+```
+sudo iptables -I INPUT -i <your-interface> -p udp --dport 1714:1764 -m state --state NEW,ESTABLISHED -j ACCEPT
+sudo iptables -I INPUT -i <your-interface> -p tcp --dport 1714:1764 -m state --state NEW,ESTABLISHED -j ACCEPT
+sudo iptables -A OUTPUT -o <your-interface> -p tcp --sport 1714:1764 -m state --state NEW,ESTABLISHED -j ACCEPT
+sudo iptables -A OUTPUT -o <your-interface> -p udp --sport 1714:1764 -m state --state NEW,ESTABLISHED -j ACCEPT
+```
+Where `<your-interface>` is your interface name without brackets, It is first name on `nmcli` or can be found using `ifconfig -a` or with `inet addr` or your network settings in GUI. Note: `iptables` is not persistent by itself, use `iptables-save` and `iptables-restore` (or iptables-persistent on debian/ubuntu based os) to save your rules between reboots.
+ 
+Further information [regarding similar issues](https://community.kde.org/KDEConnect#I_have_two_devices_running_KDE_Connect_on_the_same_network.2C_but_they_can.27t_see_each_other) can be found on [KDEConnect community wiki](https://community.kde.org/KDEConnect#iptables)
+
+### Firewalld
+
+This firewall is commonly used in Fedora and other Red Hat distributions.
+
+#### GUI:
+Open Firewall Configuration `(firewall-config)`. In **Zones ➔ Services**, check the **kde-connect** service. Turn in on if it's not.
+
+Make sure you choose the **"Permanent"** Configuration: option in the drop-down menu at the top, otherwise rebooting will discard your settings changes. 
+
+#### CLI:
+```
+sudo firewall-cmd --permanent --zone=public --add-service=kdeconnect 
+sudo firewall-cmd --reload
+```
+In the above command `--zone=public`, replace `public` with your current zone.
+
+### Troubleshooting the firewall
+
+If you are experiencing errors and it is unclear whether the firewall is at fault, install `adb` on your computer. Then, enable USB debugging on your Android phone. With the phone connected to the computer via USB, run:
+```
+adb logcat --pid=$(adb shell pidof -s org.kde.kdeconnect_tp)
+```
+This will print error messages from the KDE Connect app itself. If you see `java.net.NoRouteToHostException`, then there is most likely an issue with the firewall.
 
 ## Common Problems
 ### Contacts Don't Sync
@@ -234,70 +309,6 @@ Some users have reported that KDE Connect broadcasts (UDP Port 1716) can interfe
 * [#392 Odd interference issue with other equipment](../issues/392)
 * [#389 Devices invisible. Cannot connect anymore, suddenly. (comment)](https://github.com/andyholmes/gnome-shell-extension-gsconnect/issues/389#issuecomment-447631588)
 * [KDE Connect Bug #399694](https://bugs.kde.org/show_bug.cgi?id=399694)
-
-### Firewall Blocking Port
-
-#### ufw
-If you are on Ubuntu(Pop!_OS, Linux Mint...) you can enable and use `ufw`(Uncomplicated Firewall):
-```
-sudo ufw enable
-sudo ufw allow 1716:1764/tcp
-sudo ufw allow 1716:1764/udp
-```
-reboot if `ufw` wasnt enabled previously.
-
-#### nftables
-
-If you are using `nftables`, the modern replacement for `iptables`, some configuration is needed to allow communication over the ports used by KDE Connect.
-
-Edit `/etc/nftables.conf` and add the following rules to the **beginning** of the `input` chain:
-```
-tcp dport 1714-1764 accept comment "allow KDE Connect"
-udp dport 1714-1764 accept comment "allow KDE Connect"
-```
-
-If you are filtering outgoing packets (not applicable to most users), add the following rules to the end of the `output` chain:
-```
-tcp sport 1714-1764 accept comment "allow KDE Connect"
-udp sport 1714-1764 accept comment "allow KDE Connect"
-```
-Then restart to apply the changes.
-
-For more information, see [the nftables wiki](https://wiki.nftables.org/wiki-nftables/index.php/Main_Page) or [the Arch wiki on nftables.](https://wiki.archlinux.org/title/Nftables#Configuration)
-
-#### iptables
-
-Some users have reported that even when port 1714 to 1764 are open on firewall, `iptables` still need to be configured to allow connection. If that is the case, execute following commands in terminal  
-```
-sudo iptables -I INPUT -i <your-interface> -p udp --dport 1714:1764 -m state --state NEW,ESTABLISHED -j ACCEPT
-sudo iptables -I INPUT -i <your-interface> -p tcp --dport 1714:1764 -m state --state NEW,ESTABLISHED -j ACCEPT
-sudo iptables -A OUTPUT -o <your-interface> -p tcp --sport 1714:1764 -m state --state NEW,ESTABLISHED -j ACCEPT
-sudo iptables -A OUTPUT -o <your-interface> -p udp --sport 1714:1764 -m state --state NEW,ESTABLISHED -j ACCEPT
-```
-Where `<your-interface>` is your interface name without brackets, It is first name on `nmcli` or can be found using `ifconfig -a` or with `inet addr` or your network settings in GUI. Note: `iptables` is not persistent by itself, use `iptables-save` and `iptables-restore` (or iptables-persistent on debian/ubuntu based os) to save your rules between reboots.
- 
-Further information [regarding similar issues](https://community.kde.org/KDEConnect#I_have_two_devices_running_KDE_Connect_on_the_same_network.2C_but_they_can.27t_see_each_other) can be found on [KDEConnect community wiki](https://community.kde.org/KDEConnect#iptables)
-
-#### Firewalld (Fedora)
-##### GUI:
-Open Firewall Configuration `(firewall-config)`. In **Zones ➔ Services**, check the **kde-connect** service. Turn in on if it's not.
-
-Make sure you choose the **"Permanent"** Configuration: option in the drop-down menu at the top, otherwise rebooting will discard your settings changes. 
-
-##### CLI:
-```
-sudo firewall-cmd --permanent --zone=public --add-service=kdeconnect 
-sudo firewall-cmd --reload
-```
-In the above command `--zone=public`, replace `public` with your current zone.
-
-#### Troubleshooting the firewall
-
-If you are experiencing errors and it is unclear whether the firewall is at fault, install `adb` on your computer. Then, enable USB debugging on your Android phone. With the phone connected to the computer via USB, run:
-```
-adb logcat --pid=$(adb shell pidof -s org.kde.kdeconnect_tp)
-```
-This will print error messages from the KDE Connect app itself. If you see `java.net.NoRouteToHostException`, then there is most likely an issue with the firewall.
 
 ### Error Loading Extension
 
