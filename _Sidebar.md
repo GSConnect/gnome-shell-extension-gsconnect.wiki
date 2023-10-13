@@ -7,6 +7,7 @@
   * [Optional Features](Installation#optional-features)
 * **[Help](Help)**
   * [Connecting an Android Device](Help#connecting-an-android-device)
+  * [Firewall Configuration](Help#firewall-configuration)
   * [Update Error](Help#update-error)
   * [Common Problems](Help#common-problems)
   * [Generate Support Log](Help#generate-support-log)
