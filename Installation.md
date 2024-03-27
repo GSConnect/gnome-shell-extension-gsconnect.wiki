@@ -83,7 +83,7 @@ You can build or install from git with [Meson](http://mesonbuild.com). You might
 ```sh
 git clone https://github.com/andyholmes/gnome-shell-extension-gsconnect.git
 cd gnome-shell-extension-gsconnect/
-meson _build .
+meson setup _build .
 ninja -C _build install-zip
 ```
 
