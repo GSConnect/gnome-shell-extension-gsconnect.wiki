@@ -318,6 +318,17 @@ You should check if the version of GSConnect you have installed is compatible wi
 
 If GSConnect was installed through a package manager such as `apt`, it's worth noting those distributions are not maintained by the maintainers of this project and may not be up-to-date. In these cases, consider switching to the recommended method of installation.
 
+### Updating Menu Actions on the Fly
+
+Some changes (e.g., menu actions) require restarting the GSConnect service to apply.
+You can do so with the following command in the terminal:
+
+```bash
+touch ~/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io/service/daemon.js
+```
+
+This action forces a reload of the daemon and can help apply the changes.
+
 ## Detected Problems
 
 > **These problems are automatically detected by GSConnect. Do not edit this section.**
