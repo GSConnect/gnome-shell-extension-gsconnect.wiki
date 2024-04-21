@@ -9,8 +9,26 @@ We can use `gsconnect` without Gnome installed, this page explains how to do it 
 ## Install `gsconnect`
 1. Clone this repo;
 2. Build and install it: `meson build`, `ninja -C build install-zip`;
-3. Creat symbolic link `gsconnect`, for example: `ln -s $HOME/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io/service/daemon.js gsconnect`;
-4. Put `gsconnect` into your PATH.
+3. For systemd, make the `.service` file for user: `~/.config/systemd/user/gsconnect.service` or `/usr/lib/systemd/user/gsconnect.service`:
+```
+[Unit]
+Description=GSConnect CLI
+Documentation=https://github.com/GSConnect/gnome-shell-extension-gsconnect/wiki/CLI-usage-without-Gnome-environment
+PartOf=graphical-session.target
+After=graphical-session.target
+Requisite=graphical-session.target
+
+[Service]
+ExecStart=/usr/share/gnome-shell/extensions/gsconnect@andyholmes.github.io/service/daemon.js
+Restart=on-failure
+
+[Install]
+WantedBy=graphical-session.target
+```
+4. If `gsconnect.service` is located at `/usr/lib/systemd/user/gsconnect.service` `gsconnect` can be loaded automatically through `dbus` by request thought indicator described below or manually on click `Refresh` button in `gsconnect-preferences`.
+
+Hint: to see status started service by dbus, you should use
+`systemctl status --user dbus-:1.2-org.gnome.Shell.Extensions.GSConnect@0.service`
 
 ## Indicator of `gsconnect`
 For example, with `waybar` and `hack nerd` font, one can do the following steps.
@@ -55,14 +73,12 @@ for key in waybar:
 
 print(json.dumps(waybar))
 ```
-Install [pydbus](https://pypi.org/project/pydbus/) and test the above script (run `gsconnect` first) to ensure that there is no problem.
+Install [pydbus](https://pypi.org/project/pydbus/) and test the above script to ensure that there is no problem.
 
 ### Add waybar module
 In this step, we assume that you know how to config `waybar` custom module. If not, see the `waybar` manual page for instructions. See the [examplar config](https://github.com/JingMatrix/Shell/blob/master/sway/waybar/config).
 
-1. Create symbolic link: `ln -s $HOME/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io/gsconnect-preferences gsconnect-preferences`;
-2. Put `gsconnect-preferences` into your PATH;
-3. Add `waybar` the custom module:
+Add `waybar` the custom module:
 ```json
 "custom/gsconnect" : {
   "format": "{}",
@@ -71,6 +87,6 @@ In this step, we assume that you know how to config `waybar` custom module. If n
   "return-type": "json",
   "tooltip": "{tooltip}",
   "interval": 30,
-  "on-click": "gsconnect-preferences",
+  "on-click": "/usr/share/gnome-shell/extensions/gsconnect@andyholmes.github.io/gsconnect-preferences"
 }
 ```
