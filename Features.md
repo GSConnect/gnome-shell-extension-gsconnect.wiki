@@ -136,6 +136,12 @@ are not using your desktop by disabling the *Share When Active* option.
 
 #### Repliable Notifications
 
+> [!WARNING]
+> GSConnect's ability to create notifications with built-in
+> Reply fields was removed from GNOME Shell with the release
+> of GNOME 45. This feature is no longer available starting
+> from that version.
+
 Supporting devices may send notifications that allow replying, such as Telegram
 and most SMS apps. These notifications will have a <kbd>Reply</kbd> button:
 
