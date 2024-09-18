@@ -311,13 +311,17 @@ If supported, a list of devices that can receive files will be added to the cont
 
 ![Files Integration][files-integration]
 
-In order for the extension to work, you must have [the Python extension for your file manager](https://github.com/GSConnect/gnome-shell-extension-gsconnect/wiki/Installation#files-integration-nautilus--nemo) (`nautilus-python` or `nemo-python`) installed.
+In order for the extension to work, you must have [the Python extension for your file manager](https://github.com/GSConnect/gnome-shell-extension-gsconnect/wiki/Installation#files-integration-nautilus--nemo) (`nautilus-python` or `nemo-python`)<sup>1</sup> installed.
+
+> [!NOTE]
+> 1. In some distros the file manager's python extension may have other names, such as `python3-nautilus` or `python-nemo`.
+
 
 ### WebExtension (Chrome & Firefox)
 
 The WebExtension allows you to either open links directly in your device's browser or share with a contact by SMS.
 
-[<img alt="Available in the Chrome Web Store" src="https://developer.chrome.com/webstore/images/ChromeWebStore_BadgeWBorder_v2_206x58.png" align="middle" hspace="12"/>][chrome] [<img src="https://addons.cdn.mozilla.net/static/img/addons-buttons/AMO-button_1.png" alt="Get the Add-On" align="middle">][firefox]
+[<img alt="Available in the Chrome Web Store" src="https://github.com/GSConnect/gnome-shell-extension-gsconnect/wiki/images/other/chrome-extension.png" align="middle" hspace="12"/>][chrome] [<img src="https://github.com/GSConnect/gnome-shell-extension-gsconnect/wiki/images/other/firefox-addon.png" alt="Get the Add-On" align="middle">][firefox]
 
 ---
 
