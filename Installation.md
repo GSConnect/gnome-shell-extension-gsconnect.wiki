@@ -66,7 +66,7 @@ If you are having trouble connecting a device, please see the **[Help](Help)** p
 2. **Install the extension**
     
    ```sh
-   $ gnome-extensions install --force gsconnect@andyholmes.github.io.zip
+   gnome-extensions install --force gsconnect@andyholmes.github.io.zip
    ```
 
 3. **Restart Gnome Shell**
