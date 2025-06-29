@@ -25,7 +25,7 @@ At least on Ubuntu, the GSConnect browser extension requires `gnome-shell-extens
 
    ![GSConnect on the Extensions Website][ego-screenshot]
 
-2. **Enable the Extention on Linux side**
+2. **Enable the Extension on Linux side**
 
       You need to enable it on GNOME "Extension Manager": Press the Command key and type `Extensions`. A window appears with a list of System Extensions. Enable the GSConnect. This step is necessary after installing it on GNOME (Ubuntu, etc). Although installed in step 1, it may be not enabled.
 
