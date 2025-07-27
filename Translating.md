@@ -29,6 +29,11 @@ $ meson . _build
    ```sh
    git pull
    ninja -C _build org.gnome.Shell.Extensions.GSConnect-pot
+   ```
+
+There is also a tool to update/create .po files for individual languages, but it conflicts with crowdin on the way to handle line breaks so it is not recommended to run it. It's included here for completeness, e.g. if you want to add new languages with a local only process. 
+
+   ```sh
    ninja -C _build org.gnome.Shell.Extensions.GSConnect-update-po
    ```
 
