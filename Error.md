@@ -1,4 +1,5 @@
-:warning: **These problems are automatically detected by GSConnect. Do not edit this page.** :warning: 
+> [!WARNING]
+> **These problems are automatically detected by GSConnect. Do not edit this page.**
 
 ## Port already in use
 
@@ -37,30 +38,25 @@ means GSConnect could not find `openssl`.
 
 Some distributions do not include OpenSSL by default.
 
-<details>
-<summary>Fedora</summary>
+### Fedora
 
 ```sh
 $ sudo dnf install openssl
 ```
 
-</details>
-
-<details>
-<summary>Fedora Silverblue</summary>
+### Fedora Silverblue
 
 ```sh
 $ rpm-ostree install openssl
 $ systemctl reboot
 ```
 
-⚠️ To attempt to install OpenSSL without rebooting:
-
-```sh
-$ rpm-ostree install -A openssl
-```
-
-</details>
+> [!CAUTION]
+> To attempt to install OpenSSL without rebooting (not recommended):
+> 
+> ```sh
+> $ rpm-ostree install -A openssl
+> ```
 
 ## PulseAudio Not Found
 
