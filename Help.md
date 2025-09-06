@@ -218,7 +218,7 @@ Some phone models (especially Samsung) and SMS apps (especially Signal) either d
 
 2. **Set a location in the Android App**
 
-   You must configure at least on storage location in the **Filesystem expose** settings.
+   You must configure at least one storage location in the **Filesystem expose** settings.
 
 3. **Force Quit the Android App**
 
