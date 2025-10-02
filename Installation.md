@@ -43,7 +43,7 @@ At least on Ubuntu, the GSConnect browser extension requires `gnome-shell-extens
 
    ![GSConnect & KDE Connect Android][gsconnect-android]
 
-If you see *Waiting for service...* instead of a list of devices, check the [Help](Help#waiting-for-service) page.
+If you see *Waiting for service...* instead of a list of devices, check the [Help](Help#waiting-for-service) page.  
 If you don't see your device in the list, check the [Help page for firewall configuration](Help#firewall-configuration).
    
 6. **Tap on <kbd>**GSConnect**</kbd> and then tap <kbd>**REQUEST PAIRING**</kbd>**
