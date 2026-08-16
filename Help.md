@@ -212,19 +212,19 @@ Some phone models (especially Samsung) and SMS apps (especially Signal) either d
 
 ### Mount Doesn't Work
 
+   If you can't get a "Permission denied" error when opening the mounted device, try appending `/storage/emulated/0` to the path (e. g. `sftp://192.168.178.29:1739/` ==> `sftp://192.168.178.29:1739/storage/emulated/0`). This is caused by a long-standing issue (https://github.com/GSConnect/gnome-shell-extension-gsconnect/issues/1610)
+
+If this doesn't fix it, try following steps:
+
 1. **First see [Generate Support Log](#generate-support-log)**
 
    If there are errors in the log *related to mounting* you should open a **[New Issue][new-issue]**
 
-2. **Set a location in the Android App**
-
-   You must configure at least one storage location in the **Filesystem expose** settings.
-
-3. **Force Quit the Android App**
+2. **Force Quit the Android App**
 
    Sometimes the SFTP server in the Android App gets stuck after a number of connections. Force quitting the App from the App Info screen and re-opening it has been known to fix this. Rebooting the Android device will have the same effect.
 
-4. **Debug the Android App**
+3. **Debug the Android App**
 
    If there are no mounting errors in the log, you have configured a storage location in the app and restarted the Android App there may be a bug in the App. Assuming you have `adb` setup you can run the following command in a terminal:
 
